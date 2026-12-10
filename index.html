@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LingoMosaic Certified Translation</title>
+<meta name="claude:search" content="A bilingual English and Arabic website for a certified translation office. A layered night scene of a Red Sea harbour town with a giant brand name rising behind the houses opens the page, followed by a four-step process, a sliding gallery of services, delivery times, a language marquee and client logos. Cinematic, dark blue and coral, like an interactive studio landing page.">
+<meta name="description" content="LingoMosaic provides certified legal, medical, technical and official document translation in Port Sudan, with careful review and fast delivery. Get a free quote on WhatsApp.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lingomosaic.us.ci/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LingoMosaic">
+<meta property="og:title" content="Certified Document Translation | LingoMosaic">
+<meta property="og:description" content="Certified legal, medical, technical and official document translation with careful review and fast delivery.">
+<meta property="og:url" content="https://lingomosaic.us.ci/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#050d1c">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"LingoMosaic","url":"https://lingomosaic.us.ci/","telephone":"+249999305112","email":"lingomosaic@proton.me","address":{"@type":"PostalAddress","streetAddress":"Airport Street","addressLocality":"Port Sudan","addressCountry":"SD"},"openingHours":"Sa-Th 09:00-18:00","description":"Certified legal, medical, technical and official document translation.","sameAs":["https://www.instagram.com/lingo_mosaic/","https://www.facebook.com/share/18zKmt4Zbz/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a cinematic landing page for a trusted certified-translation office
+   IDEA   a night walk through Port Sudan: coral-stone houses, port cranes, a coral moon over the Red Sea
+   PICTURE layered parallax harbour scene with the giant word LINGO standing behind the town
+   COLOUR night #050d1c ground, logo blue #2a7bff support, coral #ff6f59 accent, lamp gold only in windows
+   TYPE   Sora 800 display + Inter text; Cairo for Arabic
+   LAYOUT laptop: full-bleed scene, title in the sky's quiet corner, chapters and figures along the foot; phone: title, scene, figures */
+:root{color-scheme:dark;--night:#050d1c;--deep:#0a1f3d;--panel:#0d2547;--line:rgba(190,215,255,.14);--ink:#eef4ff;--muted:#a3b5cf;--blue:#2a7bff;--blue2:#7cb6ff;--coral:#ff6f59;--lamp:#ffc66d;--wa:#25d366;--max:1240px}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--night);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.ar{font-family:Cairo,Inter,sans-serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--blue2);outline-offset:3px;border-radius:6px}
+h1,h2,h3,.disp{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+body.ar h1,body.ar h2,body.ar h3,body.ar .disp{font-family:Cairo,sans-serif;letter-spacing:0;line-height:1.25}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+.wrap{max-width:var(--max);margin:0 auto}
+.band{padding:clamp(64px,9vw,120px) max(5vw,16px)}
+.lead{color:var(--muted);font-size:17px;max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15.5px;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-wa{background:var(--wa);color:#04210f;box-shadow:0 10px 30px rgba(37,211,102,.28)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(37,211,102,.4)}
+.btn-ghost{border:1px solid rgba(255,255,255,.3);background:rgba(5,13,28,.35);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.ar .flip{transform:scaleX(-1)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(5,13,28,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav-in{max-width:calc(var(--max) + 10vw);margin:0 auto;padding:12px max(5vw,16px);display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em;direction:ltr}
+.brand img{width:44px;height:auto}
+.brand b{color:var(--blue2);font-weight:700}
+.links{display:flex;gap:4px;margin-inline-start:auto}
+.links a{padding:10px 14px;border-radius:999px;font-size:14.5px;color:#d4e0f2;transition:background .2s,color .2s}
+.links a:hover,.links a.on{background:rgba(255,255,255,.09);color:#fff}
+.lang{min-width:48px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.28);font-weight:700;font-size:14px}
+.lang:hover{background:rgba(255,255,255,.1)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center}
+.menu-btn svg{width:24px;height:24px}
+.drawer{display:none;padding:8px max(5vw,16px) 18px;background:rgba(5,13,28,.96)}
+.drawer a{display:block;padding:14px 4px;border-bottom:1px solid var(--line);font-size:17px}
+.drawer.open{display:block}
+
+/* hero scene */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1100px;overflow:hidden;background:#061430;isolation:isolate}
+.layer{position:absolute;inset:-3% -3% 0;width:106%;height:103%;will-change:transform}
+.layer svg{width:100%;height:100%;display:block}
+.word{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:.02em;direction:ltr;font-family:Sora,sans-serif;font-weight:800;line-height:.78;letter-spacing:-.03em;pointer-events:none;will-change:transform}
+.word span{display:block;background:linear-gradient(180deg,#ffffff 0%,#dfe8f4 38%,#8aa2c0 78%,#4e6788 100%);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both}
+.word span:nth-child(2){animation-delay:.08s}.word span:nth-child(3){animation-delay:.16s}.word span:nth-child(4){animation-delay:.24s}.word span:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{transform:translateY(55%);opacity:0}to{transform:none;opacity:1}}
+.hero-copy{position:absolute;z-index:6;top:clamp(96px,15vh,150px);inset-inline-start:max(5vw,16px);max-width:min(640px,90vw)}
+.hero .lead{margin-top:12px}
+.hero h1{font-size:clamp(32px,3.6vw,50px);font-weight:800;text-shadow:0 2px 30px rgba(3,10,24,.6)}
+.hero .lead{color:#c9d7ea;text-shadow:0 1px 16px rgba(3,10,24,.8)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.vert{position:absolute;z-index:6;right:max(2.4vw,14px);top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:Sora,sans-serif;font-weight:700;font-size:13px;letter-spacing:.32em;color:rgba(220,232,250,.55)}
+.ar .vert{right:auto;left:max(2.4vw,14px)}
+.foot{position:absolute;z-index:6;left:0;right:0;bottom:0;padding:18px max(5vw,16px) 22px;padding-inline-end:100px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;background:linear-gradient(transparent,rgba(2,7,16,.75))}
+.chap{display:flex;gap:6px;flex-wrap:wrap}
+.chap a{display:flex;gap:8px;align-items:baseline;padding:10px 12px;border-radius:12px;color:#c8d6ea;font-size:14px;transition:background .2s}
+.chap a b{font-family:Sora,sans-serif;font-size:13px;color:var(--coral)}
+.chap a:hover{background:rgba(255,255,255,.08);color:#fff}
+.stats{display:flex;gap:clamp(18px,3vw,40px)}
+.stat .n{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1;white-space:nowrap}
+.stat .l{font-size:13.5px;color:var(--muted);margin-top:4px}
+
+/* clients */
+.clients{background:linear-gradient(180deg,#020710,var(--night));padding:42px max(5vw,16px) 30px;border-bottom:1px solid var(--line)}
+.clients p{text-align:center;color:var(--muted);font-size:14.5px;margin-bottom:22px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.logo{width:96px;height:96px;border-radius:22px;background:#fff;padding:10px;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .25s}
+.logo:hover{transform:translateY(-4px)}
+.logo img{max-height:76px;width:auto;object-fit:contain}
+
+/* process */
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);margin-top:56px}
+.stage-wrap{position:sticky;top:110px;align-self:start}
+.stage{position:relative;aspect-ratio:1/1;max-height:560px;border-radius:32px;overflow:hidden;background:radial-gradient(circle at 70% 18%,rgba(255,111,89,.32),transparent 32%),linear-gradient(160deg,#0f2d57,#071730 70%);border:1px solid var(--line)}
+.big-n{position:absolute;inset-inline-start:26px;top:18px;font-family:Sora,sans-serif;font-weight:800;font-size:clamp(70px,9vw,130px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(200,220,250,.4)}
+.paper{position:absolute;left:50%;top:54%;width:52%;aspect-ratio:.74;transform:translate(-50%,-50%) rotate(-4deg);background:linear-gradient(180deg,#fdfdfb,#e9eef5);border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:9% 9%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.paper i{display:block;height:7px;border-radius:4px;background:#c9d3e0;margin-bottom:9%;transition:background .6s,width .6s}
+.paper i:nth-child(1){width:55%;height:10px;background:#9aabc2}
+.paper i:nth-child(3){width:86%}.paper i:nth-child(5){width:70%}.paper i:nth-child(7){width:62%}
+.tag{position:absolute;padding:9px 14px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap;opacity:0;transform:translateY(12px) scale(.96);transition:opacity .45s,transform .45s}
+.t1{left:8%;bottom:10%;background:var(--wa);color:#04210f}
+.t2{right:7%;top:22%;background:var(--blue);color:#fff;direction:ltr}
+.t4{left:8%;bottom:10%;background:#fff;color:#0a1f3d}
+.stamp{position:absolute;right:16%;bottom:16%;width:30%;aspect-ratio:1;border-radius:50%;border:4px solid var(--coral);color:var(--coral);display:grid;place-items:center;text-align:center;font-family:Sora,Cairo,sans-serif;font-weight:800;font-size:clamp(11px,1.2vw,15px);line-height:1.2;transform:rotate(-14deg) scale(1.8);opacity:0;transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .2s;background:rgba(255,111,89,.06)}
+.stamp::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed var(--coral)}
+.stage[data-s="1"] .t1,.stage[data-s="2"] .t2,.stage[data-s="4"] .t4{opacity:1;transform:none}
+.stage[data-s="2"] .paper i:nth-child(even){background:var(--blue2);width:78%}
+.stage[data-s="2"] .paper{transform:translate(-50%,-50%) rotate(0deg)}
+.stage[data-s="3"] .stamp,.stage[data-s="4"] .stamp{opacity:1;transform:rotate(-14deg) scale(1)}
+.stage[data-s="3"] .paper,.stage[data-s="4"] .paper{transform:translate(-50%,-50%) rotate(2deg)}
+.stage[data-s="3"] .paper i:nth-child(even),.stage[data-s="4"] .paper i:nth-child(even){background:#8fb7ee;width:78%}
+.steps{display:flex;flex-direction:column}
+.step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;padding-block:30px;opacity:.38;transition:opacity .4s}
+.step.on{opacity:1}
+.step .k{font-family:Sora,sans-serif;font-weight:700;color:var(--coral);font-size:15px;margin-bottom:12px}
+.step h3{font-size:clamp(26px,3vw,36px);font-weight:800}
+.step p{color:var(--muted);font-size:17px;margin-top:14px;max-width:46ch}
+
+/* services */
+.svc-band{background:linear-gradient(180deg,var(--night),#071a36 40%,var(--night))}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;transition:background .2s}
+.arrows button:hover{background:rgba(255,255,255,.1)}
+.arrows svg{width:22px;height:22px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:18px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.card{flex:0 0 clamp(260px,28vw,330px);scroll-snap-align:start;min-height:380px;border-radius:26px;padding:28px;display:flex;flex-direction:column;background:linear-gradient(170deg,#11305c,#081a35 75%);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.card::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;inset-inline-end:-70px;top:-70px;background:radial-gradient(circle,rgba(255,111,89,.35),transparent 65%);opacity:.5;transition:opacity .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(124,182,255,.45)}
+.card:hover::after{opacity:1}
+.ico{width:62px;height:62px;border-radius:18px;background:rgba(42,123,255,.18);color:var(--blue2);display:grid;place-items:center;margin-bottom:auto}
+.ico svg{width:30px;height:30px}
+.card h3{margin-top:46px}
+.card p{color:var(--muted);font-size:15px;margin-top:10px}
+.card a{margin-top:20px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--blue2);min-height:44px}
+.card a svg{width:16px;height:16px}
+
+/* delivery + why */
+.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.time{border-radius:26px;padding:30px;background:var(--deep);border:1px solid var(--line)}
+.time .disp{font-size:clamp(40px,5vw,64px);font-weight:800;color:#fff;white-space:nowrap}
+.time:first-child{background:linear-gradient(150deg,#ff7a63,#e2493a);border:0}
+.time:first-child p,.time:first-child h3{color:#fff}
+.time h3{margin-top:14px}
+.time p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:70px;padding-top:50px;border-top:1px solid var(--line)}
+.why div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px}
+.why svg{width:26px;height:26px;color:var(--coral);grid-row:span 2;margin-top:3px}
+.why h3{font-size:18px}
+.why p{color:var(--muted);font-size:15px}
+
+/* languages */
+.langs{overflow:hidden;padding-block:clamp(64px,8vw,100px);background:#030915;border-block:1px solid var(--line)}
+.langs .wrap{padding-inline:max(5vw,16px)}
+.mq{display:flex;width:max-content;gap:56px;direction:ltr;margin-top:34px;animation:mq 60s linear infinite}
+.mq.rev{animation-direction:reverse;animation-duration:70s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq span{font-family:Sora,Cairo,sans-serif;font-weight:800;font-size:clamp(38px,6vw,78px);line-height:1.2;color:transparent;-webkit-text-stroke:1.2px rgba(170,200,240,.5);white-space:nowrap;transition:color .3s}
+.mq span:hover{color:var(--blue2)}
+.mq span:nth-child(5n+2){color:#fff;-webkit-text-stroke:0}
+.langs .btn{margin-top:40px}
+.lnames{margin-top:28px;color:var(--muted);font-size:15px;max-width:90ch}
+
+/* final */
+.final{position:relative;overflow:hidden;text-align:center;padding:clamp(90px,12vw,160px) max(5vw,16px);background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(255,111,89,.38),transparent 70%),linear-gradient(180deg,var(--night),#0b2a55)}
+.final .moon{width:clamp(90px,12vw,150px);aspect-ratio:1;border-radius:50%;margin:0 auto 34px;background:radial-gradient(circle at 38% 35%,#ffb39f,#ff6f59 60%,#d9463a);box-shadow:0 0 90px rgba(255,111,89,.6)}
+.final h2{max-width:16ch;margin:0 auto}
+.final .lead{margin-inline:auto}
+.final .cta-row{justify-content:center}
+.contact-line{margin-top:22px;color:var(--muted);font-size:15px}
+.contact-line span{white-space:nowrap}
+
+/* footer */
+footer{background:#02060f;padding:60px max(5vw,16px) 28px;border-top:1px solid var(--line)}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr;gap:36px}
+footer h4{font-size:15px;margin-bottom:14px}
+footer p,footer li{color:var(--muted);font-size:15px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer ul a:hover{color:#fff}
+.soc{display:flex;gap:10px;margin-top:18px}
+.soc a{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;transition:background .2s}
+.soc a:hover{background:var(--blue)}
+.soc svg{width:18px;height:18px}
+.copy{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:#7186a3;font-size:13.5px;text-align:center}
+.fab{position:fixed;z-index:60;bottom:20px;inset-inline-end:20px;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:30px;height:30px}
+
+@media (max-width:1000px){
+  .links,.nav .btn{display:none}
+  .menu-btn{display:flex}
+  .lang{margin-inline-start:auto}
+  .why{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chap{display:none}
+}
+@media (max-width:760px){
+  .proc{grid-template-columns:minmax(0,1fr)}
+  .stage-wrap{top:68px;z-index:2}
+  .stage{aspect-ratio:16/10;border-radius:22px}
+  .paper{width:30%}
+  .step{min-height:auto;padding-block:34px;opacity:1}
+  .times{grid-template-columns:minmax(0,1fr)}
+  .fgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .hero{min-height:700px}
+  .hero-copy{top:88px}
+  .vert{display:none}
+  .foot{justify-content:flex-start}
+  .stats{gap:22px;flex-wrap:wrap}
+  .cta-row .btn{width:100%}
+  .why{grid-template-columns:minmax(0,1fr)}
+  .logo{width:78px;height:78px;border-radius:18px}
+  .logo img{max-height:60px}
+  .stage-wrap{position:relative;top:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .mq{flex-wrap:wrap;width:auto}
+}
+
+/* ---------- motion layer ---------- */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.grain{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:80;background:linear-gradient(90deg,var(--blue),var(--coral));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.ar .progress{transform-origin:100% 50%}
+.nav{transition:background .3s,border-color .3s,transform .55s cubic-bezier(.16,1,.3,1)}
+.nav.hide{transform:translateY(-105%)}
+
+/* loader */
+.loader{position:fixed;inset:0;z-index:200;background:#030812;display:grid;place-items:center;clip-path:inset(0 0 0 0);transition:clip-path 1.1s cubic-bezier(.76,0,.24,1);animation:ldFail 0s 4.5s forwards}
+.loader.out{clip-path:inset(0 0 100% 0)}
+@keyframes ldFail{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
+.ld-in{display:grid;justify-items:center;gap:22px}
+.ld-in img{width:92px;height:auto;animation:ldMark 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes ldMark{from{transform:scale(.6) rotate(-25deg);opacity:0}to{transform:none;opacity:1}}
+.ld-word{display:flex;gap:.35em;font-family:Sora,sans-serif;font-weight:700;font-size:15px;letter-spacing:.3em;color:#cfe0f5;overflow:hidden}
+.ld-word span{display:block;animation:ldUp .9s cubic-bezier(.16,1,.3,1) both}
+.ld-word span:nth-child(2){animation-delay:.1s}.ld-word span:nth-child(3){animation-delay:.2s}
+@keyframes ldUp{from{transform:translateY(110%)}to{transform:none}}
+.ld-bar{width:160px;height:2px;background:rgba(255,255,255,.12);overflow:hidden;border-radius:2px}
+.ld-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--coral));transform-origin:0 50%;transform:scaleX(0);transition:transform .25s}
+
+/* hero entrance */
+.hero-shade{position:absolute;inset:0;z-index:5;background:#02060f;pointer-events:none;opacity:1}
+.hero-shade.intro{transition:opacity 2s cubic-bezier(.4,0,.2,1)}
+.word span{animation:none}
+body.ready .word span{animation-name:rise;animation-duration:1.8s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}
+.word span{transition:transform .2s linear}
+.moon-g{animation:none}
+body.ready .moon-g{animation:moonUp 2.6s cubic-bezier(.16,1,.3,1) both}
+@keyframes moonUp{from{transform:translateY(180px);opacity:0}to{transform:none;opacity:1}}
+.hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.hw>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.in .hw>span,body.ready .hero h1 .hw>span{transform:none}
+.hero .lead,.hero .cta-row,.hero .foot,.hero .vert{opacity:0;transition:opacity 1s ease,transform 1.1s cubic-bezier(.16,1,.3,1)}
+.hero .lead,.hero .cta-row{transform:translateY(24px)}
+body.ready .hero .lead{opacity:1;transform:none;transition-delay:.55s}
+body.ready .hero .cta-row{opacity:1;transform:none;transition-delay:.7s}
+body.ready .hero .foot{opacity:1;transition-delay:1.1s}
+body.ready .hero .vert{opacity:1;transition-delay:1.4s}
+
+/* living scene */
+.tw{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:1}}
+.shim{transform-box:fill-box;transform-origin:center;animation:shim 2.8s ease-in-out infinite alternate}
+@keyframes shim{from{transform:scaleX(1)}to{transform:scaleX(.55) translateX(6px)}}
+.dhow{animation:bob 5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(5px) rotate(1.2deg)}}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}
+.sway.b{animation-duration:9s;animation-delay:-3s}
+@keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.6deg)}}
+.flick{animation:flick 7s steps(1) infinite}
+@keyframes flick{0%,100%{opacity:.9}46%{opacity:.9}47%{opacity:.15}49%{opacity:.85}51%{opacity:.2}53%{opacity:.9}}
+.blink{animation:blink 2.2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+
+/* reveals */
+.mo [data-rv]{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1)}
+.mo [data-rv].in{opacity:1;transform:none}
+.mo .stg>*{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1),border-color .3s}
+.mo .stg.in>*{opacity:1;transform:none}
+.stg>*:nth-child(2){transition-delay:.08s}.stg>*:nth-child(3){transition-delay:.16s}.stg>*:nth-child(4){transition-delay:.24s}.stg>*:nth-child(5){transition-delay:.32s}.stg>*:nth-child(6){transition-delay:.4s}.stg>*:nth-child(7){transition-delay:.48s}.stg>*:nth-child(8){transition-delay:.56s}
+.mo .logos.stg>*{transform:scale(.7)}
+.mo .logos.stg.in>*{transform:none}
+
+/* cards: tilt + spotlight */
+.rail{perspective:1200px}
+.card{transform-style:preserve-3d;will-change:transform}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(124,182,255,.2),transparent 60%);opacity:0;transition:opacity .4s}
+.card:hover::before{opacity:1}
+.card.tilting{transition:transform .12s linear,border-color .3s}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.rail.drag a{pointer-events:none}
+
+/* process rail */
+.steps{position:relative;padding-inline-start:34px}
+.pline{position:absolute;inset-inline-start:0;top:8%;bottom:8%;width:2px;background:var(--line);border-radius:2px}
+.pline i{display:block;width:100%;height:100%;background:linear-gradient(180deg,var(--blue),var(--coral));transform-origin:50% 0;transform:scaleY(0);border-radius:2px}
+.stage{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+
+/* magnetic buttons */
+.btn,.arrows button,.fab{will-change:transform}
+.final .moon{will-change:transform}
+.mq{will-change:transform}
+
+@media (prefers-reduced-motion:reduce){
+  .loader{display:none}
+  .hero-shade{display:none}
+  .hw>span{transform:none}
+  .hero .lead,.hero .cta-row,.hero .foot,.hero .vert{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div class="ld-in"><img src="assets/mark.webp" alt="" width="92" height="75"><div class="ld-word"><span>WHERE</span><span>LANGUAGES</span><span>MEET</span></div><div class="ld-bar"><i id="ldBar"></i></div></div></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="LingoMosaic home"><img src="assets/mark.webp" alt="" width="44" height="36"><span><b>Lingo</b>Mosaic</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#process" data-ar="كيف نعمل">How it works</a>
+      <a href="#services" data-ar="الخدمات">Services</a>
+      <a href="#delivery" data-ar="التسليم">Delivery</a>
+      <a href="#languages" data-ar="اللغات">Languages</a>
+      <a href="#contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+    <button class="lang" id="langBtn" aria-label="Switch language">ع</button>
+    <a class="btn btn-wa wa" href="https://wa.me/249999305112" target="_blank" rel="noopener"><span data-ar="ترجم مستندك">Translate your file</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#process" data-ar="كيف نعمل">How it works</a>
+    <a href="#services" data-ar="الخدمات">Services</a>
+    <a href="#delivery" data-ar="التسليم">Delivery</a>
+    <a href="#languages" data-ar="اللغات">Languages</a>
+    <a href="#contact" data-ar="تواصل معنا">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero" aria-label="LingoMosaic">
+  <!-- sky, moon, hills -->
+  <div class="layer" data-d="0.15">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030918"/><stop offset=".55" stop-color="#0b2550"/><stop offset=".8" stop-color="#1b4a86"/><stop offset="1" stop-color="#3a5f96"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ff8a70" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f59" stop-opacity="0"/></radialGradient>
+        <radialGradient id="moonG" cx=".38" cy=".35"><stop offset="0" stop-color="#ffc2b0"/><stop offset=".6" stop-color="#ff6f59"/><stop offset="1" stop-color="#d0403a"/></radialGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#sky)"/>
+      <g id="stars" fill="#fff"></g>
+      <g class="moon-g"><circle cx="1170" cy="250" r="330" fill="url(#glow)"/>
+      <circle cx="1170" cy="250" r="112" fill="url(#moonG)"/>
+      <circle cx="1132" cy="222" r="16" fill="#ff9b85" opacity=".5"/><circle cx="1205" cy="292" r="24" fill="#e85a48" opacity=".45"/><circle cx="1196" cy="205" r="9" fill="#e85a48" opacity=".4"/></g>
+      <path d="M760 300 h300 M980 318 h220 M1230 330 h260" stroke="#7a95c4" stroke-opacity=".22" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 600 C120 540 200 520 300 548 S460 470 560 500 S760 560 860 520 S1060 440 1180 488 S1400 540 1600 500 V900 H0Z" fill="#22477d" opacity=".75"/>
+      <path d="M0 640 C160 600 280 590 420 612 S640 560 780 586 S1040 620 1180 590 S1440 570 1600 600 V900 H0Z" fill="#163764"/>
+    </svg>
+  </div>
+  <!-- giant word -->
+  <div class="word" id="word" data-d="0.3" aria-hidden="true"><span>L</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+  <!-- town -->
+  <div class="layer" data-d="0.45">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g id="town"></g>
+    </svg>
+  </div>
+  <!-- sea -->
+  <div class="layer" data-d="0.6">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b55"/><stop offset="1" stop-color="#020815"/></linearGradient></defs>
+      <rect y="700" width="1600" height="200" fill="url(#sea)"/>
+      <rect y="700" width="1600" height="3" fill="#2f5d99" opacity=".6"/>
+      <g id="refl" fill="#ff7c63"></g>
+      <g transform="translate(470 742)"><g class="dhow">
+        <path d="M-80 0 H90 L72 20 H-60 Z" fill="#030b19"/>
+        <path d="M-6 -2 L4 -150" stroke="#030b19" stroke-width="5"/>
+        <path d="M-40 -8 L80 -170 L66 -8 Z" fill="#0a1c36"/>
+        <path d="M-40 -8 L80 -170" stroke="#ff8f78" stroke-opacity=".55" stroke-width="2"/>
+      </g></g>
+    </svg>
+  </div>
+  <!-- foreground palms -->
+  <div class="layer" data-d="0.85">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <g id="palm" fill="#020711">
+          <path d="M-8 0 C-6 -100 8 -200 20 -300 L32 -300 C22 -200 10 -100 10 0 Z"/>
+          <path d="M26 -300 C80 -332 132 -312 162 -258 C120 -290 80 -294 26 -294 Z"/>
+          <path d="M26 -300 C-30 -336 -92 -320 -122 -268 C-80 -300 -30 -300 26 -294 Z"/>
+          <path d="M26 -302 C60 -362 112 -372 144 -350 C102 -350 62 -338 26 -298 Z"/>
+          <path d="M26 -302 C0 -366 -52 -382 -84 -360 C-42 -360 -6 -344 26 -298 Z"/>
+          <path d="M28 -300 C54 -270 74 -220 72 -176 C56 -228 42 -262 24 -294 Z"/>
+          <path d="M24 -300 C0 -270 -22 -230 -28 -186 C-12 -234 4 -264 28 -294 Z"/>
+        </g>
+      </defs>
+      <path d="M0 830 C150 800 260 812 380 840 V900 H0Z M1600 820 C1460 800 1360 812 1240 846 V900 H1600Z" fill="#020711"/>
+      <g class="sway"><use href="#palm" transform="translate(120 870) scale(1.5)"/></g>
+      <g class="sway b"><use href="#palm" transform="translate(250 880) scale(1.05) rotate(6)"/></g>
+      <g class="sway b"><use href="#palm" transform="translate(1500 870) scale(-1.45 1.45)"/></g>
+      <g class="sway"><use href="#palm" transform="translate(1370 890) scale(-1 1) rotate(-5)"/></g>
+    </svg>
+  </div>
+
+  <div class="hero-shade" id="heroShade"></div>
+  <div class="hero-copy">
+    <h1 data-ar="ترجمة معتمدة واحترافية، بتسليم سريع">Certified translation, delivered fast</h1>
+    <p class="lead" data-ar="نترجم المستندات القانونية والطبية والتقنية والرسمية بدقة معتمدة ونسلّمها في موعدها، من بورتسودان إلى أي جهة تحتاجها.">Legal, medical, technical and official documents, translated with certified accuracy and delivered on time, from Port Sudan to wherever they need to go.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa wa" href="https://wa.me/249999305112" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-i"/></svg><span data-ar="عرض سعر مجاني عبر واتساب">Free quote on WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#process"><span data-ar="كيف نعمل">See how it works</span></a>
+    </div>
+  </div>
+  <div class="vert" aria-hidden="true">WHERE LANGUAGES MEET</div>
+  <div class="foot">
+    <nav class="chap" aria-label="Chapters">
+      <a href="#s1"><b>01</b><span data-ar="أرسل">Send</span></a>
+      <a href="#s2"><b>02</b><span data-ar="نترجم">Translate</span></a>
+      <a href="#s3"><b>03</b><span data-ar="نعتمد">Certify</span></a>
+      <a href="#s4"><b>04</b><span data-ar="نسلّم">Deliver</span></a>
+    </nav>
+    <div class="stats">
+      <div class="stat"><div class="n">20+</div><div class="l" data-ar="لغة">languages</div></div>
+      <div class="stat"><div class="n">5,000+</div><div class="l" data-ar="مستند مترجم">documents translated</div></div>
+      <div class="stat"><div class="n">5+</div><div class="l" data-ar="سنوات خبرة">years of experience</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="clients" aria-label="Clients">
+  <p data-ar="عملاؤنا من الجامعات ومراكز البحث">Our clients include universities and research centres</p>
+  <div class="logos" id="logos"></div>
+</section>
+
+<section class="band" id="process">
+  <div class="wrap">
+    <h2 data-ar="رحلة مستندك معنا">How your document travels</h2>
+    <p class="lead" data-ar="أربع خطوات واضحة، من أول رسالة حتى استلام الترجمة المعتمدة.">Four clear steps, from your first message to the certified translation in your hands.</p>
+    <div class="proc">
+      <div class="stage-wrap">
+        <div class="stage" id="stage" data-s="1" aria-hidden="true">
+          <div class="big-n" id="bigN">01</div>
+          <div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="tag t1">PDF · WhatsApp ✓</div>
+          <div class="tag t2">EN → AR</div>
+          <div class="stamp"><span data-ar="معتمد">CERTIFIED</span></div>
+          <div class="tag t4" data-ar="جاهز للتسليم">Ready to deliver</div>
+        </div>
+      </div>
+      <div class="steps"><div class="pline" aria-hidden="true"><i id="pfill"></i></div>
+        <article class="step on" id="s1" data-s="1"><div class="k">01</div><h3 data-ar="أرسل مستندك عبر واتساب">Send it on WhatsApp</h3><p data-ar="صوّر المستند بوضوح أو أرسله بصيغة PDF، وأخبرنا باللغة المطلوبة والجهة التي سيُقدَّم إليها. نرد عليك بعرض سعر مجاني وموعد تسليم.">Take a clear photo or send the PDF. Tell us the target language and where it will be submitted. We reply with a free quote and a delivery time.</p></article>
+        <article class="step" id="s2" data-s="2"><div class="k">02</div><h3 data-ar="نترجمه بدقة">We translate it</h3><p data-ar="يتولى الترجمة مترجم متخصص في مجال مستندك، قانوني أو طبي أو أكاديمي أو تقني، مع الحفاظ على دقة الأسماء والتواريخ والأرقام.">A translator who knows your field, legal, medical, academic or technical, works through every line and keeps names, dates and numbers exact.</p></article>
+        <article class="step" id="s3" data-s="3"><div class="k">03</div><h3 data-ar="نراجعه ونعتمده">We review and certify it</h3><p data-ar="يراجع لغوي ثانٍ الترجمة مقابل الأصل، ثم تُختم وتُوقَّع كترجمة معتمدة.">A second linguist checks it against the original. Then it is stamped and signed as a certified translation.</p></article>
+        <article class="step" id="s4" data-s="4"><div class="k">04</div><h3 data-ar="تستلمه في الموعد">You receive it on time</h3><p data-ar="المستندات القصيرة جاهزة خلال 24 ساعة، والمشاريع الكبيرة يُتفق على موعد تسليمها قبل البدء.">Short documents are ready within 24 hours. Larger projects get a clear deadline, agreed before we start.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band svc-band" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><h2 data-ar="خدمات الترجمة">Translation services</h2><p class="lead" data-ar="من شهادة الميلاد إلى رسالة الدكتوراه، لكل مستند مترجم يفهم مجاله.">From a birth certificate to a doctoral thesis, every document goes to a translator who knows its field.</p></div>
+      <div class="arrows"><button id="prev" aria-label="Previous"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Next"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Services"></div>
+  </div>
+</section>
+
+<section class="band" id="delivery">
+  <div class="wrap">
+    <h2 data-ar="مواعيد تسليم يمكنك التخطيط عليها">Delivery you can plan around</h2>
+    <div class="times">
+      <div class="time"><div class="disp" data-ar="24 ساعة">24 hours</div><h3 data-ar="الملفات القصيرة">Short files</h3><p data-ar="الشهادات والمستندات ذات الطول المعتاد.">Certificates and standard-length documents.</p></div>
+      <div class="time"><div class="disp" data-ar="موعد محدد">Fixed date</div><h3 data-ar="الملفات الكبيرة">Large files</h3><p data-ar="نتفق معك على موعد تسليم واضح قبل البدء.">A clear deadline is agreed with you before work begins.</p></div>
+      <div class="time"><div class="disp" data-ar="أولوية">Priority</div><h3 data-ar="الطلبات العاجلة">Urgent requests</h3><p data-ar="حسب قدرة الفريق، وقد تُطبَّق رسوم استعجال.">Depending on team capacity. Rush fees may apply.</p></div>
+    </div>
+    <div class="why" id="why"></div>
+  </div>
+</section>
+
+<section class="langs" id="languages">
+  <div class="wrap">
+    <h2 data-ar="أكثر من 20 لغة، بمعيار واحد">20+ languages, one standard</h2>
+  </div>
+  <div class="mq" id="mq1" aria-hidden="true"></div>
+  <div class="mq rev" id="mq2" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="lnames" id="lnames"></p>
+    <a class="btn btn-ghost wa" href="https://wa.me/249999305112" target="_blank" rel="noopener"><span data-ar="تحتاج لغة غير مذكورة؟ اسألنا">Need a language that isn't listed? Ask us</span></a>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="moon" aria-hidden="true"></div>
+  <h2 data-ar="مستندك جاهز للخطوة التالية">Your document, ready for the next step</h2>
+  <p class="lead" data-ar="أرسل مستندك الآن عبر واتساب واحصل على عرض سعر مجاني.">Send it on WhatsApp now and get a free quote.</p>
+  <div class="cta-row">
+    <a class="btn btn-wa wa" href="https://wa.me/249999305112" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-i"/></svg><span data-ar="راسلنا على واتساب">Message us on WhatsApp</span></a>
+    <a class="btn btn-ghost" href="mailto:lingomosaic@proton.me"><span data-ar="راسلنا بالبريد">Email us</span></a>
+  </div>
+  <p class="contact-line"><span dir="ltr">+249 99 930 5112</span> · <span>lingomosaic@proton.me</span></p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <a class="brand" href="#top"><img src="assets/mark.webp" alt="" width="44" height="36"><span><b>Lingo</b>Mosaic</span></a>
+      <p style="margin-top:14px;max-width:44ch" data-ar="مكتب ترجمة معتمدة في بورتسودان. نترجم المستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة.">A certified translation office in Port Sudan, translating legal, medical, academic and official documents in more than 20 languages.</p>
+      <div class="soc">
+        <a href="https://www.facebook.com/share/18zKmt4Zbz/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.44 18.63.07 12 .07S0 5.44 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.38H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.38C19.61 23.03 24 18.06 24 12.07z"/></svg></a>
+        <a href="https://www.instagram.com/lingo_mosaic/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg></a>
+        <a class="wa" href="https://wa.me/249999305112" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-i"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4 data-ar="روابط سريعة">Quick links</h4>
+      <ul><li><a href="#process" data-ar="كيف نعمل">How it works</a></li><li><a href="#services" data-ar="الخدمات">Services</a></li><li><a href="#delivery" data-ar="التسليم">Delivery</a></li><li><a href="#languages" data-ar="اللغات">Languages</a></li></ul>
+    </div>
+    <div>
+      <h4 data-ar="تواصل معنا">Contact</h4>
+      <ul>
+        <li data-ar="السودان، بورتسودان، شارع المطار (H8363+RP)">Airport Street, Port Sudan, Sudan (H8363+RP)</li>
+        <li dir="ltr" style="text-align:start">+249 99 930 5112</li>
+        <li>lingomosaic@proton.me</li>
+        <li data-ar="السبت – الخميس: 9 صباحاً – 6 مساءً">Saturday to Thursday, 9 AM to 6 PM</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy" data-ar="© 2026 لينقو موزاييك. جميع الحقوق محفوظة.">© 2026 LingoMosaic. All rights reserved.</p>
+</footer>
+
+<a class="fab wa" href="https://wa.me/249999305112" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><use href="#wa-i"/></svg></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="wa-i" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.78h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 00-3.48-8.41z"/></defs></svg>
+
+<script>
+{
+const WA='249999305112';
+const NS='http://www.w3.org/2000/svg';
+let lang='en';
+
+const clients=[
+  ['red-sea-university','Red Sea University','جامعة البحر الأحمر'],
+  ['university-of-khartoum','University of Khartoum','جامعة الخرطوم'],
+  ['university-of-gezira','University of Gezira','جامعة الجزيرة'],
+  ['kampala-university','Kampala University','جامعة كمبالا'],
+  ['university-of-juba','University of Juba','جامعة جوبا'],
+  ['ncscr','National Center for Social & Criminal Research','المركز القومي للبحوث الاجتماعية والجنائية'],
+  ['ncr','National Center for Research','المركز القومي للبحوث']
+];
+const ic={
+  legal:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 006 0L5 7zM19 7l-3 7a3.5 3.5 0 006 0l-3-7z"/>',
+  med:'<path d="M20.8 5.6a5.5 5.5 0 00-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 10-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 000-7.8z"/><path d="M8 12h2.5l1-2 2 4 1-2H16"/>',
+  tech:'<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M9 9l-2 2 2 2M15 9l2 2-2 2"/>',
+  mkt:'<path d="M3 11v2a1 1 0 001 1h3l6 5V5L7 10H4a1 1 0 00-1 1zM17 8a5 5 0 010 8"/>',
+  acad:'<path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/>',
+  fin:'<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-7 10 7z"/>',
+  cert:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+  book:'<path d="M2 4h6a4 4 0 014 4v13a3 3 0 00-3-3H2zM22 4h-6a4 4 0 00-4 4v13a3 3 0 013-3h7z"/>',
+  seal:'<circle cx="12" cy="9" r="6"/><path d="M9 14.5L7.5 22 12 19.5 16.5 22 15 14.5M9.5 9l1.8 1.8L14.8 7.3"/>',
+  eye:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11l2 2 4-4"/>',
+  tag:'<path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L2 12V2h10l8.6 8.6a2 2 0 010 2.8z"/><circle cx="7" cy="7" r="1.5"/>',
+  lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>',
+  chat:'<path d="M21 12a8 8 0 01-11.6 7.1L4 20.5l1.4-5A8 8 0 1121 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/>'
+};
+const services=[
+  ['legal','Legal translation','الترجمة القانونية','Contracts, court documents, powers of attorney and official legal correspondence.','العقود والمستندات القضائية والتوكيلات والمراسلات القانونية الرسمية.'],
+  ['cert','Official certificates','الشهادات والوثائق الرسمية','Birth and marriage certificates, passports, IDs and government documents.','شهادات الميلاد والزواج وجوازات السفر والهويات والوثائق الحكومية.'],
+  ['acad','Academic translation','الترجمة الأكاديمية','Degrees, transcripts, research papers, theses and dissertations.','الشهادات الجامعية وكشوف الدرجات والأبحاث والرسائل العلمية.'],
+  ['med','Medical translation','الترجمة الطبية','Medical reports, prescriptions, clinical studies and health records.','التقارير الطبية والوصفات والدراسات السريرية والسجلات الصحية.'],
+  ['tech','Technical translation','الترجمة التقنية','Engineering manuals, specifications, IT documentation and software.','الأدلة الهندسية والمواصفات ووثائق تقنية المعلومات والبرمجيات.'],
+  ['fin','Financial translation','الترجمة المالية','Financial statements, audit reports, bank documents and tax filings.','القوائم المالية وتقارير المراجعة والمستندات البنكية والإقرارات الضريبية.'],
+  ['mkt','Marketing translation','الترجمة التسويقية','Brochures, advertisements, websites and social media campaigns.','الكتيبات والإعلانات والمواقع الإلكترونية وحملات التواصل الاجتماعي.'],
+  ['book','Books and literature','ترجمة الكتب والأدب','Novels, short stories, poetry, non-fiction and creative writing.','الروايات والقصص القصيرة والشعر والكتب غير الروائية والمحتوى الإبداعي.']
+];
+const why=[
+  ['seal','Certified translation','ترجمة معتمدة','Every translation is stamped and signed for official use.','كل ترجمة مختومة وموقّعة للاستخدام الرسمي.'],
+  ['eye','Two-step review','مراجعة على مرحلتين','A second linguist checks each document against the original.','يراجع لغوي ثانٍ كل مستند مقابل الأصل.'],
+  ['tag','Clear pricing','أسعار واضحة','A free quote before we start, with no hidden fees.','عرض سعر مجاني قبل البدء، بلا رسوم خفية.'],
+  ['lock','Full confidentiality','سرية تامة','Your documents and personal details stay private.','مستنداتك وبياناتك الشخصية تبقى سرية.'],
+  ['globe','Ready for official desks','جاهزة للجهات الرسمية','Formatted for embassies, universities and ministries.','منسّقة لتقديمها للسفارات والجامعات والوزارات.'],
+  ['chat','Quick replies','رد سريع','Fast answers on WhatsApp, Saturday to Thursday, 9 AM to 6 PM.','ردود سريعة عبر واتساب من السبت إلى الخميس، 9 صباحاً – 6 مساءً.']
+];
+const langs=[['English','English','الإنجليزية'],['العربية','Arabic','العربية'],['Français','French','الفرنسية'],['Deutsch','German','الألمانية'],['Español','Spanish','الإسبانية'],['Italiano','Italian','الإيطالية'],['Português','Portuguese','البرتغالية'],['Русский','Russian','الروسية'],['中文','Chinese','الصينية'],['日本語','Japanese','اليابانية'],['한국어','Korean','الكورية'],['Türkçe','Turkish','التركية'],['فارسی','Persian','الفارسية'],['हिन्दी','Hindi','الهندية'],['Nederlands','Dutch','الهولندية'],['Svenska','Swedish','السويدية'],['Polski','Polish','البولندية'],['Ελληνικά','Greek','اليونانية'],['አማርኛ','Amharic','الأمهرية'],['Indonesia','Indonesian','الإندونيسية'],['Melayu','Malay','الملايوية'],['ไทย','Thai','التايلاندية'],['Tiếng Việt','Vietnamese','الفيتنامية'],['Українська','Ukrainian','الأوكرانية']];
+
+const svgI=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const waLink=msg=>`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+
+function renderData(){
+  const A=lang==='ar';
+  document.getElementById('logos').innerHTML=clients.map(c=>`<div class="logo" title="${A?c[2]:c[1]}"><img src="assets/clients/${c[0]}.webp" alt="${A?c[2]:c[1]}" loading="lazy" width="76" height="76"></div>`).join('');
+  document.getElementById('rail').innerHTML=services.map(s=>`<article class="card"><div class="ico">${svgI(ic[s[0]])}</div><h3>${A?s[2]:s[1]}</h3><p>${A?s[4]:s[3]}</p><a href="${waLink((A?'مرحباً، أحتاج خدمة: ':'Hello, I need: ')+(A?s[2]:s[1]))}" target="_blank" rel="noopener">${A?'اسأل عن هذه الخدمة':'Ask about this'}<svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>`).join('');
+  document.getElementById('why').innerHTML=why.map(w=>`<div>${svgI(ic[w[0]])}<h3>${A?w[2]:w[1]}</h3><p>${A?w[4]:w[3]}</p></div>`).join('');
+  document.getElementById('lnames').textContent=langs.map(l=>A?l[2]:l[1]).join(' · ');
+}
+function renderMarquee(){
+  const half=langs.slice(0,12),rest=langs.slice(12);
+  const row=list=>{const h=list.map(l=>`<span>${l[0]}</span>`).join('');return h+h;};
+  document.getElementById('mq1').innerHTML=row(half);
+  document.getElementById('mq2').innerHTML=row(rest);
+}
+
+/* language switch */
+const tx=[...document.querySelectorAll('[data-ar]')];
+tx.forEach(el=>el.dataset.en=el.textContent);
+function setLang(l){
+  lang=l;const A=l==='ar';
+  document.documentElement.lang=l;document.documentElement.dir=A?'rtl':'ltr';
+  document.body.classList.toggle('ar',A);
+  tx.forEach(el=>el.textContent=A?el.dataset.ar:el.dataset.en);
+  document.getElementById('langBtn').textContent=A?'EN':'ع';
+  requestAnimationFrame(()=>placeWord&&placeWord());
+  document.querySelectorAll('a.wa').forEach(a=>a.href=waLink(A?'مرحباً، أريد ترجمة مستند':'Hello, I would like to translate a document'));
+  renderData();
+  try{localStorage.setItem('lm-lang',l)}catch(e){}
+}
+document.getElementById('langBtn').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+
+/* nav */
+const nav=document.getElementById('nav'),drawer=document.getElementById('drawer'),menuBtn=document.getElementById('menuBtn');
+menuBtn.addEventListener('click',()=>{const o=drawer.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o);nav.classList.add('solid')});
+drawer.addEventListener('click',e=>{if(e.target.tagName==='A'){drawer.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}});
+
+/* scene: stars, town, reflection */
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const el=(tag,attrs,parent)=>{const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);parent.appendChild(n);return n;};
+const stars=document.getElementById('stars');
+for(let i=0;i<150;i++)el('circle',{cx:(rnd()*1600).toFixed(1),cy:(rnd()*480).toFixed(1),r:(rnd()*1.5+.3).toFixed(2),opacity:(rnd()*.7+.2).toFixed(2)},stars);
+const town=document.getElementById('town'),BASE=702;
+let x=-20;
+while(x<1000){
+  const w=60+rnd()*90,h=70+rnd()*150,y=BASE-h;
+  el('rect',{x,y,width:w,height:h,fill:rnd()>.5?'#0d2646':'#0b2140'},town);
+  el('rect',{x,y,width:w,height:4,fill:'#3d6aa6',opacity:.55},town);
+  el('rect',{x:x+w-10,y,width:10,height:h,fill:'#071830',opacity:.8},town);
+  const cols=Math.max(1,Math.floor(w/34)),rows=Math.max(1,Math.floor(h/48));
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+    if(rnd()<.45)continue;
+    const wx=x+10+c*(w-20)/cols,wy=y+16+r*44,lit=rnd()<.7;
+    el('rect',{x:wx.toFixed(1),y:wy.toFixed(1),width:14,height:20,rx:2,fill:lit?'#ffc66d':'#183559',opacity:lit?(.55+rnd()*.45).toFixed(2):1},town);
+    if(lit)el('rect',{x:(wx-2).toFixed(1),y:(wy+20).toFixed(1),width:18,height:3,fill:'#5b3a22'},town);
+  }
+  if(rnd()<.35)el('rect',{x:x+w*.3,y:y-14,width:w*.4,height:14,fill:'#0d2646'},town);
+  x+=w-4;
+}
+/* minaret */
+el('rect',{x:640,y:BASE-330,width:30,height:330,fill:'#0e2849'},town);
+el('rect',{x:632,y:BASE-260,width:46,height:10,fill:'#14345e'},town);
+el('path',{d:`M640 ${BASE-330} Q655 ${BASE-380} 670 ${BASE-330}Z`,fill:'#0e2849'},town);
+el('circle',{cx:655,cy:BASE-292,r:5,fill:'#ffc66d'},town);
+/* port: containers and cranes */
+const cc=['#8c3b33','#2a5a8c','#a1772d','#3c6e5a','#6b3f6e'];
+for(let i=0;i<26;i++){const cx=1040+(i%13)*34,cy=BASE-18-Math.floor(i/13)*18;el('rect',{x:cx,y:cy,width:32,height:16,fill:cc[Math.floor(rnd()*cc.length)],opacity:.55},town);}
+[[1090,280],[1300,320],[1480,260]].forEach(([cx,h])=>{
+  const g=el('g',{stroke:'#11305a','stroke-width':7,fill:'none','stroke-linecap':'round'},town);
+  el('path',{d:`M${cx} ${BASE} V${BASE-h} M${cx+70} ${BASE} V${BASE-h} M${cx} ${BASE-h*.45} H${cx+70} M${cx-120} ${BASE-h+30} H${cx+150} M${cx+35} ${BASE-h-50} L${cx-120} ${BASE-h+30} M${cx+35} ${BASE-h-50} L${cx+150} ${BASE-h+30} M${cx+35} ${BASE-h-50} V${BASE-h}`},g);
+  el('circle',{cx:cx+35,cy:BASE-h-54,r:5,fill:'#ff6f59'},town);
+});
+el('rect',{x:-20,y:BASE-2,width:1640,height:8,fill:'#061630'},town);
+const refl=document.getElementById('refl');
+for(let i=0;i<14;i++){const w=150-i*9+rnd()*30;el('rect',{x:(1170-w/2+(rnd()-.5)*30).toFixed(1),y:712+i*12,width:w.toFixed(1),height:3,rx:1.5,opacity:(.75-i*.045).toFixed(2)},refl);}
+
+/* giant word: sit its base just behind the rooftops */
+const hero=document.getElementById('hero'),word=document.getElementById('word');
+function placeWord(){
+  const W=hero.clientWidth,H=hero.clientHeight,s=Math.max(W/1600,H/900)*1.03;
+  const bottom=(900-BASE)*s+(W<700?170:24)*s;
+  const copy=document.querySelector('.hero-copy').getBoundingClientRect();
+  const top=copy.bottom-hero.getBoundingClientRect().top+22;
+  const size=Math.max(90,Math.min(W*.27,(H-bottom-top)/.8));
+  word.style.fontSize=size+'px';
+  word.style.bottom=bottom+'px';
+}
+const ro=new ResizeObserver(placeWord);ro.observe(hero);
+
+/* parallax */
+const layers=[...hero.querySelectorAll('[data-d]')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let mx=0,my=0,sy=0,tick=false;
+function paint(){tick=false;layers.forEach(l=>{const d=+l.dataset.d;l.style.transform=`translate3d(${(-mx*d*28).toFixed(1)}px,${(-my*d*14+sy*(1-d)*.35).toFixed(1)}px,0)`;});}
+const ask=()=>{if(!tick){tick=true;requestAnimationFrame(paint)}};
+if(!still){
+  if(matchMedia('(pointer:fine)').matches)hero.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;ask()});
+  addEventListener('scroll',()=>{if(scrollY<innerHeight*1.2){sy=scrollY;ask()}},{passive:true});
+}
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40||drawer.classList.contains('open')),{passive:true});
+
+/* process steps drive the stage */
+const stage=document.getElementById('stage'),bigN=document.getElementById('bigN'),steps=[...document.querySelectorAll('.step')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=e.target.dataset.s;stage.dataset.s=s;bigN.textContent='0'+s;steps.forEach(x=>x.classList.toggle('on',x===e.target));}}),{rootMargin:'-45% 0px -45% 0px'});
+steps.forEach(s=>io.observe(s));
+
+/* services rail */
+const rail=document.getElementById('rail');
+const step=dir=>{const c=rail.querySelector('.card');const w=c?c.offsetWidth+18:320;rail.scrollBy({left:dir*w*(lang==='ar'?-1:1),behavior:still?'auto':'smooth'});};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(lang==='ar'?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();step(lang==='ar'?1:-1)}});
+
+/* active nav link */
+const navLinks=[...document.querySelectorAll('.links a')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+['process','services','delivery','languages','contact'].forEach(id=>io2.observe(document.getElementById(id)));
+
+renderMarquee();
+let saved='en';try{saved=localStorage.getItem('lm-lang')||'en'}catch(e){}
+setLang(saved);
+placeWord();
+}
+</script>
+<script src="assets/lenis.min.js"></script>
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+document.documentElement.classList.add('mo');
+
+/* split headings into masked words */
+function split(el){if(!el||el.dataset.split)return;el.dataset.split=1;const words=el.textContent.trim().split(/\s+/);el.innerHTML=words.map((w,i)=>`<span class="hw"><span style="transition-delay:${(i*.07).toFixed(2)}s">${w.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</span></span>`).join(' ');}
+split($('.hero h1'));
+$$('.band h2,.langs h2,.final h2').forEach(h=>{split(h);h.classList.add('stgh');});
+
+/* reveal targets */
+$$('.band .lead,.final .lead,.final .cta-row,.contact-line,.lnames,.langs .btn,.clients>p,.stage-wrap,.svc-head .arrows').forEach(e=>e.dataset.rv='');
+$$('.band h2,.langs h2,.final h2').forEach(e=>e.dataset.rv='h');
+['#logos','#rail','.times','#why'].forEach(s=>{const e=$(s);if(e){e.classList.add('stg');e.dataset.rv='s';}});
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('[data-rv]').forEach(e=>rvIO.observe(e));
+/* headings use the .in on the h2 itself */
+const style=document.createElement('style');style.textContent='.mo h2[data-rv]{opacity:1!important;transform:none!important}';document.head.appendChild(style);
+
+/* living scene details */
+if(!still){
+  $$('#stars circle').forEach((c,i)=>{if(i%4===0){c.classList.add('tw');c.style.animationDelay=(-(i*37%300)/100)+'s';c.style.animationDuration=(2+(i%5)*.6)+'s';}});
+  $$('#refl rect').forEach((r,i)=>{r.classList.add('shim');r.style.animationDelay=(-i*.37)+'s';r.style.animationDuration=(2.2+(i%4)*.5)+'s';});
+  $$('#town rect[fill="#ffc66d"]').forEach((w,i)=>{if(i%9===3){w.classList.add('flick');w.style.animationDelay=(-i*.71)+'s';w.style.animationDuration=(6+(i%5))+'s';}});
+  $$('#town circle[fill="#ff6f59"]').forEach((c,i)=>{c.classList.add('blink');c.style.animationDelay=(-i*.6)+'s';});
+}
+
+/* loader then entrance */
+const loader=$('#loader'),bar=$('#ldBar'),shade=$('#heroShade');
+let started=false;
+function start(){
+  if(started)return;started=true;
+  shade.classList.add('intro');
+  requestAnimationFrame(()=>{document.body.classList.add('ready');shade.style.opacity=0;});
+  if(loader)loader.classList.add('out');
+  countUp();
+  setTimeout(()=>{shade.classList.remove('intro');heroDone=true;},2100);
+  $$('.word span').forEach((s,i)=>s.addEventListener('animationend',()=>{s.style.animation='none';s.style.opacity=1;},{once:true}));
+}
+let heroDone=still;
+if(still){document.body.classList.add('ready');shade.style.opacity=0;loader&&loader.remove();}
+else{
+  let p=0;const t0=performance.now();
+  const fillBar=()=>{p=Math.min(1,(performance.now()-t0)/1300);bar.style.transform=`scaleX(${p})`;if(p<1)requestAnimationFrame(fillBar);};
+  fillBar();
+  const go=()=>setTimeout(start,Math.max(0,1350-(performance.now()-t0)));
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);else addEventListener('load',go);
+  setTimeout(start,3200);
+}
+
+/* count up */
+function countUp(){
+  $$('.stat .n').forEach((n,k)=>{
+    const raw=n.textContent,num=parseInt(raw.replace(/[^\d]/g,''),10),suf=raw.replace(/[\d,]/g,'');
+    if(!num||still)return;
+    const t0=performance.now()+900+k*150,dur=1800;
+    const step=now=>{const t=clamp((now-t0)/dur,0,1),e=1-Math.pow(1-t,4);n.textContent=Math.round(num*e).toLocaleString('en')+suf;if(t<1)requestAnimationFrame(step);};
+    n.textContent='0'+suf;requestAnimationFrame(step);
+  });
+}
+
+/* smooth scrolling */
+let lenis=null;
+if(!still&&window.Lenis){
+  lenis=new Lenis({duration:1.25,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true});
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=id.length>1?$(id):null;if(id==='#top'||t){e.preventDefault();lenis.scrollTo(id==='#top'?0:t,{offset:id==='#top'?0:-76});}}));
+}
+
+/* scroll-driven effects in one loop */
+const hero=$('#hero'),copy=$('.hero-copy'),wordSpans=$$('.word span'),prog=$('.progress'),nav=$('#nav'),drawer=$('#drawer');
+const steps=$('.steps'),pfill=$('#pfill'),fmoon=$('.final .moon'),final=$('#contact');
+const mqs=$$('.mq');let mqX=mqs.map(()=>0),lastY=scrollY,vel=0,lastDir=0;
+mqs.forEach(m=>m.style.animation='none');
+function frame(time){
+  if(lenis)lenis.raf(time);
+  const y=scrollY,H=innerHeight,max=document.documentElement.scrollHeight-H;
+  const dy=y-lastY;lastY=y;vel+=(dy-vel)*.12;
+  prog.style.transform=`scaleX(${max>0?y/max:0})`;
+  /* nav hides on the way down */
+  if(Math.abs(dy)>2&&!drawer.classList.contains('open')){const dir=dy>0?1:-1;if(dir!==lastDir){lastDir=dir;}nav.classList.toggle('hide',dir>0&&y>H*.6);}
+  if(!still){
+    /* hero exit */
+    const h=clamp(y/hero.offsetHeight,0,1);
+    copy.style.transform=`translate3d(0,${(-h*120).toFixed(1)}px,0)`;copy.style.opacity=(1-h*1.6).toFixed(3);
+    if(heroDone){shade.style.opacity=(h*.75).toFixed(3);wordSpans.forEach((s,i)=>{s.style.transform=`translate3d(${((i-2)*h*80).toFixed(1)}px,${(h*30*(i%2?1:-1)).toFixed(1)}px,0)`;});}
+    /* process line */
+    if(steps){const r=steps.getBoundingClientRect();pfill.style.transform=`scaleY(${clamp((H*.5-r.top)/r.height,0,1).toFixed(3)})`;}
+    /* final moon rises */
+    if(final){const r=final.getBoundingClientRect();const f=clamp(1-(r.top/H),0,1.4);fmoon.style.transform=`translate3d(0,${((1-f)*90).toFixed(1)}px,0) scale(${(.85+f*.15).toFixed(3)})`;}
+    /* language rows react to scroll speed */
+    mqs.forEach((m,i)=>{const half=m.scrollWidth/2||1;const dir=i?1:-1;mqX[i]+=dir*(.45+Math.min(Math.abs(vel)*.35,14));if(mqX[i]<=-half)mqX[i]+=half;if(mqX[i]>0)mqX[i]-=half;m.style.transform=`translate3d(${mqX[i].toFixed(1)}px,0,0) skewX(${clamp(-vel*.25,-10,10).toFixed(2)}deg)`;});
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* magnetic buttons, tilting cards and stage */
+if(fine&&!still){
+  $$('.btn,.arrows button,.fab').forEach(b=>{
+    b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();const x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transition='transform .2s ease-out';b.style.transform=`translate(${(x*.22).toFixed(1)}px,${(y*.32).toFixed(1)}px)`;});
+    b.addEventListener('pointerleave',()=>{b.style.transition='transform .6s cubic-bezier(.16,1,.3,1)';b.style.transform='';});
+  });
+  const rail=$('#rail');
+  rail.addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c||rail.classList.contains('drag'))return;const r=c.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;c.classList.add('tilting');c.style.setProperty('--mx',(px*100)+'%');c.style.setProperty('--my',(py*100)+'%');c.style.transform=`translateY(-6px) rotateX(${((.5-py)*10).toFixed(2)}deg) rotateY(${((px-.5)*12).toFixed(2)}deg)`;});
+  rail.addEventListener('pointerout',e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget)){c.classList.remove('tilting');c.style.transform='';}});
+  /* drag to scroll */
+  let down=false,sx=0,sl=0,moved=0;
+  rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=rail.scrollLeft;});
+  addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-sx;moved=Math.max(moved,Math.abs(d));if(moved>6){rail.classList.add('drag');rail.scrollLeft=sl-d;}});
+  addEventListener('pointerup',()=>{if(!down)return;down=false;setTimeout(()=>rail.classList.remove('drag'),0);});
+  const stage=$('#stage');
+  stage.parentElement.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();const px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;stage.style.transform=`perspective(1000px) rotateX(${(-py*8).toFixed(2)}deg) rotateY(${(px*10).toFixed(2)}deg)`;});
+  stage.parentElement.addEventListener('pointerleave',()=>stage.style.transform='');
+}
+
+/* stage number rolls when the step changes */
+const bigN=$('#bigN'),paper=$('.paper');
+if(!still&&bigN.animate)new MutationObserver(()=>{
+  bigN.animate([{transform:'translateY(40%)',opacity:0,filter:'blur(6px)'},{transform:'none',opacity:1,filter:'blur(0)'}],{duration:700,easing:'cubic-bezier(.16,1,.3,1)'});
+}).observe($('#stage'),{attributes:true,attributeFilter:['data-s']});
+}
+</script>
+
+</body>
+</html>
