@@ -1,0 +1,59 @@
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="{{ '/' | lurl(lang) }}" aria-label="{{ 'nav.brandHome' | tr(lang) }}"><img src="/assets/mark.webp" alt="" width="44" height="36" loading="lazy"><span><b>Lingo</b>Mosaic</span></a>
+        <p class="about">{{ "lbl.footerAbout" | tr(lang) }}</p>
+        <div class="soc">
+          <a href="{{ site.social.facebook }}" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.44 18.63.07 12 .07S0 5.44 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.38H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.38C19.61 23.03 24 18.06 24 12.07z"/></svg></a>
+          <a href="{{ site.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg></a>
+          <a href="{{ waMsg | wa }}" target="_blank" rel="noopener" aria-label="WhatsApp">{{ m.waIcon() }}</a>
+        </div>
+      </div>
+      <nav aria-labelledby="f-svc"><h2 id="f-svc">{{ "nav.services" | tr(lang) }}</h2><ul>
+        <li><a href="{{ '/services/' | lurl(lang) }}">{{ "nav.allServices" | tr(lang) }}</a></li>
+        {%- for s in services %}<li><a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}">{{ s.title | t(lang) }}</a></li>{% endfor %}
+      </ul></nav>
+      <nav aria-labelledby="f-doc"><h2 id="f-doc">{{ "nav.documents" | tr(lang) }}</h2><ul>
+        <li><a href="{{ '/documents/' | lurl(lang) }}">{{ "nav.allDocuments" | tr(lang) }}</a></li>
+        {%- for d in documents %}<li><a href="{{ ('/documents/' + d.slug + '/') | lurl(lang) }}">{{ d.short | t(lang) }}</a></li>{% endfor %}
+      </ul></nav>
+      <nav aria-labelledby="f-res"><h2 id="f-res">{{ "nav.embassies" | tr(lang) }}</h2><ul>
+        <li><a href="{{ '/embassies/' | lurl(lang) }}">{{ "nav.allEmbassies" | tr(lang) }}</a></li>
+        {%- for e in embassies %}<li><a href="{{ ('/embassies/' + e.slug + '/') | lurl(lang) }}">{{ e.title | t(lang) }}</a></li>{% endfor %}
+      </ul>
+      <h2 style="margin-top:24px">{{ "nav.guides" | tr(lang) }}</h2><ul>
+        <li><a href="{{ '/guides/' | lurl(lang) }}">{{ "nav.guides" | tr(lang) }}</a></li>
+        {%- for g in guides.items %}<li><a href="{{ ('/guides/' + g.slug + '/') | lurl(lang) }}">{{ g.short | t(lang) }}</a></li>{% endfor %}
+      </ul></nav>
+      <nav aria-labelledby="f-co"><h2 id="f-co">{{ "h.company" | tr(lang) }}</h2><ul>
+        <li><a href="{{ '/about/' | lurl(lang) }}">{{ "nav.aboutUs" | tr(lang) }}</a></li>
+        <li><a href="{{ '/quality/' | lurl(lang) }}">{{ "nav.quality" | tr(lang) }}</a></li>
+        <li><a href="{{ '/pricing/' | lurl(lang) }}">{{ "nav.pricing" | tr(lang) }}</a></li>
+        <li><a href="{{ '/quote/' | lurl(lang) }}">{{ "nav.quote" | tr(lang) }}</a></li>
+        <li><a href="{{ '/abroad/' | lurl(lang) }}">{{ "nav.abroad" | tr(lang) }}</a></li>
+        <li><a href="{{ '/business/' | lurl(lang) }}">{{ "nav.business" | tr(lang) }}</a></li>
+        <li><a href="{{ '/languages/' | lurl(lang) }}">{{ "nav.languages" | tr(lang) }}</a></li>
+        <li><a href="{{ '/faq/' | lurl(lang) }}">{{ "nav.faq" | tr(lang) }}</a></li>
+        <li><a href="{{ '/careers/' | lurl(lang) }}">{{ "nav.careers" | tr(lang) }}</a></li>
+        <li><a href="{{ '/contact/' | lurl(lang) }}">{{ "nav.contact" | tr(lang) }}</a></li>
+        <li><a href="{{ '/privacy/' | lurl(lang) }}">{{ "nav.privacy" | tr(lang) }}</a></li>
+        <li><a href="{{ '/terms/' | lurl(lang) }}">{{ "nav.terms" | tr(lang) }}</a></li>
+      </ul></nav>
+    </div>
+    <div class="fcontact">
+      <div><h3>{{ "lbl.address" | tr(lang) }}</h3><p>{{ site.address | t(lang) }} <span dir="ltr">({{ site.plusCode }})</span></p></div>
+      <div><h3>{{ "lbl.phone" | tr(lang) }} / WhatsApp</h3><p><a href="tel:{{ site.phoneE164 }}" dir="ltr">{{ site.phone }}</a></p><h3 style="margin-top:12px">{{ "lbl.email" | tr(lang) }}</h3><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+      <div><h3>{{ "lbl.hours" | tr(lang) }}</h3><p>{{ site.hours | t(lang) }}</p></div>
+      <div><h3>{{ "h.payment" | tr(lang) }}</h3>{{ m.payment(true) }}</div>
+    </div>
+    <div class="copy"><p>{{ "lbl.copyright" | tr(lang) }}</p><p><a href="{{ '/privacy/' | lurl(lang) }}">{{ "nav.privacy" | tr(lang) }}</a> · <a href="{{ '/terms/' | lurl(lang) }}">{{ "nav.terms" | tr(lang) }}</a></p></div>
+  </div>
+</footer>
+
+<a class="fab" href="{{ waMsg | wa }}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><use href="#wa-i"/></svg></a>
+<nav class="mbar" aria-label="{{ 'cta.whatsapp' | tr(lang) }} · {{ 'cta.call' | tr(lang) }} · {{ 'nav.quote' | tr(lang) }}">
+  <a class="m-wa" href="{{ waMsg | wa }}" target="_blank" rel="noopener">{{ m.waIcon() }}<span>{{ "cta.whatsapp" | tr(lang) }}</span></a>
+  <a class="m-call" href="tel:{{ site.phoneE164 }}">{% icon "phone" %}<span>{{ "cta.call" | tr(lang) }}</span></a>
+  <a class="m-quote" href="{{ '/quote/' | lurl(lang) }}">{% icon "tag" %}<span>{{ "nav.quote" | tr(lang) }}</span></a>
+</nav>

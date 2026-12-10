@@ -1,0 +1,26 @@
+[
+  {
+    "id": "translator-1",
+    "name": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "role": { "ar": "مترجم معتمد", "en": "Certified translator" },
+    "languages": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "qualification": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "photo": "TODO-LM"
+  },
+  {
+    "id": "translator-2",
+    "name": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "role": { "ar": "مترجم ومراجع لغوي", "en": "Translator and reviewer" },
+    "languages": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "qualification": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "photo": "TODO-LM"
+  },
+  {
+    "id": "translator-3",
+    "name": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "role": { "ar": "مترجم فوري", "en": "Interpreter" },
+    "languages": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "qualification": { "ar": "TODO-LM", "en": "TODO-LM" },
+    "photo": "TODO-LM"
+  }
+]

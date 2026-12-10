@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "gulf-states",
+    "icon": "landmark",
+    "lastReviewed": "TODO-LM",
+    "title": { "ar": "دول الخليج", "en": "Gulf states" },
+    "summary": { "ar": "السعودية والإمارات وقطر وعُمان والكويت والبحرين: ترجمة مستندات العمل والإقامة والمعادلة ولمّ الشمل.", "en": "Saudi Arabia, UAE, Qatar, Oman, Kuwait and Bahrain: translating documents for work, residency, equivalency and family visas." },
+    "intro": {
+      "ar": "يسافر كثير من السودانيين إلى دول الخليج للعمل أو الالتحاق بأسرهم، وتطلب هذه الدول عادةً ملفاً من الوثائق المترجمة والموثّقة. نساعدك في ترجمة هذا الملف وتجهيزه بالترتيب الصحيح، ونوضح لك أين يأتي دور التوثيق.",
+      "en": "Many Sudanese travel to the Gulf to work or to join family, and these countries usually ask for a file of translated and attested documents. We translate that file, help you put it in the right order, and explain where attestation fits in."
+    },
+    "countries": { "ar": ["المملكة العربية السعودية", "الإمارات العربية المتحدة", "قطر", "سلطنة عُمان", "الكويت", "البحرين"], "en": ["Saudi Arabia", "United Arab Emirates", "Qatar", "Oman", "Kuwait", "Bahrain"] },
+    "purposes": { "ar": ["تأشيرات العمل وعقود التوظيف", "معادلة الشهادات والتسجيل في الهيئات المهنية", "الإقامة وتأشيرات الزيارة العائلية", "لمّ شمل الأسرة وإضافة التابعين", "الدراسة في الجامعات"], "en": ["Work visas and employment contracts", "Degree equivalency and professional registration", "Residency and family visit visas", "Family reunion and adding dependants", "University study"] },
+    "documents": ["university-degree", "academic-transcript", "police-clearance", "birth-certificate", "marriage-certificate", "medical-report", "driving-licence", "passport"],
+    "steps": [
+      { "title": { "ar": "تجهيز الأصل", "en": "Prepare the original" }, "body": { "ar": "استخرج نسخة حديثة من الوثيقة إن لزم، وتأكد من وضوح الأختام والتواريخ. بعض الوثائق مثل الشهادات الجامعية تُوثَّق من الجهة المُصدِرة أولاً.", "en": "Get a recent copy of the document if needed and check that stamps and dates are clear. Some documents, such as degrees, are first attested by the issuing body." } },
+      { "title": { "ar": "الترجمة المعتمدة", "en": "Certified translation" }, "body": { "ar": "نترجم الوثيقة ونختمها ونوقّعها مع إقرار المترجم، بالأسماء كما في جواز سفرك.", "en": "We translate the document and stamp and sign it with the translator's statement, using the names as they appear in your passport." } },
+      { "title": { "ar": "التوثيق في السودان", "en": "Attestation in Sudan" }, "body": { "ar": "تُوثَّق الوثيقة أو ترجمتها عادةً لدى الوزارة المختصة ثم وزارة الخارجية السودانية. نساعدك في هذه الخطوة.", "en": "The document or its translation is usually attested by the relevant ministry and then the Sudanese Ministry of Foreign Affairs. We help you with this step." } },
+      { "title": { "ar": "تصديق السفارة والتقديم", "en": "Embassy legalisation and submission" }, "body": { "ar": "تطلب كثير من دول الخليج تصديق سفارتها أو قنصليتها قبل التقديم، وقد تطلب جهة العمل أو الجهة الرسمية هناك خطوات إضافية. تأكد منها قبل البدء.", "en": "Many Gulf states require legalisation by their embassy or consulate before you submit, and the employer or authority there may ask for further steps. Confirm these before you start." } }
+    ],
+    "role": { "ar": ["نترجم ملفك كاملاً بتهجئة موحّدة للأسماء", "نختم كل صفحة ونوقّعها مع إقرار المترجم", "نساعدك في توثيق الترجمة لدى الوزارات السودانية", "نصحّح الترجمة مجاناً إذا طلبت الجهة تعديلها"], "en": ["Translate your whole file with consistent name spelling", "Stamp and sign every page with the translator's statement", "Help you attest the translation at Sudanese ministries", "Correct the translation free of charge if an authority asks for changes"] },
+    "tips": { "ar": ["رتّب ملفك كاملاً قبل البدء حتى لا تترجم وثيقة مرتين.", "تحقق من متطلبات جهة العمل أو الجهة الرسمية في الدولة المقصودة، فقد تختلف عن متطلبات السفارة.", "احتفظ بنسخ ممسوحة واضحة من كل وثيقة بعد ترجمتها وتوثيقها."], "en": ["Plan the whole file before you start so you never translate a document twice.", "Check what the employer or authority in the destination country needs; it may differ from the embassy's list.", "Keep clear scans of every document once it is translated and attested."] },
+    "guides": ["degree-attestation-gulf", "birth-marriage-attestation"],
+    "faqs": [
+      { "q": { "ar": "هل تكفي ترجمتكم أم أحتاج تصديق السفارة؟", "en": "Is your translation enough, or do I need embassy legalisation?" }, "a": { "ar": "ترجمتنا المعتمدة خطوة أساسية، لكن كثيراً من دول الخليج تطلب أيضاً توثيقاً سودانياً ثم تصديق سفارتها. تأكد من متطلبات الجهة المستلمة.", "en": "Our certified translation is an essential step, but many Gulf states also require Sudanese attestation and then their embassy's legalisation. Check with the receiving authority." } },
+      { "q": { "ar": "هل تعرفون الرسوم ومدة التصديق في السفارة؟", "en": "Do you know the embassy's fees and processing time?" }, "a": { "ar": "لا نذكرها لأنها تتغير وتختلف من دولة لأخرى. تأكد منها مباشرة لدى السفارة أو القنصلية.", "en": "We do not state them because they change and vary by country. Confirm them directly with the embassy or consulate." } },
+      { "q": { "ar": "هل أترجم إلى العربية أم الإنجليزية؟", "en": "Should I translate into Arabic or English?" }, "a": { "ar": "يعتمد على لغة الوثيقة وطلب الجهة. الوثائق الصادرة بالإنجليزية تُطلب ترجمتها إلى العربية غالباً في دول الخليج. اسأل الجهة أو أخبرنا بها لننصحك.", "en": "It depends on the document's language and the authority's request. Documents issued in English often need an Arabic translation in the Gulf. Ask the authority, or tell us which one and we will advise." } }
+    ]
+  },
+  {
+    "slug": "egypt",
+    "icon": "flag",
+    "lastReviewed": "TODO-LM",
+    "title": { "ar": "مصر", "en": "Egypt" },
+    "summary": { "ar": "ترجمة المستندات للإقامة والدراسة والعلاج والعمل في مصر.", "en": "Translating documents for residency, study, treatment and work in Egypt." },
+    "intro": {
+      "ar": "مصر من أكثر الوجهات التي يقصدها السودانيون للإقامة والدراسة والعلاج. ومع أن العربية لغة مشتركة، فإن بعض الوثائق الصادرة بلغة أخرى أو المطلوبة لجهات بعينها تحتاج ترجمة معتمدة وتوثيقاً. نساعدك في تجهيز ما تحتاجه قبل السفر أو من داخل مصر.",
+      "en": "Egypt is one of the most common destinations for Sudanese moving for residency, study or treatment. Arabic is shared, but documents issued in another language, or requested by particular bodies, still need a certified translation and attestation. We help you prepare what you need, before you travel or from inside Egypt."
+    },
+    "countries": { "ar": ["مصر"], "en": ["Egypt"] },
+    "purposes": { "ar": ["الإقامة للأسرة أو الدراسة", "الالتحاق بالجامعات والمدارس", "معادلة الشهادات", "العلاج في المستشفيات", "العمل والتسجيل المهني"], "en": ["Residency for families or students", "University and school enrolment", "Degree equivalency", "Hospital treatment", "Work and professional registration"] },
+    "documents": ["birth-certificate", "marriage-certificate", "academic-transcript", "university-degree", "passport", "medical-report", "bank-statement"],
+    "steps": [
+      { "title": { "ar": "اعرف متطلبات الجهة", "en": "Find out what the body needs" }, "body": { "ar": "اسأل الجامعة أو إدارة الإقامة أو المستشفى عن قائمة المستندات الحالية واللغة المطلوبة.", "en": "Ask the university, residency office or hospital for its current list of documents and the language it needs." } },
+      { "title": { "ar": "التوثيق في السودان", "en": "Attestation in Sudan" }, "body": { "ar": "تُوثَّق الشهادات الدراسية عادةً من الجهة المُصدِرة ووزارة التعليم العالي ثم وزارة الخارجية. قد تحتاج بعض الوثائق تصديق السفارة المصرية.", "en": "Academic certificates are usually attested by the issuing body, the Ministry of Higher Education and then the Ministry of Foreign Affairs. Some documents may also need legalisation by the Egyptian embassy." } },
+      { "title": { "ar": "الترجمة المعتمدة", "en": "Certified translation" }, "body": { "ar": "نترجم ما يحتاج ترجمة من الوثائق ونختمه ونوقّعه، ويمكن إرسال الترجمة إليك بصيغة PDF إن كنت في مصر.", "en": "We translate the documents that need it and stamp and sign them. If you are already in Egypt, we can send the translation as a PDF." } },
+      { "title": { "ar": "التقديم", "en": "Submit" }, "body": { "ar": "قدّم الملف للجهة المصرية المعنية مع الأصول، واحتفظ بنسخ من كل شيء.", "en": "Submit the file to the Egyptian body with the originals, and keep copies of everything." } }
+    ],
+    "role": { "ar": ["نترجم الوثائق التي تحتاج ترجمة ونوضح لك ما لا يحتاجها", "نختم كل صفحة ونوقّعها مع إقرار المترجم", "نساعدك في التوثيق لدى الوزارات السودانية", "نرسل لك الترجمة بصيغة PDF أينما كنت"], "en": ["Translate the documents that need it and tell you which do not", "Stamp and sign every page with the translator's statement", "Help with attestation at Sudanese ministries", "Send you the translation as a PDF wherever you are"] },
+    "tips": { "ar": ["جهّز ملفك الدراسي كاملاً قبل السفر، فتوثيقه من داخل السودان أسهل غالباً.", "تأكد من اسمك في كل الوثائق وطابقه مع جواز السفر.", "اسأل الجامعة إن كانت تطلب ترجمة الوثائق العربية أصلاً، فكثير منها لا يحتاج ترجمة."], "en": ["Prepare your full academic file before you travel; attesting it from inside Sudan is usually easier.", "Check that your name matches your passport on every document.", "Ask the university whether Arabic documents need translating at all; many do not."] },
+    "guides": ["egypt-residency-university", "birth-marriage-attestation"],
+    "faqs": [
+      { "q": { "ar": "وثائقي بالعربية، فهل تحتاج ترجمة لمصر؟", "en": "My documents are in Arabic. Do they need translating for Egypt?" }, "a": { "ar": "غالباً لا تحتاج الوثائق العربية ترجمة، لكنها قد تحتاج توثيقاً. الوثائق الصادرة بلغة أخرى، أو التي تطلبها جهة بلغة أجنبية، تحتاج ترجمة.", "en": "Arabic documents usually do not need translating, though they may need attestation. Documents issued in another language, or requested in a foreign language, do." } },
+      { "q": { "ar": "أنا في مصر الآن، فهل يمكنني الطلب؟", "en": "I am in Egypt now. Can I still order?" }, "a": { "ar": "نعم. أرسل نسخة ممسوحة عبر واتساب وادفع بالطريقة المناسبة لك، ونرسل لك الترجمة المختومة بصيغة PDF. راجع صفحة الطلب من الخارج.", "en": "Yes. Send a scan on WhatsApp, pay the way that suits you, and we send the stamped translation as a PDF. See our page on ordering from abroad." } },
+      { "q": { "ar": "هل تعرفون شروط الإقامة الحالية؟", "en": "Do you know the current residency rules?" }, "a": { "ar": "الشروط تتغير، لذلك لا نذكرها هنا. تأكد منها لدى الجهة المصرية المختصة.", "en": "Rules change, so we do not state them here. Confirm them with the relevant Egyptian authority." } }
+    ]
+  },
+  {
+    "slug": "europe-uk-north-america",
+    "icon": "plane",
+    "lastReviewed": "TODO-LM",
+    "title": { "ar": "أوروبا وبريطانيا وأمريكا الشمالية", "en": "Europe, UK & North America" },
+    "summary": { "ar": "تأشيرات شنغن والمملكة المتحدة وكندا والولايات المتحدة: الدراسة والزيارة والعمل ولمّ الشمل والهجرة.", "en": "Schengen, UK, Canada and USA: study, visit, work, family and immigration applications." },
+    "intro": {
+      "ar": "تطلب سفارات أوروبا وبريطانيا وكندا والولايات المتحدة عادةً أن تكون كل وثيقة غير مكتوبة بالإنجليزية أو بلغة الدولة مصحوبةً بترجمة كاملة ودقيقة، مع بيانات المترجم. نترجم ملفك كاملاً بتهجئة موحّدة للأسماء ونضمّن إقرار المترجم بالدقة في كل ترجمة.",
+      "en": "Embassies of European countries, the UK, Canada and the USA usually require every document not in English or the country's language to come with a full, accurate translation and the translator's details. We translate your whole file with consistent name spelling and include the translator's statement of accuracy with every translation."
+    },
+    "countries": { "ar": ["دول منطقة شنغن", "المملكة المتحدة", "كندا", "الولايات المتحدة"], "en": ["Schengen countries", "United Kingdom", "Canada", "United States"] },
+    "purposes": { "ar": ["تأشيرات الزيارة والسياحة", "تأشيرات الدراسة والقبول الجامعي", "تأشيرات العمل", "لمّ شمل الأسرة وتأشيرات الأزواج", "الهجرة واللجوء والإقامة الدائمة"], "en": ["Visit and tourist visas", "Student visas and university admission", "Work visas", "Family reunion and spouse visas", "Immigration, asylum and permanent residency"] },
+    "documents": ["birth-certificate", "marriage-certificate", "bank-statement", "police-clearance", "university-degree", "academic-transcript", "national-id", "medical-report"],
+    "steps": [
+      { "title": { "ar": "راجع قائمة المستندات الرسمية", "en": "Check the official document list" }, "body": { "ar": "اعتمد على الموقع الرسمي للسفارة أو جهة الهجرة، أو مركز التأشيرات المعتمد، لمعرفة القائمة الحالية وشروط الترجمة.", "en": "Use the official website of the embassy, the immigration authority or the approved visa centre to find the current list and translation rules." } },
+      { "title": { "ar": "الترجمة المعتمدة", "en": "Certified translation" }, "body": { "ar": "نترجم كل وثيقة كاملة، بما فيها الأختام والحواشي، ونرفق إقرار المترجم وبياناته وتاريخ الترجمة.", "en": "We translate every document in full, including stamps and notes, and include the translator's statement, details and the date of translation." } },
+      { "title": { "ar": "التوثيق إن طُلب", "en": "Attestation if required" }, "body": { "ar": "بعض الجهات تطلب توثيق الأصل أو الترجمة لدى وزارة الخارجية السودانية. نساعدك إن كانت جهتك تطلب ذلك.", "en": "Some bodies ask for the original or the translation to be attested by the Sudanese Ministry of Foreign Affairs. We help if yours does." } },
+      { "title": { "ar": "التقديم", "en": "Submit" }, "body": { "ar": "ارفع الترجمة مع صورة الأصل كما تطلب المنصة أو مركز التأشيرات.", "en": "Upload or submit the translation together with a copy of the original, as the portal or visa centre asks." } }
+    ],
+    "role": { "ar": ["نترجم كل وثيقة كاملة دون اختصار", "نرفق إقرار المترجم وبياناته وتاريخ الترجمة", "نسلّم ملفات PDF واضحة جاهزة للرفع على المنصات", "نصحّح الترجمة مجاناً إذا طلبت الجهة تعديلها"], "en": ["Translate every document in full, with nothing summarised", "Include the translator's statement, details and date", "Deliver clear PDFs ready to upload to online portals", "Correct the translation free of charge if an authority asks for changes"] },
+    "tips": { "ar": ["لا تترجم إلا ما تطلبه القائمة الرسمية، لكن ترجم كل وثيقة مطلوبة كاملة.", "اجعل تهجئة اسمك واحدة في كل الوثائق كما في جواز السفر.", "بعض الجهات تقبل ترجمات من مترجمين بعينهم أو تطلب صيغة محددة للإقرار. تأكد من ذلك قبل الطلب."], "en": ["Translate only what the official list asks for, but translate each required document in full.", "Keep one spelling of your name across all documents, as in your passport.", "Some authorities accept translations only from certain translators or require specific wording in the statement. Check before you order."] },
+    "guides": ["schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "هل تقبل سفارات أوروبا وكندا ترجمتكم؟", "en": "Will European and Canadian embassies accept your translation?" }, "a": { "ar": "نُعدّ ترجماتنا بالصيغة التي تطلبها هذه الجهات عادةً: ترجمة كاملة مع إقرار المترجم وبياناته. لكن القبول قرار الجهة نفسها، وبعضها يشترط مترجمين معتمدين لديها. تأكد من شروطها قبل الطلب.", "en": "We prepare translations in the form these bodies usually expect: a complete translation with the translator's statement and details. Acceptance is the authority's decision, and some require translators they have approved. Check their rules before you order." } },
+      { "q": { "ar": "هل تترجمون إلى الفرنسية والألمانية؟", "en": "Do you translate into French and German?" }, "a": { "ar": "نعم، ونترجم إلى أكثر من 20 لغة. اطّلع على صفحة اللغات.", "en": "Yes, and into more than 20 languages. See our languages page." } },
+      { "q": { "ar": "هل أحتاج ترجمة كشف الحساب كله؟", "en": "Do I need the whole bank statement translated?" }, "a": { "ar": "ترجم الفترة التي تطلبها الجهة كاملة. لا نحدد عدد الأشهر لأن ذلك قرار الجهة.", "en": "Translate the full period the authority asks for. We do not set the number of months; the authority does." } }
+    ]
+  },
+  {
+    "slug": "sudanese-authorities",
+    "icon": "seal",
+    "lastReviewed": "TODO-LM",
+    "title": { "ar": "الجهات السودانية", "en": "Sudanese authorities" },
+    "summary": { "ar": "وزارة الخارجية ووزارة العدل ووزارة التعليم العالي والجامعات: الترجمة والتوثيق داخل السودان.", "en": "Ministry of Foreign Affairs, Ministry of Justice, Ministry of Higher Education and universities: translation and attestation inside Sudan." },
+    "intro": {
+      "ar": "قبل أن تصل وثيقتك إلى أي سفارة أو جهة خارجية، تمر غالباً بجهات سودانية: الجامعة التي أصدرتها، ثم وزارة التعليم العالي أو وزارة العدل، ثم وزارة الخارجية. نترجم وثائقك ونساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل بعد إنجازها.",
+      "en": "Before your document reaches any embassy or foreign body, it usually passes through Sudanese authorities: the university that issued it, then the Ministry of Higher Education or the Ministry of Justice, then the Ministry of Foreign Affairs. We translate your documents and help you get the translation attested by the Ministry of Foreign Affairs or Ministry of Justice afterwards."
+    },
+    "countries": { "ar": ["وزارة الخارجية", "وزارة العدل", "وزارة التعليم العالي والبحث العلمي", "الجامعات السودانية"], "en": ["Ministry of Foreign Affairs", "Ministry of Justice", "Ministry of Higher Education and Scientific Research", "Sudanese universities"] },
+    "purposes": { "ar": ["توثيق الشهادات الدراسية للسفر", "توثيق عقود الزواج والتوكيلات", "توثيق الوثائق المدنية للاستخدام في الخارج", "تقديم وثائق أجنبية مترجمة لجهة سودانية", "المعادلة داخل السودان"], "en": ["Attesting academic certificates for travel", "Attesting marriage contracts and powers of attorney", "Attesting civil documents for use abroad", "Submitting translated foreign documents to a Sudanese body", "Equivalency inside Sudan"] },
+    "documents": ["university-degree", "academic-transcript", "birth-certificate", "marriage-certificate", "power-of-attorney", "police-clearance"],
+    "steps": [
+      { "title": { "ar": "الجهة المُصدِرة", "en": "The issuing body" }, "body": { "ar": "الجامعة أو المحكمة أو السجل المدني الذي أصدر الوثيقة، وقد يُطلب منه ختم أو إفادة.", "en": "The university, court or civil registry that issued the document, which may need to add a stamp or letter." } },
+      { "title": { "ar": "الوزارة المختصة", "en": "The relevant ministry" }, "body": { "ar": "وزارة التعليم العالي للشهادات الدراسية، ووزارة العدل للعقود والتوكيلات والوثائق القانونية، حسب نوع الوثيقة.", "en": "The Ministry of Higher Education for academic certificates, and the Ministry of Justice for contracts, powers of attorney and legal documents, depending on the document." } },
+      { "title": { "ar": "الترجمة المعتمدة", "en": "Certified translation" }, "body": { "ar": "نترجم الوثيقة ونختمها ونوقّعها مع إقرار المترجم. يختلف موضع الترجمة في التسلسل حسب الجهة النهائية، فبعضها يطلب الترجمة بعد التوثيق وبعضها قبله.", "en": "We translate the document and stamp and sign it with the translator's statement. Where translation falls in the sequence depends on the final authority: some want it after attestation, some before." } },
+      { "title": { "ar": "وزارة الخارجية", "en": "Ministry of Foreign Affairs" }, "body": { "ar": "غالباً آخر جهة سودانية في التسلسل قبل السفارة الأجنبية. نساعدك في توثيق الترجمة لديها.", "en": "Usually the last Sudanese step before the foreign embassy. We help you get the translation attested there." } }
+    ],
+    "role": { "ar": ["نترجم الوثيقة ونختمها ونوقّعها", "نوضح لك الترتيب المعتاد للتوثيق حسب نوع الوثيقة", "نساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل", "نصحّح الترجمة مجاناً إذا طلبت الجهة تعديلها"], "en": ["Translate, stamp and sign your document", "Explain the usual attestation order for your type of document", "Help you attest the translation at the Ministry of Foreign Affairs or Ministry of Justice", "Correct the translation free of charge if an authority asks for changes"] },
+    "tips": { "ar": ["ابدأ بالسؤال عن الجهة النهائية التي ستستلم الوثيقة، فهي تحدد الترتيب كله.", "احمل الأصول ونسخاً منها عند مراجعة أي وزارة.", "اسأل عن مواعيد العمل والرسوم الحالية لدى كل وزارة قبل الذهاب."], "en": ["Start by asking the final receiving body what it needs; that decides the whole order.", "Carry the originals and copies when you visit any ministry.", "Ask each ministry about its current hours and fees before you go."] },
+    "guides": ["birth-marriage-attestation", "degree-attestation-gulf"],
+    "faqs": [
+      { "q": { "ar": "هل تقومون بالتوثيق نيابة عني؟", "en": "Do you do the attestation for me?" }, "a": { "ar": "نساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل، ونوضح لك ما يلزم. تواصل معنا لمعرفة تفاصيل المساعدة المتاحة لملفك.", "en": "We help you get the translation attested at the Ministry of Foreign Affairs or Ministry of Justice and explain what is required. Contact us to find out what help is available for your file." } },
+      { "q": { "ar": "هل التوثيق قبل الترجمة أم بعدها؟", "en": "Does attestation come before or after translation?" }, "a": { "ar": "يختلف حسب الوثيقة والجهة النهائية. لذلك نسألك دائماً أين ستقدّم الوثيقة قبل أن نبدأ.", "en": "It depends on the document and the final authority. That is why we always ask where the document will be submitted before we start." } },
+      { "q": { "ar": "ما رسوم التوثيق؟", "en": "What are the attestation fees?" }, "a": { "ar": "رسوم التوثيق تحددها الوزارات وتتغير، فلا نذكرها هنا. تأكد منها لدى الوزارة.", "en": "Attestation fees are set by the ministries and change, so we do not list them here. Confirm with the ministry." } }
+    ]
+  }
+]

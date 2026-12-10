@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "legal-translation",
+    "icon": "legal",
+    "title": { "ar": "الترجمة القانونية", "en": "Legal translation" },
+    "summary": { "ar": "العقود والمستندات القضائية والتوكيلات والمراسلات القانونية الرسمية.", "en": "Contracts, court documents, powers of attorney and official legal correspondence." },
+    "intro": {
+      "ar": "في النصوص القانونية قد تغيّر كلمة واحدة معنى الالتزام كله. لذلك يتولى ترجمة مستنداتك القانونية مترجم يعرف المصطلح القانوني في اللغتين، ثم يراجعها لغوي ثانٍ مقابل الأصل قبل أن نختمها ونوقّعها كترجمة معتمدة.",
+      "en": "In a legal text, one word can change what a party has agreed to. Your legal documents go to a translator who knows legal terminology in both languages, and a second linguist checks the work against the original before we stamp and sign it as a certified translation."
+    },
+    "handles": {
+      "ar": ["العقود واتفاقيات الشراكة والعمل", "التوكيلات والإقرارات", "الأحكام والمستندات القضائية", "عقود التأسيس والأنظمة الأساسية للشركات", "المراسلات والإنذارات القانونية", "اللوائح والسياسات الداخلية"],
+      "en": ["Contracts, partnership and employment agreements", "Powers of attorney and declarations", "Court judgments and case documents", "Articles of association and company bylaws", "Legal notices and correspondence", "Regulations and internal policies"]
+    },
+    "audience": {
+      "ar": ["أفراد يقدّمون مستندات إلى محكمة أو سفارة", "شركات توقّع عقوداً مع أطراف أجنبية", "محامون ومكاتب محاماة يحتاجون ترجمة موثوقة لملفات القضايا", "منظمات تحتاج ترجمة سياساتها واتفاقياتها"],
+      "en": ["Individuals submitting documents to a court or embassy", "Companies signing contracts with foreign partners", "Lawyers and law firms who need reliable translations of case files", "Organisations translating their policies and agreements"]
+    },
+    "process": {
+      "ar": ["نحافظ على ترقيم البنود والمواد كما هي في الأصل ليسهل الرجوع إليها.", "نترجم الأسماء والأرقام والتواريخ كما تظهر في الأصل، ونشير إلى أي جزء غير مقروء.", "نتفق معك مسبقاً على أي مصطلحات تفضّلها جهتك أو مكتب المحاماة الذي تتعامل معه."],
+      "en": ["We keep clause and article numbering exactly as in the original, so references still work.", "Names, figures and dates are rendered as they appear in the original, and any illegible part is marked.", "If your firm or authority prefers certain terms, we agree them with you before we start."]
+    },
+    "turnaround": {
+      "ar": "المستندات القصيرة مثل التوكيلات والإقرارات خلال 24 ساعة غالباً. العقود والملفات الطويلة نحدد لها موعد تسليم واضحاً قبل البدء.",
+      "en": "Short documents such as powers of attorney and declarations are usually ready within 24 hours. Contracts and long files get a clear deadline agreed before we start."
+    },
+    "relatedDocs": ["power-of-attorney", "marriage-certificate", "police-clearance", "bank-statement"],
+    "relatedGuides": ["birth-marriage-attestation", "schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "هل تترجمون العقود من العربية إلى الإنجليزية والعكس؟", "en": "Do you translate contracts from Arabic to English and the other way?" }, "a": { "ar": "نعم، ونترجم أيضاً من وإلى أكثر من 20 لغة أخرى. أرسل العقد عبر واتساب وأخبرنا باللغة المطلوبة لنرسل لك عرض السعر وموعد التسليم.", "en": "Yes, and between more than 20 other languages too. Send the contract on WhatsApp with the target language and we will reply with a quote and delivery date." } },
+      { "q": { "ar": "هل تُقبل ترجمتكم في المحاكم والسفارات؟", "en": "Will courts and embassies accept your translation?" }, "a": { "ar": "نُعدّ ترجماتنا المعتمدة للاستخدام الرسمي، مختومة وموقّعة ومعها إقرار المترجم بالدقة. ولأن لكل جهة متطلباتها، ننصحك بالتأكد من الجهة المستلمة إن كانت تطلب توثيقاً إضافياً، ونساعدك في ذلك.", "en": "Our certified translations are prepared for official use: stamped, signed and accompanied by the translator's statement of accuracy. Each authority sets its own rules, so check whether yours needs further attestation. We can help with that step." } },
+      { "q": { "ar": "هل تحافظون على سرية العقود؟", "en": "Do you keep contracts confidential?" }, "a": { "ar": "نعم. لا يطّلع على مستنداتك إلا المترجم والمراجع المكلّفان بها، ولا نشاركها مع أي طرف آخر.", "en": "Yes. Only the translator and reviewer assigned to your file see it, and we never share it with anyone else." } },
+      { "q": { "ar": "ماذا لو طلبت الجهة تعديلاً على الترجمة؟", "en": "What if the authority asks for a change to the translation?" }, "a": { "ar": "إذا طلبت سفارة أو جهة رسمية تعديلاً على ترجمتنا، نصحّحها مجاناً.", "en": "If an embassy or authority asks for changes to our translation, we correct it free of charge." } },
+      { "q": { "ar": "هل يمكن ترجمة جزء من المستند فقط؟", "en": "Can you translate only part of a document?" }, "a": { "ar": "يمكن ذلك في بعض الحالات، لكن كثيراً من الجهات الرسمية تطلب ترجمة المستند كاملاً. أخبرنا بالجهة التي ستقدّم إليها المستند لننصحك.", "en": "Sometimes, but many official bodies require the whole document. Tell us where it will be submitted and we will advise you." } }
+    ]
+  },
+  {
+    "slug": "certificate-translation",
+    "icon": "cert",
+    "title": { "ar": "الشهادات والوثائق الرسمية", "en": "Official certificates" },
+    "summary": { "ar": "شهادات الميلاد والزواج وجوازات السفر والهويات والوثائق الحكومية.", "en": "Birth and marriage certificates, passports, IDs and government documents." },
+    "intro": {
+      "ar": "الوثائق الرسمية هي أكثر ما نترجمه يومياً، وهي أول ما تطلبه السفارات وجهات العمل والجامعات. نترجمها بتنسيق يطابق الأصل قدر الإمكان، بالأسماء كما تُكتب في جواز السفر، ونختم كل صفحة ونوقّعها.",
+      "en": "Official certificates are what we translate most every day, and they are the first thing embassies, employers and universities ask for. We lay out the translation to mirror the original, spell names as they appear in your passport, and stamp and sign every page."
+    },
+    "handles": {
+      "ar": ["شهادات الميلاد والوفاة", "عقود وقسائم الزواج والطلاق", "جوازات السفر والبطاقات القومية", "رخص القيادة", "شهادات خلو السوابق (الفيش الجنائي)", "شهادات الإقامة والسكن والقيد العائلي"],
+      "en": ["Birth and death certificates", "Marriage and divorce certificates", "Passports and national ID cards", "Driving licences", "Police clearance certificates", "Residence and family registration records"]
+    },
+    "audience": {
+      "ar": ["المسافرون للعمل أو الدراسة أو الإقامة", "المتقدمون لتأشيرات أو لمّ شمل الأسرة", "من يحتاج توثيق وثائقه لدى الوزارات السودانية", "السودانيون في الخارج الذين يحتاجون ترجمة وثائقهم عن بُعد"],
+      "en": ["People travelling for work, study or residency", "Visa and family reunion applicants", "Anyone who needs documents attested by Sudanese ministries", "Sudanese abroad who need their documents translated remotely"]
+    },
+    "process": {
+      "ar": ["نكتب الأسماء بالحروف اللاتينية كما في جواز سفرك، فأرسل صورة منه إن توفرت.", "نترجم الأختام والتوقيعات والحواشي ونصفها في موضعها.", "نحافظ على ترتيب الحقول كما في الأصل ليسهل على الموظف المقارنة."],
+      "en": ["Names are spelled in Latin letters exactly as in your passport, so please send a copy if you have one.", "Stamps, signatures and margin notes are translated or described where they appear.", "Fields keep the order of the original, so an officer can compare them side by side."]
+    },
+    "turnaround": {
+      "ar": "معظم الشهادات جاهزة خلال 24 ساعة. الطلبات العاجلة تحصل على أولوية حسب قدرة الفريق.",
+      "en": "Most certificates are ready within 24 hours. Urgent requests get priority depending on team capacity."
+    },
+    "relatedDocs": ["birth-certificate", "marriage-certificate", "passport", "national-id", "driving-licence", "police-clearance"],
+    "relatedGuides": ["birth-marriage-attestation", "schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "كيف أكتب اسمي بالإنجليزية في الترجمة؟", "en": "How will my name be spelled in English?" }, "a": { "ar": "نعتمد التهجئة الموجودة في جواز سفرك حتى تتطابق الوثائق كلها. إن لم يكن لديك جواز، أخبرنا بالتهجئة التي تستخدمها في وثائقك الأخرى.", "en": "We use the spelling in your passport so that all your documents match. If you have no passport, tell us the spelling you use on your other documents." } },
+      { "q": { "ar": "هل أحتاج إحضار الأصل إلى المكتب؟", "en": "Do I need to bring the original to the office?" }, "a": { "ar": "لا. تكفي صورة واضحة أو ملف PDF لكل صفحة ولكل وجه. قد تطلب بعض الجهات لاحقاً رؤية الأصل مع الترجمة.", "en": "No. A clear photo or PDF of every page and both sides is enough. Some authorities may later ask to see the original together with the translation." } },
+      { "q": { "ar": "هل تساعدون في توثيق الترجمة من الخارجية؟", "en": "Can you help with attestation at the Ministry of Foreign Affairs?" }, "a": { "ar": "نعم، نساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل السودانية بعد إنجازها، ونوضح لك الخطوات المطلوبة.", "en": "Yes. After the translation is done, we help you get it attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice and explain the steps." } },
+      { "q": { "ar": "هل تترجمون الشهادات القديمة المكتوبة بخط اليد؟", "en": "Do you translate old handwritten certificates?" }, "a": { "ar": "نعم، ما دام النص مقروءاً. إذا تعذّرت قراءة كلمة أو ختم نشير إلى ذلك في الترجمة بدلاً من التخمين.", "en": "Yes, as long as the text is readable. If a word or stamp cannot be read, we mark it in the translation instead of guessing." } }
+    ]
+  },
+  {
+    "slug": "academic-translation",
+    "icon": "acad",
+    "title": { "ar": "الترجمة الأكاديمية", "en": "Academic translation" },
+    "summary": { "ar": "الشهادات الجامعية وكشوف الدرجات والأبحاث والرسائل العلمية.", "en": "Degrees, transcripts, research papers, theses and dissertations." },
+    "intro": {
+      "ar": "سواء كنت تتقدم لوظيفة في الخليج أو لمعادلة شهادتك أو لقبول جامعي في الخارج، فإن شهادتك وكشف درجاتك هما أساس الملف. نترجمهما بدقة في أسماء المقررات والتقديرات والساعات المعتمدة، ونترجم كذلك الأبحاث والرسائل العلمية بلغة أكاديمية سليمة.",
+      "en": "Whether you are applying for a job in the Gulf, an equivalency, or a university place abroad, your degree and transcript are the core of the file. We translate course titles, grades and credit hours precisely, and we also translate research papers and theses in sound academic language."
+    },
+    "handles": {
+      "ar": ["الشهادات الجامعية وشهادات التخرج", "كشوف الدرجات (السجل الأكاديمي)", "شهادات الثانوية والإفادات المدرسية", "الرسائل العلمية والأبحاث المنشورة", "خطابات التوصية وإفادات القيد", "الملخصات والملصقات العلمية"],
+      "en": ["University degrees and graduation certificates", "Academic transcripts", "Secondary school certificates and school letters", "Theses and published research", "Recommendation letters and enrolment letters", "Abstracts and conference posters"]
+    },
+    "audience": {
+      "ar": ["خريجون يتقدمون لوظائف أو معادلات في الخارج", "طلاب يتقدمون لجامعات أجنبية أو في مصر", "باحثون وأساتذة ينشرون أعمالهم بلغة أخرى", "جامعات ومراكز بحث تحتاج ترجمة وثائقها"],
+      "en": ["Graduates applying for jobs or equivalency abroad", "Students applying to universities abroad or in Egypt", "Researchers and lecturers publishing in another language", "Universities and research centres translating their documents"]
+    },
+    "process": {
+      "ar": ["نترجم أسماء المقررات بمصطلحاتها الأكاديمية المعروفة لا ترجمةً حرفية.", "ننقل نظام التقدير كما هو في الأصل ولا نحوّله إلى نظام آخر، حتى لا تختلف الترجمة عن الوثيقة.", "في الرسائل العلمية نوحّد المصطلحات من أول صفحة إلى آخرها ونحافظ على المراجع والاقتباسات."],
+      "en": ["Course titles are rendered with their recognised academic terms, not word for word.", "Grading systems are kept as in the original, not converted, so the translation never differs from the document.", "In theses we keep terminology consistent from first page to last and preserve references and citations."]
+    },
+    "turnaround": {
+      "ar": "الشهادة وكشف الدرجات عادةً خلال 24 ساعة. الرسائل والأبحاث الطويلة نحدد موعدها قبل البدء حسب عدد الكلمات.",
+      "en": "A degree and transcript are usually ready within 24 hours. Theses and long research get a deadline agreed before we start, based on word count."
+    },
+    "relatedDocs": ["university-degree", "academic-transcript"],
+    "relatedGuides": ["degree-attestation-gulf", "egypt-residency-university"],
+    "faqs": [
+      { "q": { "ar": "هل أوثّق الشهادة قبل الترجمة أم بعدها؟", "en": "Should my degree be attested before or after translation?" }, "a": { "ar": "يختلف ذلك حسب الجهة. كثير من الجهات تطلب توثيق الأصل من الجامعة ووزارة التعليم العالي أولاً، ثم ترجمته وتوثيق الترجمة. راجع دليلنا عن توثيق الشهادات للخليج وتأكد من الجهة المستلمة.", "en": "It depends on the authority. Many require the original to be attested by the university and the Ministry of Higher Education first, then translated, then the translation attested. See our guide on degree attestation for the Gulf and confirm with the receiving body." } },
+      { "q": { "ar": "هل تترجمون كشف الدرجات كاملاً؟", "en": "Do you translate the full transcript?" }, "a": { "ar": "نعم، نترجم كل الصفحات وكل المقررات والتقديرات والملاحظات، بما فيها الأختام والتوقيعات.", "en": "Yes. Every page, course, grade and note is translated, including stamps and signatures." } },
+      { "q": { "ar": "هل تترجمون رسائل الماجستير والدكتوراه؟", "en": "Do you translate master's and doctoral theses?" }, "a": { "ar": "نعم. أرسل الملف لنحسب عدد الكلمات ونرسل لك عرض السعر وموعد التسليم.", "en": "Yes. Send us the file so we can count the words and send you a quote and delivery date." } },
+      { "q": { "ar": "هل يمكنكم ترجمة الملخص فقط؟", "en": "Can you translate only the abstract?" }, "a": { "ar": "نعم، نترجم الملخصات والعناوين والكلمات المفتاحية للنشر أو للتقديم.", "en": "Yes. We translate abstracts, titles and keywords for publication or applications." } }
+    ]
+  },
+  {
+    "slug": "medical-translation",
+    "icon": "med",
+    "title": { "ar": "الترجمة الطبية", "en": "Medical translation" },
+    "summary": { "ar": "التقارير الطبية والوصفات والدراسات السريرية والسجلات الصحية.", "en": "Medical reports, prescriptions, clinical studies and health records." },
+    "intro": {
+      "ar": "حين يسافر المريض للعلاج أو يقدّم ملفاً لتأمين أو سفارة، يجب أن تُقرأ حالته بدقة في اللغة الأخرى. يترجم مستنداتك الطبية مترجم يفهم المصطلح الطبي، مع عناية خاصة بالجرعات والقياسات والتشخيصات.",
+      "en": "When a patient travels for treatment or submits a file to an insurer or embassy, the condition must read exactly the same in the other language. Medical documents go to a translator who understands medical terminology, with particular care over doses, measurements and diagnoses."
+    },
+    "handles": {
+      "ar": ["التقارير الطبية وملخصات الخروج", "الوصفات الطبية ونتائج الفحوصات", "تقارير الأشعة والمختبر", "شهادات اللياقة الطبية والتطعيم", "الدراسات السريرية والنشرات الطبية", "السجلات الصحية للتأمين والسفر"],
+      "en": ["Medical reports and discharge summaries", "Prescriptions and test results", "Radiology and lab reports", "Fitness and vaccination certificates", "Clinical studies and patient leaflets", "Health records for insurance and travel"]
+    },
+    "audience": {
+      "ar": ["مرضى يسافرون للعلاج في الخارج", "متقدمون لتأشيرات أو إقامات تطلب فحوصاً طبية", "مستشفيات وعيادات تتعامل مع مرضى أو أطباء أجانب", "منظمات صحية تحتاج ترجمة تقاريرها ومواد التوعية"],
+      "en": ["Patients travelling for treatment abroad", "Visa and residency applicants who need medical reports", "Hospitals and clinics working with foreign patients or doctors", "Health organisations translating reports and awareness material"]
+    },
+    "process": {
+      "ar": ["نراجع الأرقام والجرعات ووحدات القياس مرتين مقابل الأصل.", "نترجم الاختصارات الطبية ونوضحها عند الحاجة دون تغيير معناها.", "إذا كان خط الطبيب غير مقروء نشير إلى ذلك ولا نخمّن."],
+      "en": ["Figures, doses and units are checked twice against the original.", "Medical abbreviations are translated and clarified where needed, without changing their meaning.", "If a doctor's handwriting cannot be read, we mark it rather than guess."]
+    },
+    "turnaround": {
+      "ar": "التقارير القصيرة خلال 24 ساعة غالباً. نعطي الحالات العلاجية العاجلة أولوية حسب قدرة الفريق.",
+      "en": "Short reports are usually ready within 24 hours. Urgent treatment cases get priority depending on team capacity."
+    },
+    "relatedDocs": ["medical-report"],
+    "relatedGuides": ["schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "هل تبقى معلوماتي الطبية سرية؟", "en": "Will my medical information stay private?" }, "a": { "ar": "نعم. نتعامل مع الملفات الطبية بسرية تامة، ولا يطّلع عليها إلا المترجم والمراجع المكلّفان بها.", "en": "Yes. Medical files are handled in full confidence and seen only by the translator and reviewer assigned to them." } },
+      { "q": { "ar": "هل تترجمون صور الأشعة؟", "en": "Do you translate X-ray and scan images?" }, "a": { "ar": "نترجم التقرير المكتوب المرافق للصورة. الصور نفسها لا تحتاج ترجمة عادةً.", "en": "We translate the written report that comes with the image. The images themselves usually need no translation." } },
+      { "q": { "ar": "هل يمكن إنجاز التقرير الطبي بشكل عاجل؟", "en": "Can a medical report be done urgently?" }, "a": { "ar": "نعم، نعطي الحالات العلاجية أولوية حسب قدرة الفريق، وقد تُطبّق رسوم استعجال. أخبرنا بموعد سفرك أو موعدك الطبي.", "en": "Yes. Treatment cases get priority depending on team capacity, and rush fees may apply. Tell us your travel or appointment date." } },
+      { "q": { "ar": "هل تترجمون نشرات الأدوية ومواد التوعية؟", "en": "Do you translate medicine leaflets and awareness material?" }, "a": { "ar": "نعم، للمستشفيات والمنظمات الصحية والشركات، مع توحيد المصطلحات في كل المواد.", "en": "Yes, for hospitals, health organisations and companies, with consistent terminology across all material." } }
+    ]
+  },
+  {
+    "slug": "technical-translation",
+    "icon": "tech",
+    "title": { "ar": "الترجمة التقنية", "en": "Technical translation" },
+    "summary": { "ar": "الأدلة الهندسية والمواصفات ووثائق تقنية المعلومات والبرمجيات.", "en": "Engineering manuals, specifications, IT documentation and software." },
+    "intro": {
+      "ar": "المواصفات الفنية وأدلة التشغيل تُقرأ لتُنفَّذ، وأي خطأ فيها قد يكلّف وقتاً ومالاً. نترجمها بمصطلحات موحدة ونحافظ على الجداول والقياسات والرسوم التوضيحية كما هي.",
+      "en": "Specifications and manuals are read in order to act on them, and a mistake can cost time and money. We translate them with consistent terminology and keep tables, measurements and diagrams intact."
+    },
+    "handles": {
+      "ar": ["أدلة التشغيل والصيانة", "المواصفات الفنية وكراسات الشروط", "وثائق المناقصات والعطاءات", "وثائق تقنية المعلومات وواجهات البرمجيات", "تقارير السلامة والجودة", "المخططات والجداول الهندسية"],
+      "en": ["Operation and maintenance manuals", "Technical specifications and terms of reference", "Tender and bid documents", "IT documentation and software interfaces", "Safety and quality reports", "Engineering drawings and tables"]
+    },
+    "audience": {
+      "ar": ["شركات المقاولات والهندسة", "الموانئ وشركات الشحن والخدمات اللوجستية", "شركات التقنية والبرمجيات", "منظمات تنفّذ مشاريع بنية تحتية"],
+      "en": ["Construction and engineering companies", "Ports, shipping and logistics companies", "Technology and software companies", "Organisations running infrastructure projects"]
+    },
+    "process": {
+      "ar": ["نبني قائمة مصطلحات لمشروعك ونلتزم بها في كل الملفات.", "نحافظ على الأرقام والوحدات والرموز كما هي، ولا نحوّل الوحدات إلا بطلبك.", "نستلم الملفات القابلة للتعديل (Word وExcel) ونسلّمها بالتنسيق نفسه متى أمكن."],
+      "en": ["We build a glossary for your project and use it across every file.", "Numbers, units and symbols stay as they are, and units are converted only if you ask.", "We accept editable files (Word, Excel) and return them in the same format where possible."]
+    },
+    "turnaround": {
+      "ar": "يعتمد على حجم المستند ونوعه. نحدد معك موعد تسليم واضحاً قبل البدء، ويمكن التسليم على دفعات للمشاريع الكبيرة.",
+      "en": "Depends on length and type. We agree a clear deadline before starting, and large projects can be delivered in batches."
+    },
+    "relatedDocs": [],
+    "relatedGuides": [],
+    "faqs": [
+      { "q": { "ar": "هل تحافظون على تنسيق الملف الأصلي؟", "en": "Do you keep the original file's layout?" }, "a": { "ar": "نعم، متى كان الملف قابلاً للتعديل. إذا أرسلت ملفاً ممسوحاً ضوئياً نعيد بناء التنسيق قدر الإمكان.", "en": "Yes, when the file is editable. If you send a scan, we rebuild the layout as closely as we can." } },
+      { "q": { "ar": "هل يمكنكم استخدام مسرد المصطلحات الخاص بشركتنا؟", "en": "Can you use our company glossary?" }, "a": { "ar": "نعم، ونفضّل ذلك. أرسل المسرد مع الملفات وسنلتزم به.", "en": "Yes, and we prefer it. Send the glossary with your files and we will follow it." } },
+      { "q": { "ar": "هل تترجمون واجهات البرامج والتطبيقات؟", "en": "Do you translate software and app interfaces?" }, "a": { "ar": "نعم، من ملفات النصوص أو الجداول. أخبرنا بصيغة الملفات وحدود عدد الأحرف إن وُجدت.", "en": "Yes, from string files or spreadsheets. Tell us the file format and any character limits." } },
+      { "q": { "ar": "هل تقبلون مشاريع مستمرة؟", "en": "Do you take ongoing projects?" }, "a": { "ar": "نعم. راجع صفحة الشركات والمنظمات لمعرفة كيف نعمل مع العملاء الدائمين.", "en": "Yes. See our page for businesses and organisations to learn how we work with ongoing clients." } }
+    ]
+  },
+  {
+    "slug": "financial-translation",
+    "icon": "fin",
+    "title": { "ar": "الترجمة المالية", "en": "Financial translation" },
+    "summary": { "ar": "القوائم المالية وتقارير المراجعة والمستندات البنكية والإقرارات الضريبية.", "en": "Financial statements, audit reports, bank documents and tax filings." },
+    "intro": {
+      "ar": "الأرقام في المستندات المالية لا تحتمل الخطأ. نترجم القوائم المالية وكشوف الحسابات وتقارير المراجعة بمصطلحات محاسبية صحيحة، ونراجع كل رقم مقابل الأصل.",
+      "en": "Figures in financial documents leave no room for error. We translate financial statements, bank statements and audit reports with correct accounting terms and check every figure against the original."
+    },
+    "handles": {
+      "ar": ["كشوف الحسابات البنكية", "القوائم المالية والميزانيات", "تقارير المراجعة والتدقيق", "الإقرارات الضريبية والسجلات التجارية", "خطابات البنوك وإفادات الرصيد", "تقارير المشاريع المالية للمانحين"],
+      "en": ["Bank statements", "Financial statements and balance sheets", "Audit reports", "Tax filings and commercial registrations", "Bank letters and balance confirmations", "Financial project reports for donors"]
+    },
+    "audience": {
+      "ar": ["متقدمون لتأشيرات تطلب إثبات ملاءة مالية", "شركات تقدّم قوائمها لشركاء أو جهات أجنبية", "منظمات ترفع تقارير مالية للمانحين", "محاسبون ومراجعون"],
+      "en": ["Visa applicants who must show proof of funds", "Companies presenting accounts to foreign partners or authorities", "Organisations reporting to donors", "Accountants and auditors"]
+    },
+    "process": {
+      "ar": ["نراجع كل رقم ومجموع مقابل الأصل.", "نحافظ على العملة وصيغة الأرقام كما في الأصل.", "نترجم المصطلحات المحاسبية بمقابلها المعتمد لا حرفياً."],
+      "en": ["Every figure and total is checked against the original.", "Currency and number formats stay as in the original.", "Accounting terms are rendered with their accepted equivalents, not literally."]
+    },
+    "turnaround": {
+      "ar": "كشوف الحسابات القصيرة خلال 24 ساعة غالباً. التقارير والقوائم الطويلة نحدد لها موعداً قبل البدء.",
+      "en": "Short bank statements are usually ready within 24 hours. Long reports and statements get a deadline agreed before we start."
+    },
+    "relatedDocs": ["bank-statement"],
+    "relatedGuides": ["schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "كم صفحة من كشف الحساب أحتاج ترجمتها؟", "en": "How many pages of my bank statement need translating?" }, "a": { "ar": "يحدد ذلك الجهة التي تطلبه، فبعض السفارات تطلب عدة أشهر. تأكد من متطلبات الجهة، وأرسل لنا الصفحات المطلوبة.", "en": "The authority decides; some embassies ask for several months. Check what yours requires and send us those pages." } },
+      { "q": { "ar": "هل تحتاج الترجمة ختم البنك؟", "en": "Does the translation need the bank's stamp?" }, "a": { "ar": "الترجمة تحمل ختمنا وتوقيع المترجم. أما ختم البنك فيكون على الكشف الأصلي، ونترجمه ونشير إلى موضعه.", "en": "The translation carries our stamp and the translator's signature. The bank's stamp is on the original statement; we translate it and show where it appears." } },
+      { "q": { "ar": "هل تترجمون التقارير المالية للمنظمات؟", "en": "Do you translate financial reports for organisations?" }, "a": { "ar": "نعم، بما فيها التقارير المرفوعة للمانحين. راجع صفحة الشركات والمنظمات.", "en": "Yes, including reports to donors. See our page for businesses and organisations." } },
+      { "q": { "ar": "هل تبقى بياناتي المالية سرية؟", "en": "Will my financial details stay private?" }, "a": { "ar": "نعم، لا نشارك مستنداتك مع أي طرف آخر.", "en": "Yes. We never share your documents with anyone else." } }
+    ]
+  },
+  {
+    "slug": "marketing-translation",
+    "icon": "mkt",
+    "title": { "ar": "الترجمة التسويقية", "en": "Marketing translation" },
+    "summary": { "ar": "الكتيبات والإعلانات والمواقع الإلكترونية وحملات التواصل الاجتماعي.", "en": "Brochures, advertisements, websites and social media campaigns." },
+    "intro": {
+      "ar": "الرسالة التسويقية الجيدة لا تُترجم كلمة بكلمة. نكتبها من جديد بلغة جمهورك ونبرة علامتك، حتى تبدو وكأنها كُتبت بتلك اللغة من البداية.",
+      "en": "Good marketing copy is not translated word for word. We rewrite it in your audience's language and your brand's voice, so it reads as if it had been written in that language from the start."
+    },
+    "handles": {
+      "ar": ["الكتيبات والملفات التعريفية للشركات", "الإعلانات والشعارات", "المواقع الإلكترونية وصفحات الهبوط", "منشورات وحملات التواصل الاجتماعي", "العروض التقديمية", "مواد التوعية للمنظمات"],
+      "en": ["Brochures and company profiles", "Advertisements and slogans", "Websites and landing pages", "Social media posts and campaigns", "Presentations", "Awareness material for organisations"]
+    },
+    "audience": {
+      "ar": ["شركات تدخل سوقاً جديدة", "منظمات تخاطب مجتمعات بلغات مختلفة", "متاجر ومشاريع ناشئة", "وكالات التسويق والإعلان"],
+      "en": ["Companies entering a new market", "Organisations reaching communities in several languages", "Shops and start-ups", "Marketing and advertising agencies"]
+    },
+    "process": {
+      "ar": ["نسألك عن جمهورك ونبرة علامتك قبل البدء.", "نقترح بدائل للشعارات والعبارات التي لا تنجح حرفياً في اللغة الأخرى.", "نراعي طول النص في التصميم والمنشورات."],
+      "en": ["We ask about your audience and brand voice before we start.", "We suggest alternatives for slogans and phrases that do not work literally in the other language.", "We keep text length in mind for designs and posts."]
+    },
+    "turnaround": {
+      "ar": "المنشورات والإعلانات القصيرة خلال 24 ساعة غالباً. المواقع والمواد الكبيرة نحدد موعدها قبل البدء.",
+      "en": "Short posts and ads are usually ready within 24 hours. Websites and larger material get a deadline agreed before we start."
+    },
+    "relatedDocs": [],
+    "relatedGuides": [],
+    "faqs": [
+      { "q": { "ar": "هل تترجمون الموقع الإلكتروني كاملاً؟", "en": "Can you translate a whole website?" }, "a": { "ar": "نعم. أرسل لنا النصوص في ملف أو رابط الموقع، ونرسل لك عرض السعر بعد حساب الكلمات.", "en": "Yes. Send the text in a file or the site link and we will quote after counting the words." } },
+      { "q": { "ar": "هل تكتبون الشعار بلغة أخرى أم تترجمونه؟", "en": "Do you translate slogans or rewrite them?" }, "a": { "ar": "نقترح صياغات تحمل المعنى نفسه بلغة الجمهور، ونشرح لك الفرق بينها.", "en": "We suggest wording that carries the same idea in the audience's language and explain the differences." } },
+      { "q": { "ar": "هل تعملون مع وكالات التسويق؟", "en": "Do you work with marketing agencies?" }, "a": { "ar": "نعم، كمشروع واحد أو بشكل مستمر.", "en": "Yes, for single projects or on an ongoing basis." } },
+      { "q": { "ar": "هل تراجعون ترجمة قام بها شخص آخر؟", "en": "Can you review a translation someone else did?" }, "a": { "ar": "نعم، نراجعها ونقترح التعديلات. أرسل الأصل والترجمة معاً.", "en": "Yes, we review it and suggest changes. Send both the original and the translation." } }
+    ]
+  },
+  {
+    "slug": "book-translation",
+    "icon": "book",
+    "title": { "ar": "ترجمة الكتب والأدب", "en": "Books and literature" },
+    "summary": { "ar": "الروايات والقصص القصيرة والشعر والكتب غير الروائية والمحتوى الإبداعي.", "en": "Novels, short stories, poetry, non-fiction and creative writing." },
+    "intro": {
+      "ar": "ترجمة الكتاب عمل طويل يحتاج صبراً وحساً لغوياً. نحافظ على صوت الكاتب وإيقاع نصه، ونتفق معك على المصطلحات والأسماء من البداية، ونسلّم العمل على مراحل لتتابع تقدّمه.",
+      "en": "Translating a book is long work that needs patience and an ear for language. We keep the author's voice and rhythm, agree names and terms with you from the start, and deliver in stages so you can follow progress."
+    },
+    "handles": {
+      "ar": ["الروايات والقصص القصيرة", "الشعر والنصوص الأدبية", "الكتب غير الروائية والسير", "الكتب التعليمية والدينية", "المقالات والنصوص الصحفية", "قصص الأطفال"],
+      "en": ["Novels and short stories", "Poetry and literary texts", "Non-fiction and biographies", "Educational and religious books", "Articles and journalism", "Children's stories"]
+    },
+    "audience": {
+      "ar": ["كُتّاب يريدون الوصول لقرّاء بلغة أخرى", "دور نشر", "باحثون ينشرون كتباً", "مؤسسات ثقافية"],
+      "en": ["Authors who want to reach readers in another language", "Publishers", "Researchers publishing books", "Cultural institutions"]
+    },
+    "process": {
+      "ar": ["نترجم فصلاً تجريبياً قصيراً أولاً لتطمئن إلى الأسلوب.", "نسلّم العمل على دفعات متفق عليها.", "نحافظ على مسرد بالأسماء والمصطلحات طوال العمل."],
+      "en": ["We first translate a short sample so you can judge the style.", "Work is delivered in agreed batches.", "We keep a list of names and terms throughout the project."]
+    },
+    "turnaround": {
+      "ar": "يعتمد على طول الكتاب. نضع معك جدولاً زمنياً واضحاً قبل البدء.",
+      "en": "Depends on the length of the book. We agree a clear schedule with you before we start."
+    },
+    "relatedDocs": [],
+    "relatedGuides": [],
+    "faqs": [
+      { "q": { "ar": "هل يمكن ترجمة عيّنة أولاً؟", "en": "Can you translate a sample first?" }, "a": { "ar": "نعم، نترجم مقطعاً قصيراً لتطمئن إلى الأسلوب قبل الاتفاق على العمل كاملاً.", "en": "Yes. We translate a short passage so you can judge the style before agreeing on the full work." } },
+      { "q": { "ar": "من يملك حقوق الترجمة؟", "en": "Who owns the translation rights?" }, "a": { "ar": "يُتفق على ذلك كتابةً قبل البدء. وتأكد أنك تملك حق ترجمة النص الأصلي ونشره.", "en": "This is agreed in writing before we start. Please make sure you hold the right to translate and publish the original text." } },
+      { "q": { "ar": "هل تترجمون الشعر؟", "en": "Do you translate poetry?" }, "a": { "ar": "نعم، مع الحرص على المعنى والصورة والإيقاع قدر الإمكان، ونناقش معك الخيارات.", "en": "Yes, with care for meaning, imagery and rhythm as far as possible, and we discuss the options with you." } },
+      { "q": { "ar": "كيف يُحسب سعر ترجمة الكتاب؟", "en": "How is a book translation priced?" }, "a": { "ar": "حسب عدد الكلمات ونوع النص. أرسل الملف لنرسل لك عرض سعر مفصلاً.", "en": "By word count and type of text. Send the file and we will send a detailed quote." } }
+    ]
+  },
+  {
+    "slug": "interpretation",
+    "icon": "mic",
+    "title": { "ar": "الترجمة الفورية", "en": "Interpretation" },
+    "summary": { "ar": "ترجمة شفهية مباشرة للاجتماعات والمحاكم والمؤتمرات وورش العمل.", "en": "Live spoken translation for meetings, courts, conferences and workshops." },
+    "intro": {
+      "ar": "حين يجتمع أشخاص لا يتحدثون اللغة نفسها، يحتاجون من ينقل الكلام بينهم بدقة وفي لحظته. نوفّر مترجمين فوريين للاجتماعات والمحاكم والمؤتمرات وورش العمل في بورتسودان، ونساعدك في اختيار نوع الترجمة المناسب لمناسبتك.",
+      "en": "When people who do not share a language meet, they need someone to carry every word between them, accurately and in the moment. We provide interpreters for meetings, courts, conferences and workshops in Port Sudan, and help you choose the right type of interpretation for your event."
+    },
+    "handles": {
+      "ar": ["الاجتماعات والمفاوضات", "جلسات المحاكم والتحقيقات", "المؤتمرات والندوات", "ورش العمل والتدريب", "الزيارات الميدانية والمقابلات", "المواعيد الطبية والرسمية"],
+      "en": ["Meetings and negotiations", "Court hearings and interviews", "Conferences and seminars", "Workshops and training", "Field visits and interviews", "Medical and official appointments"]
+    },
+    "audience": {
+      "ar": ["المنظمات الدولية ووكالات الأمم المتحدة وشركاؤها", "الشركات التي تستقبل وفوداً أجنبية", "المحامون والأفراد في القضايا", "منظمو الفعاليات والمؤتمرات"],
+      "en": ["International organisations, UN agencies and their partners", "Companies hosting foreign delegations", "Lawyers and individuals in legal cases", "Event and conference organisers"]
+    },
+    "process": {
+      "ar": ["أرسل لنا التاريخ والمكان واللغات والمدة وطبيعة المناسبة.", "نرشّح المترجم المناسب ونرسل لك عرض السعر.", "نطلب منك جدول الأعمال وأي مواد متاحة مسبقاً ليستعد المترجم.", "يحضر المترجم قبل الموعد بوقت كافٍ."],
+      "en": ["Send us the date, place, languages, duration and type of event.", "We propose a suitable interpreter and send a quote.", "We ask for the agenda and any material in advance so the interpreter can prepare.", "The interpreter arrives in good time before the start."]
+    },
+    "turnaround": {
+      "ar": "احجز مبكراً قدر الإمكان، خاصة للمؤتمرات والفعاليات الطويلة. الحجوزات القريبة ممكنة حسب توفر المترجمين.",
+      "en": "Book as early as you can, especially for conferences and long events. Short-notice bookings are possible depending on interpreter availability."
+    },
+    "modes": [
+      {
+        "title": { "ar": "الترجمة التتابعية", "en": "Consecutive interpretation" },
+        "body": { "ar": "يتحدث المتكلم ثم يتوقف، فينقل المترجم ما قاله. مناسبة للاجتماعات الصغيرة والمقابلات وجلسات المحاكم والزيارات الميدانية، ولا تحتاج معدات.", "en": "The speaker talks, then pauses while the interpreter renders what was said. Suits small meetings, interviews, court hearings and field visits, and needs no equipment." }
+      },
+      {
+        "title": { "ar": "الترجمة الفورية (المتزامنة)", "en": "Simultaneous interpretation" },
+        "body": { "ar": "ينقل المترجم الكلام في اللحظة نفسها بينما يستمع الحضور عبر سماعات. مناسبة للمؤتمرات والفعاليات الكبيرة، وتحتاج عادةً مترجمَين يتناوبان ومعدات صوتية. أخبرنا إن كانت المعدات متوفرة في المكان.", "en": "The interpreter speaks at the same time as the speaker while the audience listens through headsets. Suits conferences and large events, and usually needs two interpreters taking turns plus sound equipment. Tell us whether the venue has equipment." }
+      }
+    ],
+    "relatedDocs": [],
+    "relatedGuides": [],
+    "faqs": [
+      { "q": { "ar": "كم مترجماً أحتاج؟", "en": "How many interpreters do I need?" }, "a": { "ar": "للاجتماعات القصيرة بالترجمة التتابعية يكفي غالباً مترجم واحد. للمؤتمرات والجلسات الطويلة بالترجمة المتزامنة يُنصح بمترجمَين يتناوبان. أخبرنا بتفاصيل المناسبة لننصحك.", "en": "One interpreter is usually enough for short consecutive meetings. For conferences and long simultaneous sessions, two interpreters taking turns are recommended. Tell us about the event and we will advise." } },
+      { "q": { "ar": "هل توفرون معدات الترجمة الفورية؟", "en": "Do you provide interpretation equipment?" }, "a": { "ar": "أخبرنا بما هو متوفر في مكان الفعالية، وسنوضح لك ما تحتاجه قبل تأكيد الحجز.", "en": "Tell us what the venue already has and we will explain what you need before the booking is confirmed." } },
+      { "q": { "ar": "هل تقدّمون الترجمة الفورية خارج بورتسودان؟", "en": "Do you interpret outside Port Sudan?" }, "a": { "ar": "تواصل معنا بالتفاصيل، ونخبرك بالإمكانية والتكلفة الإضافية للتنقل إن وُجدت.", "en": "Contact us with the details and we will tell you whether it is possible and any extra travel cost." } },
+      { "q": { "ar": "هل يمكن الترجمة عبر الإنترنت؟", "en": "Can you interpret online?" }, "a": { "ar": "يمكن ترتيب الترجمة التتابعية في الاجتماعات المرئية عبر الإنترنت. أخبرنا بالمنصة التي تستخدمها.", "en": "Consecutive interpretation can be arranged for video meetings. Tell us which platform you use." } },
+      { "q": { "ar": "كيف يُحسب السعر؟", "en": "How is it priced?" }, "a": { "ar": "بالساعة أو باليوم حسب المدة ونوع الترجمة واللغات. راجع صفحة الأسعار أو اطلب عرضاً.", "en": "By the hour or the day, depending on duration, type and languages. See our pricing page or ask for a quote." } }
+    ]
+  }
+]

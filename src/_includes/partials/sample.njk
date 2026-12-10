@@ -1,0 +1,32 @@
+{%- set callouts = [
+  { t: "ختم المكتب", d: "ختم لينقو موزاييك على كل صفحة من الترجمة." } if lang == "ar" else { t: "Office seal", d: "The LingoMosaic seal on every page of the translation." },
+  { t: "توقيع المترجم", d: "توقيع المترجم المحلّف/المرخّص المسؤول عن الترجمة." } if lang == "ar" else { t: "Translator's signature", d: "Signed by the sworn/licensed translator responsible for the work." },
+  { t: "إقرار المترجم بالدقة", d: "تعهّد مكتوب بأن الترجمة كاملة ومطابقة للأصل." } if lang == "ar" else { t: "Statement of accuracy", d: "A written declaration that the translation is complete and true to the original." },
+  { t: "ترقيم الصفحات", d: "رقم كل صفحة من مجموع الصفحات، حتى لا تُفصل أو تُستبدل." } if lang == "ar" else { t: "Page numbers", d: "Each page numbered out of the total, so none can be removed or swapped." }
+] -%}
+<section class="band" id="sample" aria-labelledby="sample-h">
+  <div class="wrap sample">
+    <div>
+      {{ m.sh("h.sample" | tr(lang), "h.sampleLead" | tr(lang), "", "sample-h") }}
+      <ol class="callouts">
+        {%- for c in callouts %}<li><div><b>{{ c.t }}</b><span>{{ c.d }}</span></div></li>{% endfor %}
+      </ol>
+    </div>
+    <figure class="sdoc-wrap">
+      <div class="sdoc" role="img" aria-label="{{ 'h.sampleCaption' | tr(lang) }}: {{ 'h.sample' | tr(lang) }}">
+        <div class="hd"><img src="/assets/mark.webp" alt="" width="30" height="25" loading="lazy"><b>LingoMosaic</b><small>{{ "ترجمة معتمدة" if lang == "ar" else "Certified translation" }}</small></div>
+        <div class="ttl">{{ "Birth Certificate" if lang == "ar" else "شهادة ميلاد · Birth Certificate" }}</div>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <div class="stmt">{{ "أقرّ أنا المترجم الموقّع أدناه بأن هذه الترجمة كاملة ومطابقة للأصل." if lang == "ar" else "I, the undersigned translator, certify that this is a complete and accurate translation of the original document." }}</div>
+        <div class="sig"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 26c10-18 16-20 18-10s-4 14 2 6 10-18 14-10-2 12 6 4 8-8 12-2 6 4 14-2 14 0 20-4"/></svg>{{ "توقيع المترجم" if lang == "ar" else "Translator" }}</div>
+        <div class="seal"><span>LINGO<br>MOSAIC<br>{{ "معتمد" if lang == "ar" else "CERTIFIED" }}</span></div>
+        <div class="pg" dir="ltr">1 / 1</div>
+        <span class="dot" style="inset-inline-end:3%;bottom:27%" aria-hidden="true">1</span>
+        <span class="dot" style="inset-inline-start:2%;bottom:15%" aria-hidden="true">2</span>
+        <span class="dot" style="inset-inline-start:3%;top:57%" aria-hidden="true">3</span>
+        <span class="dot" style="left:56%;bottom:0" aria-hidden="true">4</span>
+      </div>
+      <figcaption class="caption">{{ "h.sampleCaption" | tr(lang) }}</figcaption>
+    </figure>
+  </div>
+</section>

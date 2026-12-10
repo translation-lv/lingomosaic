@@ -1,0 +1,698 @@
+{
+  "nav.home": {
+    "ar": "الرئيسية",
+    "en": "Home"
+  },
+  "nav.services": {
+    "ar": "الخدمات",
+    "en": "Services"
+  },
+  "nav.documents": {
+    "ar": "المستندات",
+    "en": "Documents"
+  },
+  "nav.embassies": {
+    "ar": "السفارات والجهات",
+    "en": "Embassies"
+  },
+  "nav.pricing": {
+    "ar": "الأسعار",
+    "en": "Pricing"
+  },
+  "nav.resources": {
+    "ar": "المصادر",
+    "en": "Resources"
+  },
+  "nav.about": {
+    "ar": "عن المكتب",
+    "en": "About"
+  },
+  "nav.contact": {
+    "ar": "تواصل معنا",
+    "en": "Contact"
+  },
+  "nav.aboutUs": {
+    "ar": "من نحن",
+    "en": "About us"
+  },
+  "nav.business": {
+    "ar": "للشركات والمنظمات",
+    "en": "For businesses"
+  },
+  "nav.careers": {
+    "ar": "انضم إلى فريقنا",
+    "en": "Careers"
+  },
+  "nav.guides": {
+    "ar": "الأدلة الإرشادية",
+    "en": "Guides"
+  },
+  "nav.faq": {
+    "ar": "الأسئلة الشائعة",
+    "en": "FAQ"
+  },
+  "nav.quality": {
+    "ar": "الجودة وطريقة العمل",
+    "en": "Quality & process"
+  },
+  "nav.languages": {
+    "ar": "اللغات",
+    "en": "Languages"
+  },
+  "nav.abroad": {
+    "ar": "الطلب من خارج السودان",
+    "en": "Ordering from abroad"
+  },
+  "nav.quote": {
+    "ar": "اطلب عرض سعر",
+    "en": "Get a quote"
+  },
+  "nav.privacy": {
+    "ar": "سياسة الخصوصية",
+    "en": "Privacy policy"
+  },
+  "nav.terms": {
+    "ar": "الشروط والأحكام",
+    "en": "Terms"
+  },
+  "nav.allServices": {
+    "ar": "كل الخدمات",
+    "en": "All services"
+  },
+  "nav.allDocuments": {
+    "ar": "كل المستندات",
+    "en": "All documents"
+  },
+  "nav.allEmbassies": {
+    "ar": "كل السفارات والجهات",
+    "en": "All embassies & authorities"
+  },
+  "nav.main": {
+    "ar": "القائمة الرئيسية",
+    "en": "Main"
+  },
+  "nav.menu": {
+    "ar": "القائمة",
+    "en": "Menu"
+  },
+  "nav.close": {
+    "ar": "إغلاق القائمة",
+    "en": "Close menu"
+  },
+  "nav.skip": {
+    "ar": "انتقل إلى المحتوى",
+    "en": "Skip to content"
+  },
+  "nav.crumbs": {
+    "ar": "مسار التنقل",
+    "en": "Breadcrumb"
+  },
+  "nav.langLabel": {
+    "ar": "English version",
+    "en": "النسخة العربية"
+  },
+  "nav.langShort": {
+    "ar": "EN",
+    "en": "ع"
+  },
+  "nav.brandHome": {
+    "ar": "لينقو موزاييك، الصفحة الرئيسية",
+    "en": "LingoMosaic home"
+  },
+  "nav.chapters": {
+    "ar": "المراحل",
+    "en": "Chapters"
+  },
+  "cta.quoteWa": {
+    "ar": "عرض سعر مجاني عبر واتساب",
+    "en": "Free quote on WhatsApp"
+  },
+  "cta.translateFile": {
+    "ar": "ترجم مستندك",
+    "en": "Translate your file"
+  },
+  "cta.howItWorks": {
+    "ar": "كيف نعمل",
+    "en": "See how it works"
+  },
+  "cta.messageWa": {
+    "ar": "راسلنا على واتساب",
+    "en": "Message us on WhatsApp"
+  },
+  "cta.email": {
+    "ar": "راسلنا بالبريد",
+    "en": "Email us"
+  },
+  "cta.call": {
+    "ar": "اتصل",
+    "en": "Call"
+  },
+  "cta.whatsapp": {
+    "ar": "واتساب",
+    "en": "WhatsApp"
+  },
+  "cta.askService": {
+    "ar": "اسأل على واتساب",
+    "en": "Ask on WhatsApp"
+  },
+  "cta.learnMore": {
+    "ar": "التفاصيل",
+    "en": "Learn more"
+  },
+  "cta.viewAll": {
+    "ar": "عرض الكل",
+    "en": "View all"
+  },
+  "cta.readGuide": {
+    "ar": "اقرأ الدليل",
+    "en": "Read the guide"
+  },
+  "cta.getQuote": {
+    "ar": "اطلب عرض سعر",
+    "en": "Get a quote"
+  },
+  "cta.fullForm": {
+    "ar": "نموذج الطلب الكامل",
+    "en": "Full quote form"
+  },
+  "cta.finalTitle": {
+    "ar": "مستندك جاهز للخطوة التالية",
+    "en": "Your document, ready for the next step"
+  },
+  "cta.finalLead": {
+    "ar": "أرسل مستندك الآن عبر واتساب واحصل على عرض سعر مجاني.",
+    "en": "Send it on WhatsApp now and get a free quote."
+  },
+  "cta.otherLang": {
+    "ar": "تحتاج لغة غير مذكورة؟ اسألنا",
+    "en": "Need a language that isn't listed? Ask us"
+  },
+  "cta.openMaps": {
+    "ar": "افتح في خرائط Google",
+    "en": "Open in Google Maps"
+  },
+  "cta.leaveReview": {
+    "ar": "اكتب تقييمك",
+    "en": "Leave us a review"
+  },
+  "wa.default": {
+    "ar": "مرحباً، أريد ترجمة مستند",
+    "en": "Hello, I would like to translate a document"
+  },
+  "wa.page": {
+    "ar": "مرحباً، أتواصل معكم من صفحة: ",
+    "en": "Hello, I am writing from your page: "
+  },
+  "wa.service": {
+    "ar": "مرحباً، أحتاج خدمة: ",
+    "en": "Hello, I need: "
+  },
+  "wa.document": {
+    "ar": "مرحباً، أريد ترجمة معتمدة لـ: ",
+    "en": "Hello, I need a certified translation of my: "
+  },
+  "wa.language": {
+    "ar": "مرحباً، أحتاج ترجمة من أو إلى اللغة: ",
+    "en": "Hello, I need a translation from or into: "
+  },
+  "wa.otherLang": {
+    "ar": "مرحباً، هل تترجمون من أو إلى لغة غير مذكورة في موقعكم؟ اللغة هي: ",
+    "en": "Hello, do you translate a language not listed on your site? The language is: "
+  },
+  "wa.embassy": {
+    "ar": "مرحباً، أجهّز مستندات لـ: ",
+    "en": "Hello, I am preparing documents for: "
+  },
+  "wa.business": {
+    "ar": "مرحباً، نحن جهة/شركة ونريد عرض سعر لترجمة: ",
+    "en": "Hello, we are an organisation and would like a business quote for: "
+  },
+  "wa.abroad": {
+    "ar": "مرحباً، أنا خارج السودان وأريد ترجمة معتمدة لمستند",
+    "en": "Hello, I am outside Sudan and need a certified translation"
+  },
+  "wa.interpretation": {
+    "ar": "مرحباً، أريد حجز مترجم فوري.\nالتاريخ: \nالمكان: \nاللغات: \nالمدة: \nنوع المناسبة: ",
+    "en": "Hello, I would like to book an interpreter.\nDate: \nPlace: \nLanguages: \nDuration: \nType of event: "
+  },
+  "wa.careers": {
+    "ar": "مرحباً، أرغب في الانضمام إلى فريق لينقو موزاييك. سأرسل سيرتي الذاتية.",
+    "en": "Hello, I would like to join the LingoMosaic team. I will send my CV."
+  },
+  "h.stats": {
+    "ar": "أرقامنا",
+    "en": "In numbers"
+  },
+  "h.clients": {
+    "ar": "عملاؤنا من الجامعات ومراكز البحث",
+    "en": "Our clients include universities and research centres"
+  },
+  "h.process": {
+    "ar": "رحلة مستندك معنا",
+    "en": "How your document travels"
+  },
+  "h.processLead": {
+    "ar": "أربع خطوات واضحة، من أول رسالة حتى استلام الترجمة المعتمدة.",
+    "en": "Four clear steps, from your first message to the certified translation in your hands."
+  },
+  "h.services": {
+    "ar": "خدمات الترجمة",
+    "en": "Translation services"
+  },
+  "h.servicesLead": {
+    "ar": "من شهادة الميلاد إلى رسالة الدكتوراه، لكل مستند مترجم يفهم مجاله.",
+    "en": "From a birth certificate to a doctoral thesis, every document goes to a translator who knows its field."
+  },
+  "h.popularDocs": {
+    "ar": "المستندات الأكثر طلباً",
+    "en": "Popular documents"
+  },
+  "h.popularDocsLead": {
+    "ar": "هذه أكثر المستندات التي نترجمها كل أسبوع. لكل منها صفحة توضح ما ترسله وكيف نعتمده.",
+    "en": "The documents we translate most each week. Each has a page explaining what to send and how we certify it."
+  },
+  "h.delivery": {
+    "ar": "مواعيد تسليم يمكنك التخطيط عليها",
+    "en": "Delivery you can plan around"
+  },
+  "h.sample": {
+    "ar": "كيف تبدو الترجمة المعتمدة",
+    "en": "What a certified translation looks like"
+  },
+  "h.sampleLead": {
+    "ar": "كل ترجمة معتمدة منّا تحمل العناصر نفسها في المواضع نفسها، حتى يتعرّف عليها الموظف المختص بسهولة.",
+    "en": "Every certified translation we deliver carries the same elements in the same places, so an officer can recognise it at a glance."
+  },
+  "h.sampleCaption": {
+    "ar": "نموذج للتوضيح فقط",
+    "en": "Sample for illustration"
+  },
+  "h.abroad": {
+    "ar": "خارج السودان؟ نترجم لك عن بُعد",
+    "en": "Outside Sudan? We translate remotely"
+  },
+  "h.abroadLead": {
+    "ar": "أرسل نسخة ممسوحة عبر واتساب أو البريد، واستلم الترجمة المختومة بصيغة PDF. ويمكن إرسال الأصل المختوم بالبريد السريع عند الطلب.",
+    "en": "Send a scan on WhatsApp or by email and receive the stamped translation as a PDF. The stamped original can follow by courier on request."
+  },
+  "h.business": {
+    "ar": "للشركات والمنظمات",
+    "en": "For businesses and organisations"
+  },
+  "h.businessLead": {
+    "ar": "عقود وتقارير وسياسات ومواقع وترجمة فورية لورش العمل، مع فواتير رسمية وسرية تامة للشركات والمنظمات العاملة في بورتسودان.",
+    "en": "Contracts, reports, policies, websites and interpreters for workshops, with proper invoicing and full confidentiality, for companies and organisations working in Port Sudan."
+  },
+  "h.languages": {
+    "ar": "أكثر من 20 لغة، بمعيار واحد",
+    "en": "20+ languages, one standard"
+  },
+  "h.guides": {
+    "ar": "أدلة إرشادية",
+    "en": "Latest guides"
+  },
+  "h.guidesLead": {
+    "ar": "شرح عملي لما تحتاجه قبل أن تقدّم مستنداتك.",
+    "en": "Practical help with what you need before you submit your documents."
+  },
+  "h.faq": {
+    "ar": "أسئلة شائعة",
+    "en": "Frequently asked questions"
+  },
+  "h.reviews": {
+    "ar": "ماذا يقول عملاؤنا",
+    "en": "What our clients say"
+  },
+  "h.related": {
+    "ar": "قد يهمك أيضاً",
+    "en": "You may also need"
+  },
+  "h.handles": {
+    "ar": "المستندات التي نترجمها",
+    "en": "Documents we handle"
+  },
+  "h.audience": {
+    "ar": "لمن هذه الخدمة",
+    "en": "Who it's for"
+  },
+  "h.ourProcess": {
+    "ar": "طريقة عملنا",
+    "en": "Our process"
+  },
+  "h.turnaround": {
+    "ar": "مدة التسليم",
+    "en": "Turnaround"
+  },
+  "h.certification": {
+    "ar": "الاعتماد والضمان",
+    "en": "Certification and guarantee"
+  },
+  "h.pricingPointer": {
+    "ar": "كم تكلّف؟",
+    "en": "What does it cost?"
+  },
+  "h.pricingPointerLead": {
+    "ar": "نرسل لك عرض سعر مجانياً قبل البدء، بلا رسوم خفية. اطّلع على هيكل الأسعار أو اطلب عرضاً الآن.",
+    "en": "You get a free quote before we start, with no hidden fees. See how pricing works or ask for a quote now."
+  },
+  "h.relatedGuides": {
+    "ar": "أدلة ذات صلة",
+    "en": "Related guides"
+  },
+  "h.faqs": {
+    "ar": "أسئلة عن هذه الخدمة",
+    "en": "Questions about this service"
+  },
+  "h.docFaqs": {
+    "ar": "أسئلة عن هذا المستند",
+    "en": "Questions about this document"
+  },
+  "h.when": {
+    "ar": "متى تحتاج ترجمته",
+    "en": "When you need it"
+  },
+  "h.send": {
+    "ar": "ماذا ترسل لنا",
+    "en": "What to send us"
+  },
+  "h.uses": {
+    "ar": "أين يُقدَّم عادةً",
+    "en": "Where it is usually submitted"
+  },
+  "h.certNotes": {
+    "ar": "ملاحظات الاعتماد",
+    "en": "Certification notes"
+  },
+  "h.relatedEmbassies": {
+    "ar": "صفحات السفارات والجهات",
+    "en": "Embassy and authority pages"
+  },
+  "h.docsRequested": {
+    "ar": "المستندات المطلوبة عادةً",
+    "en": "Documents usually requested"
+  },
+  "h.purposes": {
+    "ar": "أغراض التقديم الشائعة",
+    "en": "Typical purposes"
+  },
+  "h.steps": {
+    "ar": "الترتيب المعتاد للخطوات",
+    "en": "The usual order of steps"
+  },
+  "h.ourRole": {
+    "ar": "دورنا في ملفك",
+    "en": "Our role"
+  },
+  "h.payment": {
+    "ar": "طرق الدفع",
+    "en": "Payment methods"
+  },
+  "h.paymentLead": {
+    "ar": "ادفع بالطريقة الأنسب لك داخل السودان أو خارجه. نرسل لك تفاصيل الحساب مع عرض السعر.",
+    "en": "Pay the way that suits you, inside or outside Sudan. We send the account details with your quote."
+  },
+  "h.quoteCard": {
+    "ar": "اطلب عرض سعر لهذا المستند",
+    "en": "Get a quote for this document"
+  },
+  "h.quoteCardLead": {
+    "ar": "أرسل صورة واضحة عبر واتساب، ونرد بعرض سعر مجاني وموعد تسليم.",
+    "en": "Send a clear photo on WhatsApp and we will reply with a free quote and delivery time."
+  },
+  "h.toc": {
+    "ar": "محتويات الدليل",
+    "en": "In this guide"
+  },
+  "h.summary": {
+    "ar": "باختصار",
+    "en": "In short"
+  },
+  "h.contactUs": {
+    "ar": "تواصل معنا",
+    "en": "Contact"
+  },
+  "h.quickLinks": {
+    "ar": "روابط سريعة",
+    "en": "Quick links"
+  },
+  "h.company": {
+    "ar": "المكتب",
+    "en": "Company"
+  },
+  "lbl.turnaround": {
+    "ar": "التسليم",
+    "en": "Turnaround"
+  },
+  "lbl.price": {
+    "ar": "السعر",
+    "en": "Price"
+  },
+  "lbl.priceOnRequest": {
+    "ar": "السعر عند الطلب",
+    "en": "Price on request"
+  },
+  "lbl.comingSoon": {
+    "ar": "قريباً",
+    "en": "Coming soon"
+  },
+  "lbl.minRead": {
+    "ar": "دقائق قراءة",
+    "en": "min read"
+  },
+  "lbl.by": {
+    "ar": "بقلم",
+    "en": "By"
+  },
+  "lbl.author": {
+    "ar": "فريق لينقو موزاييك",
+    "en": "LingoMosaic team"
+  },
+  "lbl.published": {
+    "ar": "نُشر في",
+    "en": "Published"
+  },
+  "lbl.lastReviewed": {
+    "ar": "آخر مراجعة لهذه الصفحة",
+    "en": "Page last reviewed"
+  },
+  "lbl.prev": {
+    "ar": "السابق",
+    "en": "Previous"
+  },
+  "lbl.next": {
+    "ar": "التالي",
+    "en": "Next"
+  },
+  "lbl.all": {
+    "ar": "الكل",
+    "en": "All"
+  },
+  "lbl.filter": {
+    "ar": "تصفية حسب الموضوع",
+    "en": "Filter by topic"
+  },
+  "lbl.phone": {
+    "ar": "الهاتف",
+    "en": "Phone"
+  },
+  "lbl.email": {
+    "ar": "البريد الإلكتروني",
+    "en": "Email"
+  },
+  "lbl.address": {
+    "ar": "العنوان",
+    "en": "Address"
+  },
+  "lbl.hours": {
+    "ar": "ساعات العمل",
+    "en": "Opening hours"
+  },
+  "lbl.followUs": {
+    "ar": "تابعنا",
+    "en": "Follow us"
+  },
+  "lbl.copyright": {
+    "ar": "© 2026 لينقو موزاييك. جميع الحقوق محفوظة.",
+    "en": "© 2026 LingoMosaic. All rights reserved."
+  },
+  "lbl.footerAbout": {
+    "ar": "مكتب ترجمة معتمدة في بورتسودان. نترجم المستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة.",
+    "en": "A certified translation office in Port Sudan, translating legal, medical, academic and official documents in more than 20 languages."
+  },
+  "lbl.detailsSoon": {
+    "ar": "نرسل التفاصيل مع عرض السعر",
+    "en": "Details sent with your quote"
+  },
+  "lbl.vert": {
+    "ar": "حيث تلتقي اللغات",
+    "en": "WHERE LANGUAGES MEET"
+  },
+  "g.badge": {
+    "ar": "ضمان التصحيح المجاني",
+    "en": "Free correction guarantee"
+  },
+  "g.text": {
+    "ar": "إذا طلبت سفارة أو جهة رسمية تعديلاً على ترجمتنا، نصحّحها مجاناً.",
+    "en": "If an embassy or authority asks for changes to our translation, we correct it free of charge."
+  },
+  "disc.embassy": {
+    "ar": "المتطلبات تتغير. تأكد دائماً من أحدث الشروط لدى السفارة أو الجهة المعنية قبل التقديم.",
+    "en": "Requirements change. Always confirm the latest rules with the embassy or authority before you submit."
+  },
+  "disc.title": {
+    "ar": "تنبيه مهم",
+    "en": "Important"
+  },
+  "reviews.basedOn": {
+    "ar": "تقييم على Google",
+    "en": "rating on Google"
+  },
+  "form.name": {
+    "ar": "الاسم",
+    "en": "Name"
+  },
+  "form.phone": {
+    "ar": "رقم الهاتف / واتساب",
+    "en": "Phone / WhatsApp"
+  },
+  "form.email": {
+    "ar": "البريد الإلكتروني (اختياري)",
+    "en": "Email (optional)"
+  },
+  "form.service": {
+    "ar": "الخدمة",
+    "en": "Service"
+  },
+  "form.document": {
+    "ar": "نوع المستند",
+    "en": "Document type"
+  },
+  "form.from": {
+    "ar": "من لغة",
+    "en": "From language"
+  },
+  "form.to": {
+    "ar": "إلى لغة",
+    "en": "To language"
+  },
+  "form.pages": {
+    "ar": "عدد الصفحات",
+    "en": "Number of pages"
+  },
+  "form.deadline": {
+    "ar": "الموعد المطلوب",
+    "en": "Deadline"
+  },
+  "form.where": {
+    "ar": "أين ستُقدَّم الترجمة؟",
+    "en": "Where will it be submitted?"
+  },
+  "form.location": {
+    "ar": "مكانك",
+    "en": "Where are you?"
+  },
+  "form.inside": {
+    "ar": "داخل السودان",
+    "en": "Inside Sudan"
+  },
+  "form.abroad": {
+    "ar": "خارج السودان",
+    "en": "Abroad"
+  },
+  "form.notes": {
+    "ar": "ملاحظات",
+    "en": "Notes"
+  },
+  "form.choose": {
+    "ar": "اختر…",
+    "en": "Choose…"
+  },
+  "form.other": {
+    "ar": "أخرى",
+    "en": "Other"
+  },
+  "form.notSure": {
+    "ar": "لست متأكداً",
+    "en": "Not sure"
+  },
+  "form.submit": {
+    "ar": "أرسل الطلب عبر واتساب",
+    "en": "Send request on WhatsApp"
+  },
+  "form.sending": {
+    "ar": "جارٍ الإرسال…",
+    "en": "Sending…"
+  },
+  "form.sent": {
+    "ar": "وصلنا طلبك. فتحنا لك واتساب برسالة جاهزة، أرفق ملفاتك في المحادثة نفسها.",
+    "en": "We have your request. WhatsApp is open with a ready message: attach your files in that chat."
+  },
+  "form.waOnly": {
+    "ar": "فتحنا لك واتساب برسالة جاهزة. أرفق ملفاتك في المحادثة نفسها ثم أرسلها.",
+    "en": "WhatsApp is open with a ready message. Attach your files in that chat, then send."
+  },
+  "form.error": {
+    "ar": "تعذّر إرسال النموذج، لكن رسالة واتساب جاهزة. أرفق ملفاتك وأرسلها.",
+    "en": "The form could not be sent, but your WhatsApp message is ready. Attach your files and send it."
+  },
+  "form.invalid": {
+    "ar": "يرجى إكمال الحقول المطلوبة.",
+    "en": "Please complete the required fields."
+  },
+  "form.required": {
+    "ar": "مطلوب",
+    "en": "required"
+  },
+  "form.attachNote": {
+    "ar": "لا نستقبل الملفات عبر هذا النموذج. بعد الإرسال يُفتح واتساب برسالة تحتوي بياناتك، فأرفق صور المستند أو ملف PDF في المحادثة نفسها.",
+    "en": "This form does not upload files. When you submit, WhatsApp opens with your details filled in: attach the photos or PDF in that chat."
+  },
+  "form.draftSaved": {
+    "ar": "نحفظ ما تكتبه على جهازك فقط حتى ترسله.",
+    "en": "What you type is saved on this device only, until you send it."
+  },
+  "form.msgTitle": {
+    "ar": "طلب عرض سعر – لينقو موزاييك",
+    "en": "Quote request – LingoMosaic"
+  },
+  "form.msgAttach": {
+    "ar": "سأرفق الملفات في هذه المحادثة.",
+    "en": "I will attach the files in this chat."
+  },
+  "form.emailInstead": {
+    "ar": "أو أرسل الطلب بالبريد الإلكتروني",
+    "en": "Or send it by email instead"
+  },
+  "est.title": {
+    "ar": "حاسبة السعر التقديرية",
+    "en": "Price estimator"
+  },
+  "est.doc": {
+    "ar": "نوع المستند",
+    "en": "Document type"
+  },
+  "est.pages": {
+    "ar": "عدد الصفحات",
+    "en": "Pages"
+  },
+  "est.urgent": {
+    "ar": "تسليم عاجل",
+    "en": "Urgent delivery"
+  },
+  "est.total": {
+    "ar": "التقدير",
+    "en": "Estimate"
+  },
+  "est.note": {
+    "ar": "تقدير مبدئي فقط. السعر النهائي في عرض السعر الذي نرسله لك.",
+    "en": "A rough estimate only. The final price is in the quote we send you."
+  },
+  "p404.title": {
+    "ar": "انجرفت هذه الصفحة بعيداً",
+    "en": "This page drifted away"
+  },
+  "lbl.qualification": {
+    "ar": "المؤهل",
+    "en": "Qualification"
+  }
+}

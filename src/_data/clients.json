@@ -1,0 +1,9 @@
+[
+  { "id": "red-sea-university", "logo": "/assets/clients/red-sea-university.webp", "name": { "en": "Red Sea University", "ar": "جامعة البحر الأحمر" } },
+  { "id": "university-of-khartoum", "logo": "/assets/clients/university-of-khartoum.webp", "name": { "en": "University of Khartoum", "ar": "جامعة الخرطوم" } },
+  { "id": "university-of-gezira", "logo": "/assets/clients/university-of-gezira.webp", "name": { "en": "University of Gezira", "ar": "جامعة الجزيرة" } },
+  { "id": "kampala-university", "logo": "/assets/clients/kampala-university.webp", "name": { "en": "Kampala University", "ar": "جامعة كمبالا" } },
+  { "id": "university-of-juba", "logo": "/assets/clients/university-of-juba.webp", "name": { "en": "University of Juba", "ar": "جامعة جوبا" } },
+  { "id": "ncscr", "logo": "/assets/clients/ncscr.webp", "name": { "en": "National Center for Social & Criminal Research", "ar": "المركز القومي للبحوث الاجتماعية والجنائية" } },
+  { "id": "ncr", "logo": "/assets/clients/ncr.webp", "name": { "en": "National Center for Research", "ar": "المركز القومي للبحوث" } }
+]

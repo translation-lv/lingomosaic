@@ -1,0 +1,74 @@
+{%- set chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' -%}
+{%- set menus = [
+  { key: "services", label: "nav.services" | tr(lang), cols: 3, all: { label: "nav.allServices" | tr(lang), url: "/services/" | lurl(lang) },
+    links: services | mapLinks("services", lang) },
+  { key: "documents", label: "nav.documents" | tr(lang), cols: 3, all: { label: "nav.allDocuments" | tr(lang), url: "/documents/" | lurl(lang) },
+    links: documents | mapLinks("documents", lang) },
+  { key: "embassies", label: "nav.embassies" | tr(lang), cols: 2, all: { label: "nav.allEmbassies" | tr(lang), url: "/embassies/" | lurl(lang) },
+    links: embassies | mapLinks("embassies", lang) },
+  { key: "pricing", label: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang) },
+  { key: "resources", label: "nav.resources" | tr(lang), cols: 2, links: [
+    { title: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang), icon: "book" },
+    { title: "nav.faq" | tr(lang), url: "/faq/" | lurl(lang), icon: "chat" },
+    { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "eye" },
+    { title: "nav.languages" | tr(lang), url: "/languages/" | lurl(lang), icon: "globe" } ] },
+  { key: "about", label: "nav.about" | tr(lang), cols: 1, end: true, links: [
+    { title: "nav.aboutUs" | tr(lang), url: "/about/" | lurl(lang), icon: "users" },
+    { title: "nav.business" | tr(lang), url: "/business/" | lurl(lang), icon: "briefcase" },
+    { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" },
+    { title: "nav.careers" | tr(lang), url: "/careers/" | lurl(lang), icon: "pen" } ] },
+  { key: "contact", label: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang) }
+] -%}
+{%- set other = lang | other -%}
+{%- set altUrl = ("/" + other + (page.url | pathKey)) if not isRoot else "/en/" -%}
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="{{ '/' | lurl(lang) }}" aria-label="{{ 'nav.brandHome' | tr(lang) }}"><img src="/assets/mark.webp" alt="" width="44" height="36"><span><b>Lingo</b>Mosaic</span></a>
+    <nav class="links" aria-label="{{ 'nav.main' | tr(lang) }}">
+      <ul class="mm">
+      {%- for mnu in menus %}
+        {%- if mnu.links %}
+        <li class="mm-item has{% if mnu.end %} end{% endif %}">
+          <button class="mm-top{% if section == mnu.key %} on{% endif %}" type="button" aria-expanded="false" aria-controls="mm-{{ mnu.key }}">{{ mnu.label }}{{ chev | safe }}</button>
+          <div class="mm-panel" id="mm-{{ mnu.key }}">
+            <ul class="mm-grid" style="--c:{{ mnu.cols }}">
+            {%- for l in mnu.links %}
+              <li><a class="mm-link{% if page.url == l.url %} on{% endif %}" href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}><span class="mi">{% icon l.icon %}</span>{{ l.title }}</a></li>
+            {%- endfor %}
+            </ul>
+            {%- if mnu.all %}<a class="mm-all" href="{{ mnu.all.url }}">{{ mnu.all.label }}{% icon "arrow", "flip" %}</a>{% endif %}
+          </div>
+        </li>
+        {%- else %}
+        <li class="mm-item"><a class="mm-top{% if section == mnu.key %} on{% endif %}" href="{{ mnu.url }}"{% if page.url == mnu.url %} aria-current="page"{% endif %}>{{ mnu.label }}</a></li>
+        {%- endif %}
+      {%- endfor %}
+      </ul>
+    </nav>
+    {%- if altUrl %}<a class="lang" href="{{ altUrl }}" hreflang="{{ other }}" lang="{{ other }}" aria-label="{{ 'nav.langLabel' | tr(lang) }}">{{ "nav.langShort" | tr(lang) }}</a>{% endif %}
+    <a class="btn btn-blue nav-cta" href="{{ '/quote/' | lurl(lang) }}"><span>{{ "nav.quote" | tr(lang) }}</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="{{ 'nav.menu' | tr(lang) }}" aria-expanded="false" aria-controls="drawer">{% icon "menu" %}</button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="{{ 'nav.menu' | tr(lang) }}" aria-hidden="true">
+  <div class="drawer-head">
+    <a class="brand" href="{{ '/' | lurl(lang) }}" aria-label="{{ 'nav.brandHome' | tr(lang) }}"><img src="/assets/mark.webp" alt="" width="44" height="36"><span><b>Lingo</b>Mosaic</span></a>
+    <button class="drawer-close" type="button" aria-label="{{ 'nav.close' | tr(lang) }}">{% icon "close" %}</button>
+  </div>
+  {%- for mnu in menus %}
+    {%- if mnu.links %}
+  <details{% if section == mnu.key %} open{% endif %}><summary>{{ mnu.label }}{{ chev | safe }}</summary><div>
+    {%- for l in mnu.links %}<a href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}>{% icon l.icon %}{{ l.title }}</a>{% endfor %}
+    {%- if mnu.all %}<a href="{{ mnu.all.url }}">{% icon "arrow", "flip" %}{{ mnu.all.label }}</a>{% endif %}
+  </div></details>
+    {%- else %}
+  <a class="d-link" href="{{ mnu.url }}">{{ mnu.label }}</a>
+    {%- endif %}
+  {%- endfor %}
+  <div class="d-cta">
+    <a class="btn btn-blue" href="{{ '/quote/' | lurl(lang) }}"><span>{{ "nav.quote" | tr(lang) }}</span></a>
+    {{ m.btnWa("cta.messageWa" | tr(lang), waMsg) }}
+    {%- if altUrl %}<a class="btn btn-ghost" href="{{ altUrl }}" hreflang="{{ other }}" lang="{{ other }}"><span>{{ "nav.langLabel" | tr(lang) }}</span></a>{% endif %}
+  </div>
+</div>

@@ -1,0 +1,57 @@
+{
+  "topics": [
+    { "slug": "embassies", "name": { "ar": "السفارات والتأشيرات", "en": "Embassies" } },
+    { "slug": "education", "name": { "ar": "التعليم والمعادلة", "en": "Education" } },
+    { "slug": "civil", "name": { "ar": "الوثائق المدنية", "en": "Civil documents" } }
+  ],
+  "items": [
+    {
+      "slug": "degree-attestation-gulf",
+      "topic": "education",
+      "order": 1,
+      "published": "2026-12-11",
+      "title": { "ar": "ترجمة الشهادة الجامعية وكشف الدرجات وتوثيقهما للعمل والمعادلة في السعودية والخليج", "en": "Translating and attesting your degree and transcript for Saudi and Gulf jobs and equivalency" },
+      "short": { "ar": "توثيق الشهادات للعمل في الخليج", "en": "Degree attestation for the Gulf" },
+      "summary": { "ar": "ما الذي يُترجم، وبأي ترتيب تُوثَّق الشهادة، وما الأخطاء التي تؤخر ملفك قبل التقديم لوظيفة أو معادلة في دول الخليج.", "en": "What to translate, the usual order of attestation, and the mistakes that delay your file before applying for a Gulf job or equivalency." },
+      "embassies": ["gulf-states", "sudanese-authorities"],
+      "documents": ["university-degree", "academic-transcript", "police-clearance"],
+      "services": ["academic-translation"]
+    },
+    {
+      "slug": "egypt-residency-university",
+      "topic": "education",
+      "order": 2,
+      "published": "2026-12-11",
+      "title": { "ar": "المستندات التي يحتاج السودانيون ترجمتها للإقامة في مصر والالتحاق بجامعاتها", "en": "Documents Sudanese need translated for Egyptian residency and university enrolment" },
+      "short": { "ar": "الإقامة والجامعات في مصر", "en": "Residency and university in Egypt" },
+      "summary": { "ar": "قائمة عملية بالمستندات التي تُطلب عادةً للإقامة والدراسة في مصر، وكيف تجهّزها وتترجمها قبل السفر.", "en": "A practical list of the documents usually requested for residency and study in Egypt, and how to prepare and translate them before you travel." },
+      "embassies": ["egypt", "sudanese-authorities"],
+      "documents": ["birth-certificate", "academic-transcript", "university-degree", "passport"],
+      "services": ["academic-translation", "certificate-translation"]
+    },
+    {
+      "slug": "schengen-uk-canada-visa",
+      "topic": "embassies",
+      "order": 3,
+      "published": "2026-12-11",
+      "title": { "ar": "أي المستندات تُترجم لطلبات تأشيرة شنغن والمملكة المتحدة وكندا", "en": "Which documents to translate for Schengen, UK and Canada visa applications" },
+      "short": { "ar": "تأشيرات شنغن وبريطانيا وكندا", "en": "Schengen, UK and Canada visas" },
+      "summary": { "ar": "كيف تعرف ما يحتاج ترجمة في ملف التأشيرة، وما الذي تطلبه هذه الجهات عادةً من الترجمة، وكيف ترتّب ملفك.", "en": "How to tell what needs translating in a visa file, what these authorities usually expect from a translation, and how to put your file together." },
+      "embassies": ["europe-uk-north-america"],
+      "documents": ["bank-statement", "birth-certificate", "marriage-certificate", "police-clearance"],
+      "services": ["certificate-translation", "financial-translation"]
+    },
+    {
+      "slug": "birth-marriage-attestation",
+      "topic": "civil",
+      "order": 4,
+      "published": "2026-12-11",
+      "title": { "ar": "ترجمة شهادات الميلاد وعقود الزواج وتوثيقها لدى الوزارات السودانية", "en": "Translating birth and marriage certificates and getting them attested by Sudanese ministries" },
+      "short": { "ar": "توثيق شهادات الميلاد والزواج", "en": "Attesting birth and marriage certificates" },
+      "summary": { "ar": "خطوات تجهيز شهادة الميلاد وعقد الزواج وترجمتهما وتوثيقهما لدى وزارتي العدل والخارجية قبل تقديمهما لأي جهة.", "en": "The steps to prepare, translate and attest your birth and marriage certificates at the Ministries of Justice and Foreign Affairs before you submit them anywhere." },
+      "embassies": ["sudanese-authorities", "gulf-states", "egypt"],
+      "documents": ["birth-certificate", "marriage-certificate"],
+      "services": ["certificate-translation", "legal-translation"]
+    }
+  ]
+}

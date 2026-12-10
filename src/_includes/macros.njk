@@ -1,0 +1,167 @@
+{# ===== Component library. Import with: {% import "macros.njk" as m with context %} ===== #}
+
+{% macro waIcon() %}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wa-i"/></svg>{% endmacro %}
+
+{% macro arrow(cls="") %}{% icon "arrow", ("flip " + cls) %}{% endmacro %}
+
+{# primary WhatsApp button; msg is the pre-filled text #}
+{% macro btnWa(label, msg, cls="") %}<a class="btn btn-wa {{ cls }}" href="{{ msg | wa }}" target="_blank" rel="noopener">{{ waIcon() }}<span>{{ label }}</span></a>{% endmacro %}
+
+{% macro btnGhost(label, href, cls="") %}<a class="btn btn-ghost {{ cls }}" href="{{ href }}"><span>{{ label }}</span></a>{% endmacro %}
+
+{% macro linkArrow(label, href, attrs="") %}<a class="link-arrow" href="{{ href }}" {{ attrs | safe }}>{{ label }}{{ arrow() }}</a>{% endmacro %}
+
+{# section heading: the one heading component #}
+{% macro sh(title, lead="", cls="", id="", level=2) %}
+<div class="sh {{ cls }}">
+  <h{{ level }}{% if id %} id="{{ id }}"{% endif %}>{{ title }}</h{{ level }}>
+  {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+</div>
+{% endmacro %}
+
+{% macro ticks(list, cls="") %}
+<ul class="ticks {{ cls }}">{% for x in list %}<li>{% icon "check" %}<span>{{ x }}</span></li>{% endfor %}</ul>
+{% endmacro %}
+
+{% macro notice(title, text, icon="alert", cls="", small="") %}
+<aside class="notice {{ cls }}" role="note">{% icon icon %}<div>{% if title %}<strong>{{ title }}</strong>{% endif %}<p>{{ text }}</p>{% if small %}<small>{{ small }}</small>{% endif %}</div></aside>
+{% endmacro %}
+
+{% macro embassyNotice(reviewed="") %}
+{% set sm = "" %}
+{% if reviewed %}{% set sm = ("lbl.lastReviewed" | tr(lang)) + ": " + (("lbl.comingSoon" | tr(lang)) if (reviewed | isTodo) else (reviewed | dateFmt(lang))) %}{% endif %}
+{{ notice("disc.title" | tr(lang), "disc.embassy" | tr(lang), "alert", "", sm) }}
+{% endmacro %}
+
+{# guarantee badge with details text #}
+{% macro gbadge() %}
+<details class="gbadge"><summary>{% icon "seal" %}<span>{{ "g.badge" | tr(lang) }}</span>{% icon "info", "i" %}</summary><p>{{ "g.text" | tr(lang) }}</p></details>
+{% endmacro %}
+
+{# service card: links to its page, WhatsApp as the secondary action #}
+{% macro serviceCard(s) %}
+<article class="card">
+  <div class="ico">{% icon s.icon %}</div>
+  <h3><a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}">{{ s.title | t(lang) }}</a></h3>
+  <p>{{ s.summary | t(lang) }}</p>
+  <div class="acts">
+    <a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}" tabindex="-1" aria-hidden="true">{{ "cta.learnMore" | tr(lang) }}{{ arrow() }}</a>
+    <a class="sec" href="{{ (("wa.service" | tr(lang)) + (s.title | t(lang))) | wa }}" target="_blank" rel="noopener">{{ "cta.askService" | tr(lang) }}</a>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro docCard(d) %}
+<article class="dcard">
+  <div class="di">{% icon d.icon %}</div>
+  <h3><a href="{{ ('/documents/' + d.slug + '/') | lurl(lang) }}">{{ d.short | t(lang) }}</a></h3>
+  <p>{{ d.summary | t(lang) }}</p>
+  <span class="go" aria-hidden="true">{{ "cta.learnMore" | tr(lang) }}{{ arrow() }}</span>
+</article>
+{% endmacro %}
+
+{% macro guideCard(g) %}
+{% set topic = guides.topics | bySlug(g.topic) %}
+<article class="gcard" data-topic="{{ g.topic }}">
+  <div class="meta"><span class="chip">{{ topic.name | t(lang) }}</span><span>{{ guideMinutes[g.slug][lang] }} {{ "lbl.minRead" | tr(lang) }}</span></div>
+  <h3><a href="{{ ('/guides/' + g.slug + '/') | lurl(lang) }}">{{ g.title | t(lang) }}</a></h3>
+  <p>{{ g.summary | t(lang) }}</p>
+  <span class="go" aria-hidden="true">{{ "cta.readGuide" | tr(lang) }}{{ arrow() }}</span>
+</article>
+{% endmacro %}
+
+{% macro linkCard(title, href, icon="arrow", desc="") %}
+<article class="lcard"><span class="li">{% icon icon %}</span><div><h3><a href="{{ href }}">{{ title }}</a></h3>{% if desc %}<p>{{ desc }}</p>{% endif %}</div><span class="go" aria-hidden="true">{{ arrow() }}</span></article>
+{% endmacro %}
+
+{# FAQ accordion: native details, height animated in CSS #}
+{% macro faq(items, prefix="q") %}
+<div class="faq">
+{% for f in items %}
+  <details class="qa" id="{{ prefix }}-{{ loop.index }}"><summary><span>{{ f.q | t(lang) }}</span><span class="pm">{% icon "plus" %}</span></summary><div class="ans"><p>{{ f.a | t(lang) | safe }}</p></div></details>
+{% endfor %}
+</div>
+{% endmacro %}
+
+{# 4-step process (inner pages) #}
+{% macro processSteps(list=null) %}
+{% set ps = list or process %}
+<ol class="psteps" style="--n:{{ ps | length }}">
+{% for st in ps %}<li class="pstep"><div class="k" aria-hidden="true">{{ loop.index | pad2 }}</div><h3>{{ st.title | t(lang) }}</h3><p>{{ st.body | t(lang) }}</p></li>{% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro clientsStrip(cls="") %}
+<section class="clients {{ cls }}" aria-label="{{ 'h.clients' | tr(lang) }}">
+  <p>{{ "h.clients" | tr(lang) }}</p>
+  <div class="logos" id="logos">
+  {% for c in clients %}<div class="logo" title="{{ c.name | t(lang) }}"><img src="{{ c.logo }}" alt="{{ c.name | t(lang) }}" loading="lazy" decoding="async" width="76" height="76"></div>{% endfor %}
+  </div>
+</section>
+{% endmacro %}
+
+{% macro payment(mini=false) %}
+{% if mini %}
+<ul class="pay mini" aria-label="{{ 'h.payment' | tr(lang) }}">{% for p in site.payment %}<li>{% icon p.icon %}{{ p.name | t(lang) }}</li>{% endfor %}</ul>
+{% else %}
+<ul class="pay">{% for p in site.payment %}<li><span class="pi">{% icon p.icon %}</span><div><b>{{ p.name | t(lang) }}</b><span>{% if p.details | isTodo %}{{ "lbl.detailsSoon" | tr(lang) }}{% else %}{{ p.details }}{% endif %}</span></div></li>{% endfor %}</ul>
+{% endif %}
+{% endmacro %}
+
+{% macro teamCard(p) %}
+{% set soon = "lbl.comingSoon" | tr(lang) %}
+<article class="tcard">
+  <div class="ph">{% if p.photo | isTodo %}<img src="/assets/mark.webp" alt="" width="70" height="57" loading="lazy">{% else %}<img src="{{ p.photo }}" alt="{{ p.name | t(lang) }}" loading="lazy">{% endif %}</div>
+  <h3>{{ p.name | orTodo(lang, soon) }}</h3>
+  <p class="role">{{ p.role | t(lang) }}</p>
+  <dl>
+    <div><dt>{{ "nav.languages" | tr(lang) }}:</dt> <dd>{{ p.languages | orTodo(lang, soon) }}</dd></div>
+    <div><dt>{{ "lbl.qualification" | tr(lang) }}:</dt> <dd>{{ p.qualification | orTodo(lang, soon) }}</dd></div>
+  </dl>
+</article>
+{% endmacro %}
+
+{# related links block shown near the end of every inner page #}
+{% macro related(links) %}
+{% if links and links.length %}
+<section class="band tight related" aria-labelledby="rel-h">
+  <div class="wrap">
+    {{ sh("h.related" | tr(lang), "", "", "rel-h") }}
+    <div class="grid" style="--min:260px">
+    {% for l in links %}{{ linkCard(l.title, l.url, l.icon or "arrow") }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endmacro %}
+
+{# final CTA band with the rising coral moon #}
+{% macro finalCta(msg="", title="", lead="") %}
+<section class="final" id="contact" aria-labelledby="final-h">
+  <div class="moon" aria-hidden="true"></div>
+  <h2 id="final-h">{{ title or ("cta.finalTitle" | tr(lang)) }}</h2>
+  <p class="lead">{{ lead or ("cta.finalLead" | tr(lang)) }}</p>
+  <div class="cta-row">
+    {{ btnWa("cta.messageWa" | tr(lang), msg or ("wa.default" | tr(lang))) }}
+    <a class="btn btn-ghost" href="{{ ('LingoMosaic – ' + (meta.title if meta else '')) | mailto }}"><span>{{ "cta.email" | tr(lang) }}</span></a>
+  </div>
+  <p class="contact-line"><a href="tel:{{ site.phoneE164 }}"><span dir="ltr">{{ site.phone }}</span></a> · <a href="mailto:{{ site.email }}"><span>{{ site.email }}</span></a></p>
+</section>
+{% endmacro %}
+
+{% macro reviews() %}
+{% if site.reviews.enabled %}
+<section class="band" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sh row">
+      <div><h2 id="rev-h">{{ "h.reviews" | tr(lang) }}</h2>
+      {% if site.reviews.rating %}<div class="rating"><span class="big">{{ site.reviews.rating }}</span><span class="stars" aria-hidden="true">{% for i in range(0,5) %}{% icon "star" %}{% endfor %}</span><span class="hint">{{ site.reviews.count }} · {{ "reviews.basedOn" | tr(lang) }}</span></div>{% endif %}</div>
+      {% if not (site.googleReviewLink | isTodo) %}<a class="btn btn-ghost" href="{{ site.googleReviewLink }}" target="_blank" rel="noopener"><span>{{ "cta.leaveReview" | tr(lang) }}</span></a>{% endif %}
+    </div>
+    <div class="grid">
+    {% for r in site.reviews.items %}<blockquote class="review"><span class="stars" aria-label="{{ r.rating }}/5">{% for i in range(0, r.rating) %}{% icon "star" %}{% endfor %}</span><p>{{ r.text | t(lang) }}</p><footer>{{ r.author }}</footer></blockquote>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endmacro %}

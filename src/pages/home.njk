@@ -1,0 +1,184 @@
+---
+pagination:
+  data: homeVariants
+  size: 1
+  alias: hv
+permalink: "{{ hv.url }}"
+eleventyComputed:
+  lang: "{{ hv.lang }}"
+---
+{% extends "layouts/base.njk" %}
+{%- set lang = hv.lang -%}
+{%- set isHome = true -%}
+{%- set section = "home" -%}
+{%- set meta = {
+  title: "لينقو موزاييك | ترجمة معتمدة في بورتسودان" if lang == "ar" else "LingoMosaic | Certified translation in Port Sudan",
+  desc: "مكتب لينقو موزاييك للترجمة المعتمدة في بورتسودان: ترجمة المستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة، بمراجعة لغوي ثانٍ وتسليم سريع. عرض سعر مجاني عبر واتساب." if lang == "ar" else "LingoMosaic provides certified legal, medical, academic and official document translation in Port Sudan, in more than 20 languages, with a second-linguist review and fast delivery. Get a free quote on WhatsApp."
+} -%}
+{%- set waMsg = "wa.default" | tr(lang) -%}
+{%- set homeFaq = faq | flatFaq | whereTrue("home") -%}
+{%- set schema = [homeFaq | faqLd(lang)] -%}
+
+{% block main %}
+<section class="hero" id="hero" data-scene aria-label="{{ site.name | t(lang) }}">
+{% include "partials/scene-home-layers.njk" %}
+  <div class="hero-shade" id="heroShade"></div>
+  <div class="hero-copy">
+    <h1>{{ "ترجمة معتمدة واحترافية، بتسليم سريع" if lang == "ar" else "Certified translation, delivered fast" }}</h1>
+    <p class="lead">{{ "نترجم المستندات القانونية والطبية والتقنية والرسمية بدقة معتمدة ونسلّمها في موعدها، من بورتسودان إلى أي جهة تحتاجها." if lang == "ar" else "Legal, medical, technical and official documents, translated with certified accuracy and delivered on time, from Port Sudan to wherever they need to go." }}</p>
+    <div class="cta-row">
+      {{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}
+      <a class="btn btn-ghost" href="#process"><span>{{ "cta.howItWorks" | tr(lang) }}</span></a>
+    </div>
+  </div>
+  <div class="vert" aria-hidden="true">WHERE LANGUAGES MEET</div>
+  <div class="foot">
+    <nav class="chap" aria-label="{{ 'nav.chapters' | tr(lang) }}">
+      {%- for st in process %}<a href="#s{{ loop.index }}"><b>{{ loop.index | pad2 }}</b><span>{{ st.tab | t(lang) }}</span></a>{% endfor %}
+    </nav>
+    <div class="stats">
+      {%- for s in site.stats %}<div class="stat"><div class="n">{{ s.value }}</div><div class="l">{{ s.label | t(lang) }}</div></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ m.clientsStrip() }}
+
+<section class="band" id="process" aria-labelledby="process-h">
+  <div class="wrap">
+    <h2 id="process-h">{{ "h.process" | tr(lang) }}</h2>
+    <p class="lead">{{ "h.processLead" | tr(lang) }}</p>
+    <div class="proc">
+      <div class="stage-wrap">
+        <div class="stage" id="stage" data-s="1" aria-hidden="true">
+          <div class="big-n" id="bigN">01</div>
+          <div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="tag t1">PDF · WhatsApp ✓</div>
+          <div class="tag t2">{{ "AR → EN" if lang == "ar" else "EN → AR" }}</div>
+          <div class="stamp"><span>{{ "معتمد" if lang == "ar" else "CERTIFIED" }}</span></div>
+          <div class="tag t4">{{ "جاهز للتسليم" if lang == "ar" else "Ready to deliver" }}</div>
+        </div>
+      </div>
+      <div class="steps"><div class="pline" aria-hidden="true"><i id="pfill"></i></div>
+        {%- for st in process %}
+        <article class="step{% if loop.first %} on{% endif %}" id="s{{ loop.index }}" data-s="{{ loop.index }}"><div class="k">{{ loop.index | pad2 }}</div><h3>{{ st.title | t(lang) }}</h3><p>{{ st.body | t(lang) }}</p></article>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band svc-band" id="services" aria-labelledby="services-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><h2 id="services-h">{{ "h.services" | tr(lang) }}</h2><p class="lead">{{ "h.servicesLead" | tr(lang) }}</p></div>
+      <div class="arrows"><button id="prev" type="button" aria-label="{{ 'lbl.prev' | tr(lang) }}">{% icon "chevL", "flip" %}</button><button id="next" type="button" aria-label="{{ 'lbl.next' | tr(lang) }}">{% icon "chevR", "flip" %}</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" role="region" aria-label="{{ 'h.services' | tr(lang) }}">
+      {%- for s in services %}{{ m.serviceCard(s) }}{% endfor %}
+    </div>
+    <p style="margin-top:18px">{{ m.linkArrow("nav.allServices" | tr(lang), "/services/" | lurl(lang)) }}</p>
+  </div>
+</section>
+
+<section class="band" id="documents" aria-labelledby="docs-h">
+  <div class="wrap">
+    <div class="sh row">
+      <div><h2 id="docs-h">{{ "h.popularDocs" | tr(lang) }}</h2><p class="lead">{{ "h.popularDocsLead" | tr(lang) }}</p></div>
+      {{ m.linkArrow("nav.allDocuments" | tr(lang), "/documents/" | lurl(lang)) }}
+    </div>
+    <div class="grid g3">
+      {%- for d in documents | whereTrue("popular") %}{{ m.docCard(d) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="delivery" aria-labelledby="delivery-h">
+  <div class="wrap">
+    <h2 id="delivery-h">{{ "h.delivery" | tr(lang) }}</h2>
+    <div class="times">
+      <div class="time"><div class="disp">{{ "24 ساعة" if lang == "ar" else "24 hours" }}</div><h3>{{ "الملفات القصيرة" if lang == "ar" else "Short files" }}</h3><p>{{ "الشهادات والمستندات ذات الطول المعتاد." if lang == "ar" else "Certificates and standard-length documents." }}</p></div>
+      <div class="time"><div class="disp">{{ "موعد محدد" if lang == "ar" else "Fixed date" }}</div><h3>{{ "الملفات الكبيرة" if lang == "ar" else "Large files" }}</h3><p>{{ "نتفق معك على موعد تسليم واضح قبل البدء." if lang == "ar" else "A clear deadline is agreed with you before work begins." }}</p></div>
+      <div class="time"><div class="disp">{{ "أولوية" if lang == "ar" else "Priority" }}</div><h3>{{ "الطلبات العاجلة" if lang == "ar" else "Urgent requests" }}</h3><p>{{ "حسب قدرة الفريق، وقد تُطبَّق رسوم استعجال." if lang == "ar" else "Depending on team capacity. Rush fees may apply." }}</p></div>
+    </div>
+    <div class="why" id="why">
+      {%- for w in why %}<div>{% icon w.icon %}<h3>{{ w.title | t(lang) }}</h3><p>{{ w.body | t(lang) }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "partials/sample.njk" %}
+
+<section class="band tight" id="abroad" aria-labelledby="abroad-h">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <h2 id="abroad-h">{{ "h.abroad" | tr(lang) }}</h2>
+        <p class="lead">{{ "h.abroadLead" | tr(lang) }}</p>
+        <div class="cta-row">
+          {{ m.btnWa("cta.messageWa" | tr(lang), "wa.abroad" | tr(lang)) }}
+          {{ m.btnGhost("nav.abroad" | tr(lang), "/abroad/" | lurl(lang)) }}
+        </div>
+      </div>
+      <ol class="flow">
+        {%- set fl = ["أرسل نسخة ممسوحة", "عرض سعر وموعد", "ادفع عبر بنكك أو فودافون كاش أو إنستاباي", "استلم PDF مختوماً", "الأصل بالبريد السريع عند الطلب"] if lang == "ar" else ["Send a scan", "Get a quote and date", "Pay by Bankak, Vodafone Cash or InstaPay", "Receive a stamped PDF", "Original by courier on request"] -%}
+        {%- set fi = ["upload", "chat", "wallet", "cert", "box"] -%}
+        {%- for x in fl %}<li>{{ x }}{% icon fi[loop.index0] %}</li>{% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band tight" id="business" aria-labelledby="biz-h">
+  <div class="wrap">
+    <div class="feature blue">
+      <div>
+        <h2 id="biz-h">{{ "h.business" | tr(lang) }}</h2>
+        <p class="lead">{{ "h.businessLead" | tr(lang) }}</p>
+        <div class="cta-row">
+          <a class="btn btn-blue" href="{{ '/business/' | lurl(lang) }}"><span>{{ "طلب عرض سعر للشركات" if lang == "ar" else "Request a business quote" }}</span></a>
+        </div>
+      </div>
+      {{ m.ticks(["العقود والسياسات والتقارير", "تقارير المتابعة والتقييم للمانحين", "المواقع والمواد التوعوية", "مترجمون فوريون للاجتماعات وورش العمل", "فواتير رسمية وسرية تامة"] if lang == "ar" else ["Contracts, policies and reports", "Monitoring and evaluation reports for donors", "Websites and awareness material", "Interpreters for meetings and workshops", "Proper invoicing and full confidentiality"]) }}
+    </div>
+  </div>
+</section>
+
+<section class="langs" id="languages" aria-labelledby="langs-h">
+  <div class="wrap">
+    <h2 id="langs-h">{{ "h.languages" | tr(lang) }}</h2>
+  </div>
+  <div class="mq" id="mq1" aria-hidden="true">{% for rep in [1,2] %}{% for l in languages | slice2(0, 12) %}<span{% if rep == 2 %} class="dup"{% endif %}>{{ l.native }}</span>{% endfor %}{% endfor %}</div>
+  <div class="mq rev" id="mq2" aria-hidden="true">{% for rep in [1,2] %}{% for l in languages | slice2(12, 24) %}<span{% if rep == 2 %} class="dup"{% endif %}>{{ l.native }}</span>{% endfor %}{% endfor %}</div>
+  <div class="wrap">
+    <p class="lnames">{% for l in languages %}{{ l[lang] }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    <a class="btn btn-ghost" href="{{ '/languages/' | lurl(lang) }}"><span>{{ "cta.otherLang" | tr(lang) }}</span></a>
+  </div>
+</section>
+
+<section class="band" id="guides" aria-labelledby="guides-h">
+  <div class="wrap">
+    <div class="sh row">
+      <div><h2 id="guides-h">{{ "h.guides" | tr(lang) }}</h2><p class="lead">{{ "h.guidesLead" | tr(lang) }}</p></div>
+      {{ m.linkArrow("cta.viewAll" | tr(lang), "/guides/" | lurl(lang)) }}
+    </div>
+    <div class="grid g3">
+      {%- for g in guides.items | slice2(0, 3) %}{{ m.guideCard(g) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sh row">
+      <h2 id="faq-h">{{ "h.faq" | tr(lang) }}</h2>
+      {{ m.linkArrow("cta.viewAll" | tr(lang), "/faq/" | lurl(lang)) }}
+    </div>
+    {{ m.faq(homeFaq, "hq") }}
+  </div>
+</section>
+
+{{ m.reviews() }}
+
+{{ m.finalCta(waMsg) }}
+{% endblock %}

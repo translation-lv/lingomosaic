@@ -1,0 +1,22 @@
+[
+  {
+    "title": { "ar": "أرسل مستندك عبر واتساب", "en": "Send it on WhatsApp" },
+    "body": { "ar": "صوّر المستند بوضوح أو أرسله بصيغة PDF، وأخبرنا باللغة المطلوبة والجهة التي سيُقدَّم إليها. نرد عليك بعرض سعر مجاني وموعد تسليم.", "en": "Take a clear photo or send the PDF. Tell us the target language and where it will be submitted. We reply with a free quote and a delivery time." },
+    "tab": { "ar": "أرسل", "en": "Send" }
+  },
+  {
+    "title": { "ar": "نترجمه بدقة", "en": "We translate it" },
+    "body": { "ar": "يتولى الترجمة مترجم متخصص في مجال مستندك، قانوني أو طبي أو أكاديمي أو تقني، مع الحفاظ على دقة الأسماء والتواريخ والأرقام.", "en": "A translator who knows your field, legal, medical, academic or technical, works through every line and keeps names, dates and numbers exact." },
+    "tab": { "ar": "نترجم", "en": "Translate" }
+  },
+  {
+    "title": { "ar": "نراجعه ونعتمده", "en": "We review and certify it" },
+    "body": { "ar": "يراجع لغوي ثانٍ الترجمة مقابل الأصل، ثم تُختم وتُوقَّع كترجمة معتمدة.", "en": "A second linguist checks it against the original. Then it is stamped and signed as a certified translation." },
+    "tab": { "ar": "نعتمد", "en": "Certify" }
+  },
+  {
+    "title": { "ar": "تستلمه في الموعد", "en": "You receive it on time" },
+    "body": { "ar": "المستندات القصيرة جاهزة خلال 24 ساعة، والمشاريع الكبيرة يُتفق على موعد تسليمها قبل البدء.", "en": "Short documents are ready within 24 hours. Larger projects get a clear deadline, agreed before we start." },
+    "tab": { "ar": "نسلّم", "en": "Deliver" }
+  }
+]

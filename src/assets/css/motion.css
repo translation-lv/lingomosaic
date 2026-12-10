@@ -1,0 +1,104 @@
+/* Motion rules: animate transform and opacity only; never animate filtered or blended elements.
+   Every hidden starting state is scoped to .js (set inline in <head>) so content stays visible without JavaScript. */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.grain{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:80;background:linear-gradient(90deg,var(--blue),var(--coral));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.ar .progress{transform-origin:100% 50%}
+.nav{transition:background .3s,border-color .3s,transform .55s var(--ease)}
+.nav.hide{transform:translateY(-105%)}
+
+/* loader: home only, once per session */
+.loader{display:none;position:fixed;inset:0;z-index:200;background:#030812;place-items:center;clip-path:inset(0 0 0 0);transition:clip-path 1.1s var(--ease-io);animation:ldFail 0s 4.5s forwards}
+.js .loader{display:grid}
+.js.seen .loader{display:none}
+.loader.out{clip-path:inset(0 0 100% 0)}
+@keyframes ldFail{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
+.ld-in{display:grid;justify-items:center;gap:22px}
+.ld-in img{width:92px;height:auto;animation:ldMark 1.2s var(--ease) both}
+@keyframes ldMark{from{transform:scale(.6) rotate(-25deg);opacity:0}to{transform:none;opacity:1}}
+.ld-word{display:flex;gap:.35em;font-family:Sora,sans-serif;font-weight:700;font-size:15px;letter-spacing:.3em;color:#cfe0f5;overflow:hidden}
+.ld-word span{display:block;animation:ldUp .9s var(--ease) both}
+.ld-word span:nth-child(2){animation-delay:.1s}.ld-word span:nth-child(3){animation-delay:.2s}
+@keyframes ldUp{from{transform:translateY(110%)}to{transform:none}}
+.ld-bar{width:160px;height:2px;background:rgba(255,255,255,.12);overflow:hidden;border-radius:2px}
+.ld-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--coral));transform-origin:0 50%;transform:scaleX(0);transition:transform .25s}
+
+/* page-transition curtain (fallback where cross-document View Transitions are not supported) */
+.curtain{position:fixed;inset:0;z-index:190;background:#030812;pointer-events:none;clip-path:inset(100% 0 0 0)}
+.curtain.cover{clip-path:inset(0 0 0 0);transition:clip-path .5s var(--ease-io)}
+.curtain-in .curtain{clip-path:inset(0 0 0 0)}
+.curtain.leave{clip-path:inset(100% 0 0 0)!important;transition:clip-path .7s var(--ease-io)}
+.curtain-in .curtain:not(.leave){animation:curtainFail 0s 2s forwards}
+@keyframes curtainFail{to{clip-path:inset(100% 0 0 0)}}
+
+/* hero entrance */
+.hero-shade.intro{transition:opacity 2s cubic-bezier(.4,0,.2,1)}
+.word span{transition:transform .2s linear}
+body.ready .word span{animation-name:rise;animation-duration:1.8s;animation-timing-function:var(--ease);animation-fill-mode:both}
+.word span:nth-child(2){animation-delay:.08s}.word span:nth-child(3){animation-delay:.16s}.word span:nth-child(4){animation-delay:.24s}.word span:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{transform:translateY(55%);opacity:0}to{transform:none;opacity:1}}
+body.ready .moon-g{animation:moonUp 2.6s var(--ease) both}
+@keyframes moonUp{from{transform:translateY(180px);opacity:0}to{transform:none;opacity:1}}
+.hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.hw>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s var(--ease)}
+.in .hw>span,body.ready .hero h1 .hw>span,body.ready .ihero h1 .hw>span{transform:none}
+.js .hero .lead,.js .hero .cta-row,.js .hero .foot,.js .hero .vert{opacity:0;transition:opacity 1s ease,transform 1.1s var(--ease)}
+.js .hero .lead,.js .hero .cta-row{transform:translateY(24px)}
+body.ready .hero .lead{opacity:1;transform:none;transition-delay:.55s}
+body.ready .hero .cta-row{opacity:1;transform:none;transition-delay:.7s}
+body.ready .hero .foot{opacity:1;transition-delay:1.1s}
+body.ready .hero .vert{opacity:1;transition-delay:1.4s}
+.js .ihero .crumbs,.js .ihero .lead,.js .ihero .cta-row,.js .ihero .ameta{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform 1s var(--ease)}
+body.ready .ihero .crumbs{opacity:1;transform:none;transition-delay:.1s}
+body.ready .ihero .lead,body.ready .ihero .ameta{opacity:1;transform:none;transition-delay:.45s}
+body.ready .ihero .cta-row{opacity:1;transform:none;transition-delay:.6s}
+
+/* scroll reveals (the .mo class is added by motion.js, so nothing hides without it) */
+.mo [data-rv]{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1.2s var(--ease)}
+.mo [data-rv].in{opacity:1;transform:none}
+.mo h2[data-rv]{opacity:1;transform:none}
+.mo .stg>*{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform 1.1s var(--ease),border-color .3s,background .3s}
+.mo .stg.in>*{opacity:1;transform:none}
+.stg>*:nth-child(2){transition-delay:.08s}.stg>*:nth-child(3){transition-delay:.16s}.stg>*:nth-child(4){transition-delay:.24s}.stg>*:nth-child(5){transition-delay:.32s}.stg>*:nth-child(6){transition-delay:.4s}.stg>*:nth-child(7){transition-delay:.48s}.stg>*:nth-child(8){transition-delay:.56s}.stg>*:nth-child(9){transition-delay:.64s}.stg>*:nth-child(n+10){transition-delay:.7s}
+.mo .stg.in>*:hover{transition-delay:0s}
+.mo .logos.stg>*{transform:scale(.7)}
+.mo .logos.stg.in>*{transform:none}
+/* pricing rows stagger in */
+.mo .ptable.stg>tbody>tr{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s var(--ease)}
+.mo .ptable.stg.in>tbody>tr{opacity:1;transform:none}
+.ptable.stg>tbody>tr:nth-child(2){transition-delay:.05s}.ptable.stg>tbody>tr:nth-child(3){transition-delay:.1s}.ptable.stg>tbody>tr:nth-child(4){transition-delay:.15s}.ptable.stg>tbody>tr:nth-child(5){transition-delay:.2s}.ptable.stg>tbody>tr:nth-child(6){transition-delay:.25s}.ptable.stg>tbody>tr:nth-child(7){transition-delay:.3s}.ptable.stg>tbody>tr:nth-child(8){transition-delay:.35s}.ptable.stg>tbody>tr:nth-child(n+9){transition-delay:.4s}
+.mo .ptable.stg>*{opacity:1;transform:none}
+
+/* accordion content fades as it opens */
+.qa .ans{transition:opacity .4s ease,transform .45s var(--ease)}
+.qa:not([open]) .ans{opacity:0;transform:translateY(-6px)}
+
+/* will-change hints for transform-driven elements */
+.btn,.arrows button,.fab,.final .moon,.mq,.card{will-change:transform}
+
+/* cross-document View Transitions: old page lifts away over navy, new page wipes down */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition{background:#030812}
+  ::view-transition-old(root){animation:vtOut .45s var(--ease-io) both}
+  ::view-transition-new(root){animation:vtIn .7s .25s var(--ease-io) both}
+}
+@keyframes vtOut{to{clip-path:inset(0 0 100% 0)}}
+@keyframes vtIn{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+
+@media (hover:none){
+  .card:hover,.dcard:hover,.gcard:hover,.lcard:hover,.logo:hover,.btn:hover{transform:none}
+  .card:hover::before{opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .mq{flex-wrap:wrap;width:auto;gap:8px 40px;padding-inline:var(--gut)}
+  .mq .dup{display:none}
+  .loader,.js .loader,.hero-shade,.curtain{display:none!important}
+  .hw>span{transform:none}
+  .js .hero .lead,.js .hero .cta-row,.js .hero .foot,.js .hero .vert,.js .ihero .crumbs,.js .ihero .lead,.js .ihero .cta-row,.js .ihero .ameta{opacity:1;transform:none}
+  .mo [data-rv],.mo .stg>*,.mo .ptable.stg>tbody>tr{opacity:1!important;transform:none!important}
+  .qa:not([open]) .ans{opacity:1;transform:none}
+}

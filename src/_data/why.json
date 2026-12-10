@@ -1,0 +1,8 @@
+[
+  { "icon": "seal", "title": { "ar": "ترجمة معتمدة", "en": "Certified translation" }, "body": { "ar": "كل ترجمة مختومة وموقّعة للاستخدام الرسمي.", "en": "Every translation is stamped and signed for official use." } },
+  { "icon": "eye", "title": { "ar": "مراجعة على مرحلتين", "en": "Two-step review" }, "body": { "ar": "يراجع لغوي ثانٍ كل مستند مقابل الأصل.", "en": "A second linguist checks each document against the original." } },
+  { "icon": "tag", "title": { "ar": "أسعار واضحة", "en": "Clear pricing" }, "body": { "ar": "عرض سعر مجاني قبل البدء، بلا رسوم خفية.", "en": "A free quote before we start, with no hidden fees." } },
+  { "icon": "lock", "title": { "ar": "سرية تامة", "en": "Full confidentiality" }, "body": { "ar": "مستنداتك وبياناتك الشخصية تبقى سرية.", "en": "Your documents and personal details stay private." } },
+  { "icon": "globe", "title": { "ar": "جاهزة للجهات الرسمية", "en": "Ready for official desks" }, "body": { "ar": "منسّقة لتقديمها للسفارات والجامعات والوزارات.", "en": "Formatted for embassies, universities and ministries." } },
+  { "icon": "chat", "title": { "ar": "رد سريع", "en": "Quick replies" }, "body": { "ar": "ردود سريعة عبر واتساب من السبت إلى الخميس، 9 صباحاً – 6 مساءً.", "en": "Fast answers on WhatsApp, Saturday to Thursday, 9 AM to 6 PM." } }
+]

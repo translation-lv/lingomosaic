@@ -1,0 +1,63 @@
+  <!-- sky, moon, hills -->
+  <div class="layer" data-d="0.15">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030918"/><stop offset=".55" stop-color="#0b2550"/><stop offset=".8" stop-color="#1b4a86"/><stop offset="1" stop-color="#3a5f96"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ff8a70" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f59" stop-opacity="0"/></radialGradient>
+        <radialGradient id="moonG" cx=".38" cy=".35"><stop offset="0" stop-color="#ffc2b0"/><stop offset=".6" stop-color="#ff6f59"/><stop offset="1" stop-color="#d0403a"/></radialGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#sky)"/>
+      <g data-stars fill="#fff"></g>
+      <g class="moon-g"><circle cx="1170" cy="250" r="330" fill="url(#glow)"/>
+      <circle cx="1170" cy="250" r="112" fill="url(#moonG)"/>
+      <circle cx="1132" cy="222" r="16" fill="#ff9b85" opacity=".5"/><circle cx="1205" cy="292" r="24" fill="#e85a48" opacity=".45"/><circle cx="1196" cy="205" r="9" fill="#e85a48" opacity=".4"/></g>
+      <path d="M760 300 h300 M980 318 h220 M1230 330 h260" stroke="#7a95c4" stroke-opacity=".22" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 600 C120 540 200 520 300 548 S460 470 560 500 S760 560 860 520 S1060 440 1180 488 S1400 540 1600 500 V900 H0Z" fill="#22477d" opacity=".75"/>
+      <path d="M0 640 C160 600 280 590 420 612 S640 560 780 586 S1040 620 1180 590 S1440 570 1600 600 V900 H0Z" fill="#163764"/>
+    </svg>
+  </div>
+  <!-- giant word -->
+  <div class="word" id="word" data-d="0.3" aria-hidden="true"><span>L</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+  <!-- town -->
+  <div class="layer" data-d="0.45">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g data-town></g>
+    </svg>
+  </div>
+  <!-- sea -->
+  <div class="layer" data-d="0.6">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b55"/><stop offset="1" stop-color="#020815"/></linearGradient></defs>
+      <rect y="700" width="1600" height="200" fill="url(#sea)"/>
+      <rect y="700" width="1600" height="3" fill="#2f5d99" opacity=".6"/>
+      <g data-refl fill="#ff7c63"></g>
+      <g transform="translate(470 742)"><g class="dhow">
+        <path d="M-80 0 H90 L72 20 H-60 Z" fill="#030b19"/>
+        <path d="M-6 -2 L4 -150" stroke="#030b19" stroke-width="5"/>
+        <path d="M-40 -8 L80 -170 L66 -8 Z" fill="#0a1c36"/>
+        <path d="M-40 -8 L80 -170" stroke="#ff8f78" stroke-opacity=".55" stroke-width="2"/>
+      </g></g>
+    </svg>
+  </div>
+  <!-- foreground palms -->
+  <div class="layer" data-d="0.85">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <g id="palm" fill="#020711">
+          <path d="M-8 0 C-6 -100 8 -200 20 -300 L32 -300 C22 -200 10 -100 10 0 Z"/>
+          <path d="M26 -300 C80 -332 132 -312 162 -258 C120 -290 80 -294 26 -294 Z"/>
+          <path d="M26 -300 C-30 -336 -92 -320 -122 -268 C-80 -300 -30 -300 26 -294 Z"/>
+          <path d="M26 -302 C60 -362 112 -372 144 -350 C102 -350 62 -338 26 -298 Z"/>
+          <path d="M26 -302 C0 -366 -52 -382 -84 -360 C-42 -360 -6 -344 26 -298 Z"/>
+          <path d="M28 -300 C54 -270 74 -220 72 -176 C56 -228 42 -262 24 -294 Z"/>
+          <path d="M24 -300 C0 -270 -22 -230 -28 -186 C-12 -234 4 -264 28 -294 Z"/>
+        </g>
+      </defs>
+      <path d="M0 830 C150 800 260 812 380 840 V900 H0Z M1600 820 C1460 800 1360 812 1240 846 V900 H1600Z" fill="#020711"/>
+      <g class="sway"><use href="#palm" transform="translate(120 870) scale(1.5)"/></g>
+      <g class="sway b"><use href="#palm" transform="translate(250 880) scale(1.05) rotate(6)"/></g>
+      <g class="sway b"><use href="#palm" transform="translate(1500 870) scale(-1.45 1.45)"/></g>
+      <g class="sway"><use href="#palm" transform="translate(1370 890) scale(-1 1) rotate(-5)"/></g>
+    </svg>
+  </div>
+

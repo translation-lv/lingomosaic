@@ -1,0 +1,93 @@
+{#
+  Inner-page hero: a shorter view of the same night harbour (1600x600 frame), with a variant per section.
+  Usage:
+    {% from "partials/ihero.njk" import ihero with context %}
+    {% call ihero(title, lead, "services", crumbs) %} ...optional extra (buttons)... {% endcall %}
+#}
+{% macro ihero(title, lead="", variant="default", crumbs=[], extra=true) %}
+{%- set V = {
+  default:   { vb: "0 0 1600 600", moonY: 210, moonR: 80, stars: 150, sky: ["#030918", "#0b2550", "#1b4a86", "#3a5f96"] },
+  services:  { vb: "0 0 1600 600", moonY: 150, moonR: 88, stars: 170, sky: ["#030918", "#0b2550", "#1b4a86", "#3a5f96"] },
+  documents: { vb: "40 170 1040 430", moonY: 250, moonR: 70, stars: 150, sky: ["#030918", "#0b2550", "#1b4a86", "#3a5f96"], moonX: 900 },
+  embassies: { vb: "760 110 840 490", moonY: 230, moonR: 80, stars: 150, sky: ["#030918", "#0b2550", "#1b4a86", "#3a5f96"] },
+  guides:    { vb: "0 0 1600 600", moonY: 200, moonR: 70, stars: 340, sky: ["#01040d", "#04112b", "#0c2550", "#1d3c6c"] },
+  about:     { vb: "0 0 1600 600", moonY: 290, moonR: 96, stars: 60, sky: ["#160f33", "#3b2558", "#8c4459", "#d9775c"] }
+} -%}
+{%- set v = V[variant] or V.default -%}
+{%- set mxp = v.moonX or 1170 -%}
+{%- set id = variant -%}
+<section class="ihero ihero--{{ variant }}" data-scene data-nstars="{{ v.stars }}" data-star-h="380" data-base="520" data-hmin="40" data-hrange="100" data-k="0.62" data-moonx="{{ mxp }}" data-refl-y="530" aria-labelledby="page-title">
+  <div class="layer" data-d="0.15">
+    <svg viewBox="{{ v.vb }}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky-{{ id }}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{{ v.sky[0] }}"/><stop offset=".55" stop-color="{{ v.sky[1] }}"/><stop offset=".8" stop-color="{{ v.sky[2] }}"/><stop offset="1" stop-color="{{ v.sky[3] }}"/></linearGradient>
+        <radialGradient id="glow-{{ id }}"><stop offset="0" stop-color="#ff8a70" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f59" stop-opacity="0"/></radialGradient>
+        <radialGradient id="moon-{{ id }}" cx=".38" cy=".35"><stop offset="0" stop-color="#ffc2b0"/><stop offset=".6" stop-color="#ff6f59"/><stop offset="1" stop-color="#d0403a"/></radialGradient>
+      </defs>
+      <rect x="-200" width="2000" height="600" fill="url(#sky-{{ id }})"/>
+      <g data-stars fill="#fff"></g>
+      <g class="moon-g"><circle cx="{{ mxp }}" cy="{{ v.moonY }}" r="{{ v.moonR * 2.9 }}" fill="url(#glow-{{ id }})"/>
+      <circle cx="{{ mxp }}" cy="{{ v.moonY }}" r="{{ v.moonR }}" fill="url(#moon-{{ id }})"/>
+      <circle cx="{{ mxp - 28 }}" cy="{{ v.moonY - 20 }}" r="12" fill="#ff9b85" opacity=".5"/><circle cx="{{ mxp + 25 }}" cy="{{ v.moonY + 30 }}" r="18" fill="#e85a48" opacity=".45"/></g>
+      <path d="M760 {{ v.moonY + 40 }} h300 M980 {{ v.moonY + 56 }} h220 M1230 {{ v.moonY + 66 }} h260" stroke="#7a95c4" stroke-opacity=".22" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-200 420 L0 420 C120 370 200 355 300 375 S460 320 560 340 S760 380 860 352 S1060 300 1180 332 S1400 370 1600 342 L1800 342 V600 H-200Z" fill="#22477d" opacity=".75"/>
+      <path d="M-200 450 L0 450 C160 420 280 414 420 430 S640 395 780 412 S1040 436 1180 415 S1440 400 1600 420 L1800 420 V600 H-200Z" fill="#163764"/>
+    </svg>
+  </div>
+  <div class="layer" data-d="0.45">
+    <svg viewBox="{{ v.vb }}" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g data-town></g></svg>
+  </div>
+  <div class="layer" data-d="0.6">
+    <svg viewBox="{{ v.vb }}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="sea-{{ id }}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b55"/><stop offset="1" stop-color="#020815"/></linearGradient></defs>
+      <rect x="-200" y="520" width="2000" height="90" fill="url(#sea-{{ id }})"/>
+      <rect x="-200" y="520" width="2000" height="3" fill="#2f5d99" opacity=".6"/>
+      <g data-refl fill="#ff7c63"></g>
+      {%- if variant == "404" %}
+      <g transform="translate(1320 552) scale(.62)"><g class="dhow lost">
+      {%- else %}
+      <g transform="translate(470 552) scale(.62)"><g class="dhow">
+      {%- endif %}
+        <path d="M-80 0 H90 L72 20 H-60 Z" fill="#030b19"/>
+        <path d="M-6 -2 L4 -150" stroke="#030b19" stroke-width="5"/>
+        <path d="M-40 -8 L80 -170 L66 -8 Z" fill="#0a1c36"/>
+        <path d="M-40 -8 L80 -170" stroke="#ff8f78" stroke-opacity=".55" stroke-width="2"/>
+      </g></g>
+    </svg>
+  </div>
+  <div class="layer" data-d="0.85">
+    <svg viewBox="{{ v.vb }}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <g id="palm-{{ id }}" fill="#020711">
+          <path d="M-8 0 C-6 -100 8 -200 20 -300 L32 -300 C22 -200 10 -100 10 0 Z"/>
+          <path d="M26 -300 C80 -332 132 -312 162 -258 C120 -290 80 -294 26 -294 Z"/>
+          <path d="M26 -300 C-30 -336 -92 -320 -122 -268 C-80 -300 -30 -300 26 -294 Z"/>
+          <path d="M26 -302 C60 -362 112 -372 144 -350 C102 -350 62 -338 26 -298 Z"/>
+          <path d="M26 -302 C0 -366 -52 -382 -84 -360 C-42 -360 -6 -344 26 -298 Z"/>
+          <path d="M28 -300 C54 -270 74 -220 72 -176 C56 -228 42 -262 24 -294 Z"/>
+          <path d="M24 -300 C0 -270 -22 -230 -28 -186 C-12 -234 4 -264 28 -294 Z"/>
+        </g>
+      </defs>
+      <path d="M-200 570 L0 570 C150 552 260 558 380 576 V610 H-200Z M1800 566 L1600 566 C1460 552 1360 560 1240 580 V610 H1800Z" fill="#020711"/>
+      <g class="sway"><use href="#palm-{{ id }}" transform="translate(120 600) scale(.95)"/></g>
+      <g class="sway b"><use href="#palm-{{ id }}" transform="translate(240 606) scale(.68) rotate(6)"/></g>
+      <g class="sway b"><use href="#palm-{{ id }}" transform="translate(1500 600) scale(-.92 .92)"/></g>
+      <g class="sway"><use href="#palm-{{ id }}" transform="translate(1380 610) scale(-.65 .65) rotate(-5)"/></g>
+    </svg>
+  </div>
+  {%- if variant == "about" %}<div class="tint" aria-hidden="true"></div>{% endif %}
+  <div class="ihero-copy">
+    {%- if crumbs and crumbs.length %}
+    <nav class="crumbs" aria-label="{{ 'nav.crumbs' | tr(lang) }}"><ol>
+      <li><a href="{{ '/' | lurl(lang) }}">{{ "nav.home" | tr(lang) }}</a></li>
+      {%- for c in crumbs %}
+      <li>{% icon "chevR", "flip" %}{% if loop.last %}<span aria-current="page">{{ c.name }}</span>{% else %}<a href="{{ c.url }}">{{ c.name }}</a>{% endif %}</li>
+      {%- endfor %}
+    </ol></nav>
+    {%- endif %}
+    <h1 id="page-title">{{ title }}</h1>
+    {%- if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+    {%- if caller %}{{ caller() }}{% endif %}
+  </div>
+</section>
+{% endmacro %}

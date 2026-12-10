@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "birth-certificate",
+    "icon": "baby",
+    "service": "certificate-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة شهادة الميلاد", "en": "Birth certificate translation" },
+    "short": { "ar": "شهادة الميلاد", "en": "Birth certificate" },
+    "summary": { "ar": "ترجمة معتمدة لشهادة الميلاد للتأشيرات والإقامة ولمّ الشمل والتسجيل المدرسي.", "en": "Certified translation of your birth certificate for visas, residency, family reunion and school enrolment." },
+    "when": {
+      "ar": ["التقديم على تأشيرة أو إقامة للأسرة", "لمّ شمل الأسرة أو إضافة الأبناء إلى ملف الإقامة", "تسجيل الأطفال في المدارس خارج السودان", "استخراج جواز سفر أو وثائق في دولة أخرى"],
+      "en": ["Applying for a family visa or residency", "Family reunion or adding children to a residence file", "Enrolling children in schools outside Sudan", "Applying for a passport or documents in another country"]
+    },
+    "send": {
+      "ar": ["صورة واضحة أو ملف PDF للشهادة كاملة، بالوجهين إن وُجد نص في الخلف", "أن تكون كل الأختام والتوقيعات ظاهرة", "صورة من جواز السفر لتهجئة الأسماء", "اللغة المطلوبة والجهة التي ستقدّم إليها الترجمة"],
+      "en": ["A clear photo or PDF of the whole certificate, both sides if there is text on the back", "All stamps and signatures visible", "A copy of the passport, for the spelling of names", "The target language and where the translation will be submitted"]
+    },
+    "uses": { "ar": ["السفارات", "إدارات الهجرة والإقامة", "المدارس", "المحاكم"], "en": ["Embassies", "Immigration and residency offices", "Schools", "Courts"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها ونرفق بها إقرار المترجم بالدقة. كثير من الجهات تطلب توثيق الشهادة الأصلية أو الترجمة من وزارة الخارجية السودانية، ونساعدك في هذه الخطوة.",
+      "en": "We stamp and sign the translation and attach the translator's statement of accuracy. Many authorities also ask for the original certificate or the translation to be attested by the Sudanese Ministry of Foreign Affairs, and we can help with that step."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america", "sudanese-authorities"],
+    "guides": ["birth-marriage-attestation"],
+    "faqs": [
+      { "q": { "ar": "هل أترجم شهادة الميلاد القديمة أم المستخرجة حديثاً؟", "en": "Should I translate my old birth certificate or a newly issued one?" }, "a": { "ar": "بعض الجهات تطلب شهادة مستخرجة حديثاً أو بصيغة إلكترونية. تأكد من الجهة المستلمة قبل الترجمة حتى لا تترجم الوثيقة مرتين.", "en": "Some authorities require a recently issued or computerised certificate. Check with the receiving body first so you do not translate twice." } },
+      { "q": { "ar": "اسمي مكتوب بطريقة مختلفة في الجواز، فماذا أفعل؟", "en": "My name is spelled differently in my passport. What should I do?" }, "a": { "ar": "نعتمد تهجئة جواز السفر في الترجمة حتى تتطابق وثائقك. أرسل صورة الجواز مع الشهادة.", "en": "We use the passport spelling so your documents match. Send a copy of your passport with the certificate." } },
+      { "q": { "ar": "هل تترجمون شهادات الميلاد لأفراد الأسرة كلهم معاً؟", "en": "Can you translate the whole family's birth certificates together?" }, "a": { "ar": "نعم، أرسلها كلها في رسالة واحدة ونرسل لك عرض سعر واحداً.", "en": "Yes. Send them all in one message and we will send one quote." } }
+    ]
+  },
+  {
+    "slug": "marriage-certificate",
+    "icon": "rings",
+    "service": "certificate-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة قسيمة / عقد الزواج", "en": "Marriage certificate translation" },
+    "short": { "ar": "قسيمة الزواج", "en": "Marriage certificate" },
+    "summary": { "ar": "ترجمة معتمدة لعقد أو قسيمة الزواج لتأشيرات الأسرة والإقامة ولمّ الشمل.", "en": "Certified translation of your marriage contract or certificate for family visas, residency and reunion." },
+    "when": {
+      "ar": ["تأشيرة أو إقامة للزوج أو الزوجة", "لمّ شمل الأسرة", "تسجيل الزواج في دولة أخرى", "تحديث الحالة الاجتماعية في وثائق رسمية"],
+      "en": ["A spouse visa or residency", "Family reunion", "Registering the marriage in another country", "Updating marital status on official records"]
+    },
+    "send": {
+      "ar": ["صورة واضحة أو PDF للعقد كاملاً بكل صفحاته", "أن تظهر أسماء الشهود والأختام والتوقيعات", "صور جوازات الزوجين لتهجئة الأسماء", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo or PDF of every page of the contract", "Witness names, stamps and signatures visible", "Copies of both spouses' passports, for the spelling of names", "The target language and the receiving authority"]
+    },
+    "uses": { "ar": ["السفارات", "إدارات الهجرة", "المحاكم", "جهات العمل"], "en": ["Embassies", "Immigration offices", "Courts", "Employers"] },
+    "certification": {
+      "ar": "تُختم الترجمة وتُوقَّع مع إقرار المترجم. غالباً ما تطلب السفارات توثيق عقد الزواج من وزارة العدل ثم وزارة الخارجية السودانية، ونوضح لك الترتيب ونساعدك فيه.",
+      "en": "The translation is stamped and signed with the translator's statement. Embassies often require the marriage contract to be attested by the Ministry of Justice and then the Ministry of Foreign Affairs; we explain the order and help you through it."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america", "sudanese-authorities"],
+    "guides": ["birth-marriage-attestation"],
+    "faqs": [
+      { "q": { "ar": "هل تترجمون عقد الزواج المكتوب بخط اليد؟", "en": "Do you translate handwritten marriage contracts?" }, "a": { "ar": "نعم، ما دام مقروءاً. نشير إلى أي كلمة يتعذّر قراءتها.", "en": "Yes, if it is readable. Any word that cannot be read is marked." } },
+      { "q": { "ar": "هل أوثّق العقد قبل الترجمة؟", "en": "Should the contract be attested before translation?" }, "a": { "ar": "يختلف حسب الجهة. راجع دليلنا عن توثيق شهادات الميلاد والزواج، وتأكد من الجهة المستلمة.", "en": "It depends on the authority. See our guide on attesting birth and marriage certificates and confirm with the receiving body." } },
+      { "q": { "ar": "هل تترجمون وثيقة الطلاق أيضاً؟", "en": "Do you translate divorce certificates too?" }, "a": { "ar": "نعم، بالطريقة نفسها وبالعناية نفسها.", "en": "Yes, in the same way and with the same care." } }
+    ]
+  },
+  {
+    "slug": "passport",
+    "icon": "passport",
+    "service": "certificate-translation",
+    "popular": false,
+    "title": { "ar": "ترجمة جواز السفر", "en": "Passport translation" },
+    "short": { "ar": "جواز السفر", "en": "Passport" },
+    "summary": { "ar": "ترجمة معتمدة لصفحات جواز السفر للملفات الرسمية والمحاكم والجهات الأجنبية.", "en": "Certified translation of passport pages for official files, courts and foreign authorities." },
+    "when": {
+      "ar": ["ملفات الإقامة أو الجنسية التي تطلب ترجمة الجواز", "المعاملات أمام المحاكم أو كتّاب العدل", "إثبات بيانات التأشيرات والأختام السابقة", "عقود العمل والتسجيل في الخارج"],
+      "en": ["Residency or citizenship files that ask for a passport translation", "Court or notary procedures", "Proving earlier visas and entry stamps", "Employment contracts and registration abroad"]
+    },
+    "send": {
+      "ar": ["صورة واضحة لصفحة البيانات", "صور الصفحات التي تحتوي تأشيرات أو أختاماً مطلوبة", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo of the data page", "Photos of any pages with visas or stamps you need translated", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["المحاكم", "إدارات الهجرة", "جهات العمل", "البنوك"], "en": ["Courts", "Immigration offices", "Employers", "Banks"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها ونرفق إقرار المترجم. نترجم الأختام والتأشيرات المطلوبة ونصف موضعها في الصفحة.",
+      "en": "We stamp and sign the translation and attach the translator's statement. Requested stamps and visas are translated and their position on the page described."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america"],
+    "guides": ["schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "هل أحتاج ترجمة الجواز كاملاً؟", "en": "Do I need the whole passport translated?" }, "a": { "ar": "عادةً تكفي صفحة البيانات والصفحات المطلوبة فقط. تأكد من الجهة المستلمة.", "en": "Usually the data page and any requested pages are enough. Check with the receiving authority." } },
+      { "q": { "ar": "جوازي مكتوب بالإنجليزية والعربية، فهل يحتاج ترجمة؟", "en": "My passport is already in English and Arabic. Does it need translating?" }, "a": { "ar": "في كثير من الحالات لا. لكن بعض الجهات تطلب ترجمة الأختام أو الملاحظات المكتوبة بلغة واحدة. أخبرنا بالجهة لننصحك.", "en": "Often not. Some authorities still ask for stamps or notes written in one language to be translated. Tell us the authority and we will advise." } },
+      { "q": { "ar": "هل تترجمون جوازات غير سودانية؟", "en": "Do you translate non-Sudanese passports?" }, "a": { "ar": "نعم، من أي لغة من اللغات التي نعمل بها.", "en": "Yes, from any of the languages we work with." } }
+    ]
+  },
+  {
+    "slug": "national-id",
+    "icon": "idcard",
+    "service": "certificate-translation",
+    "popular": false,
+    "title": { "ar": "ترجمة البطاقة القومية / الرقم الوطني", "en": "National ID translation" },
+    "short": { "ar": "البطاقة القومية", "en": "National ID" },
+    "summary": { "ar": "ترجمة معتمدة للبطاقة القومية أو إثبات الرقم الوطني للملفات الرسمية.", "en": "Certified translation of your national ID card or national number record for official files." },
+    "when": {
+      "ar": ["فتح حساب بنكي أو تسجيل في الخارج", "ملفات التأشيرة والإقامة التي تطلب إثبات الهوية", "المعاملات القانونية والتوكيلات", "التسجيل في الجامعات"],
+      "en": ["Opening a bank account or registering abroad", "Visa and residency files that ask for proof of identity", "Legal procedures and powers of attorney", "University registration"]
+    },
+    "send": {
+      "ar": ["صورة واضحة للوجهين", "أن تكون الأرقام والتواريخ مقروءة", "صورة الجواز لتهجئة الاسم", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo of both sides", "Numbers and dates readable", "A copy of the passport, for the spelling of the name", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["البنوك", "السفارات", "الجامعات", "المحاكم"], "en": ["Banks", "Embassies", "Universities", "Courts"] },
+    "certification": {
+      "ar": "تُختم الترجمة وتُوقَّع مع إقرار المترجم، وتُنسّق بحيث تطابق ترتيب الحقول في البطاقة.",
+      "en": "The translation is stamped and signed with the translator's statement and laid out to follow the card's fields."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america"],
+    "guides": [],
+    "faqs": [
+      { "q": { "ar": "هل تكفي صورة بالهاتف؟", "en": "Is a phone photo enough?" }, "a": { "ar": "نعم، إذا كانت واضحة ومضاءة جيداً ودون انعكاس على الأرقام.", "en": "Yes, if it is sharp, well lit and has no glare over the numbers." } },
+      { "q": { "ar": "هل تترجمون إثبات الرقم الوطني الورقي؟", "en": "Do you translate the paper national number record?" }, "a": { "ar": "نعم، بالطريقة نفسها.", "en": "Yes, in the same way." } },
+      { "q": { "ar": "هل أحتاج توثيق الترجمة؟", "en": "Does the translation need attestation?" }, "a": { "ar": "يعتمد على الجهة المستلمة. أخبرنا بها لننصحك.", "en": "It depends on the receiving authority. Tell us which one and we will advise." } }
+    ]
+  },
+  {
+    "slug": "university-degree",
+    "icon": "acad",
+    "service": "academic-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة الشهادة الجامعية", "en": "University degree translation" },
+    "short": { "ar": "الشهادة الجامعية", "en": "University degree" },
+    "summary": { "ar": "ترجمة معتمدة للشهادة الجامعية للعمل في الخليج والمعادلة والدراسات العليا.", "en": "Certified translation of your degree for Gulf jobs, equivalency and postgraduate study." },
+    "when": {
+      "ar": ["التقديم لوظيفة أو تأشيرة عمل في الخليج", "معادلة الشهادة في دولة أخرى", "التقديم للدراسات العليا في الخارج", "التسجيل في هيئة أو نقابة مهنية"],
+      "en": ["Applying for a job or work visa in the Gulf", "Getting your degree recognised in another country", "Applying for postgraduate study abroad", "Registering with a professional body"]
+    },
+    "send": {
+      "ar": ["صورة واضحة أو PDF للشهادة بالوجهين", "أن تظهر أختام الجامعة ووزارة التعليم العالي إن وُجدت", "صورة الجواز لتهجئة الاسم", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo or PDF of both sides of the degree", "University and Ministry of Higher Education stamps visible, if any", "A copy of your passport, for the spelling of your name", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["جهات العمل", "هيئات المعادلة", "الجامعات", "السفارات"], "en": ["Employers", "Equivalency bodies", "Universities", "Embassies"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم. غالباً تُطلب سلسلة توثيق تبدأ بالجامعة ثم وزارة التعليم العالي ثم وزارة الخارجية، ثم سفارة الدولة المقصودة. اقرأ دليلنا المفصّل.",
+      "en": "We stamp and sign the translation with the translator's statement. A chain of attestation is often required: the university, then the Ministry of Higher Education, then the Ministry of Foreign Affairs, then the destination country's embassy. Read our detailed guide."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america", "sudanese-authorities"],
+    "guides": ["degree-attestation-gulf", "egypt-residency-university"],
+    "faqs": [
+      { "q": { "ar": "هل أترجم الشهادة وكشف الدرجات معاً؟", "en": "Should I translate the degree and transcript together?" }, "a": { "ar": "غالباً نعم، فمعظم جهات العمل وهيئات المعادلة تطلبهما معاً.", "en": "Usually yes; most employers and equivalency bodies ask for both." } },
+      { "q": { "ar": "شهادتي صادرة بالإنجليزية، فهل تحتاج ترجمة؟", "en": "My degree is already in English. Does it need translating?" }, "a": { "ar": "إذا كانت الجهة المستلمة في دولة عربية فقد تطلب ترجمة عربية. تأكد منها وأخبرنا.", "en": "If the receiving body is in an Arabic-speaking country, it may ask for an Arabic translation. Check and let us know." } },
+      { "q": { "ar": "هل تساعدون في التوثيق؟", "en": "Do you help with attestation?" }, "a": { "ar": "نساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل السودانية، ونوضح لك الخطوات.", "en": "We help you get the translation attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice, and explain the steps." } }
+    ]
+  },
+  {
+    "slug": "academic-transcript",
+    "icon": "list",
+    "service": "academic-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة كشف الدرجات", "en": "Academic transcript translation" },
+    "short": { "ar": "كشف الدرجات", "en": "Academic transcript" },
+    "summary": { "ar": "ترجمة معتمدة لكشف الدرجات بكل مقرراته وتقديراته وساعاته المعتمدة.", "en": "Certified translation of your transcript with every course, grade and credit hour." },
+    "when": {
+      "ar": ["معادلة الشهادة", "القبول في جامعة أجنبية أو مصرية", "التقديم لوظائف تطلب السجل الأكاديمي", "طلبات المنح الدراسية"],
+      "en": ["Degree equivalency", "Admission to a university abroad or in Egypt", "Jobs that ask for your academic record", "Scholarship applications"]
+    },
+    "send": {
+      "ar": ["صور واضحة لكل صفحات الكشف", "أن تظهر الأختام والتوقيعات ومفتاح التقديرات", "صورة الجواز لتهجئة الاسم", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["Clear photos of every page of the transcript", "Stamps, signatures and the grading key visible", "A copy of your passport, for the spelling of your name", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["الجامعات", "هيئات المعادلة", "جهات المنح", "جهات العمل"], "en": ["Universities", "Equivalency bodies", "Scholarship bodies", "Employers"] },
+    "certification": {
+      "ar": "نختم كل صفحة ونوقّعها مع إقرار المترجم، ونترجم مفتاح التقديرات كما هو في الأصل دون تحويله.",
+      "en": "Every page is stamped and signed with the translator's statement, and the grading key is translated as in the original, not converted."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً، وقد تحتاج الكشوف الطويلة وقتاً أكثر.", "en": "Usually within 24 hours; long transcripts may need more time." },
+    "embassies": ["gulf-states", "egypt", "europe-uk-north-america", "sudanese-authorities"],
+    "guides": ["degree-attestation-gulf", "egypt-residency-university"],
+    "faqs": [
+      { "q": { "ar": "هل تحوّلون التقديرات إلى نظام آخر؟", "en": "Do you convert grades to another system?" }, "a": { "ar": "لا. نترجم التقديرات كما هي في الأصل. تحويل التقديرات تقوم به جهة المعادلة.", "en": "No. Grades are translated as they appear. Conversion is done by the equivalency body." } },
+      { "q": { "ar": "كشفي عدة صفحات، فكيف يُحسب السعر؟", "en": "My transcript has several pages. How is it priced?" }, "a": { "ar": "غالباً بالصفحة. أرسل الصفحات كلها لنرسل لك عرضاً دقيقاً.", "en": "Usually per page. Send every page and we will send an exact quote." } },
+      { "q": { "ar": "هل تترجمون أسماء المقررات حرفياً؟", "en": "Are course titles translated literally?" }, "a": { "ar": "نترجمها بمصطلحاتها الأكاديمية المعروفة حتى تُفهم بوضوح.", "en": "We use the recognised academic term so each course is clearly understood." } }
+    ]
+  },
+  {
+    "slug": "driving-licence",
+    "icon": "car",
+    "service": "certificate-translation",
+    "popular": false,
+    "title": { "ar": "ترجمة رخصة القيادة", "en": "Driving licence translation" },
+    "short": { "ar": "رخصة القيادة", "en": "Driving licence" },
+    "summary": { "ar": "ترجمة معتمدة لرخصة القيادة لاستبدالها أو استخدامها في دولة أخرى.", "en": "Certified translation of your driving licence to exchange or use it in another country." },
+    "when": {
+      "ar": ["استبدال الرخصة في دولة أخرى", "استئجار سيارة أو التقديم لوظيفة قيادة", "التسجيل في مدرسة قيادة في الخارج"],
+      "en": ["Exchanging your licence in another country", "Renting a car or applying for a driving job", "Registering with a driving school abroad"]
+    },
+    "send": {
+      "ar": ["صورة واضحة للوجهين", "أن تكون الفئات والتواريخ مقروءة", "صورة الجواز لتهجئة الاسم", "الدولة المقصودة"],
+      "en": ["A clear photo of both sides", "Categories and dates readable", "A copy of your passport, for the spelling of your name", "The destination country"]
+    },
+    "uses": { "ar": ["إدارات المرور", "جهات العمل", "شركات التأجير"], "en": ["Traffic departments", "Employers", "Rental companies"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم. بعض الدول تطلب توثيقاً إضافياً أو رخصة دولية، فتأكد من إدارة المرور في الدولة المقصودة.",
+      "en": "We stamp and sign the translation with the translator's statement. Some countries ask for further attestation or an international permit, so check with the traffic department in the destination country."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "egypt"],
+    "guides": [],
+    "faqs": [
+      { "q": { "ar": "هل تغني الترجمة عن الرخصة الدولية؟", "en": "Does a translation replace an international permit?" }, "a": { "ar": "ليس دائماً. يختلف ذلك من دولة لأخرى، فتأكد من الجهة المختصة هناك.", "en": "Not always. It varies by country, so check with the authority there." } },
+      { "q": { "ar": "هل تترجمون فئات الرخصة؟", "en": "Do you translate the licence categories?" }, "a": { "ar": "نعم، نترجم الفئات والقيود والتواريخ كلها.", "en": "Yes, all categories, restrictions and dates." } },
+      { "q": { "ar": "هل أحتاج الأصل عند التقديم؟", "en": "Will I need the original when I apply?" }, "a": { "ar": "غالباً نعم، فالجهات تطلب الأصل مع الترجمة.", "en": "Usually yes; authorities tend to ask for the original with the translation." } }
+    ]
+  },
+  {
+    "slug": "police-clearance",
+    "icon": "shield",
+    "service": "certificate-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة شهادة خلو السوابق (الفيش الجنائي)", "en": "Police clearance certificate translation" },
+    "short": { "ar": "شهادة خلو السوابق", "en": "Police clearance" },
+    "summary": { "ar": "ترجمة معتمدة لشهادة خلو السوابق لتأشيرات العمل والإقامة والهجرة.", "en": "Certified translation of your police clearance certificate for work, residency and immigration visas." },
+    "when": {
+      "ar": ["تأشيرات العمل في الخليج وغيره", "طلبات الإقامة الدائمة والهجرة", "التوظيف في مجالات تتطلب سجلاً نظيفاً", "التبنّي والكفالة"],
+      "en": ["Work visas in the Gulf and elsewhere", "Permanent residency and immigration applications", "Jobs that require a clean record", "Adoption and sponsorship"]
+    },
+    "send": {
+      "ar": ["صورة واضحة أو PDF للشهادة كاملة", "أن يظهر تاريخ الإصدار والأختام", "صورة الجواز لتهجئة الاسم", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo or PDF of the whole certificate", "Issue date and stamps visible", "A copy of your passport, for the spelling of your name", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["السفارات", "إدارات الهجرة", "جهات العمل"], "en": ["Embassies", "Immigration offices", "Employers"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم. لهذه الشهادة غالباً مدة صلاحية تحددها الجهة المستلمة، فاطلب الترجمة بعد استخراجها مباشرة.",
+      "en": "We stamp and sign the translation with the translator's statement. The receiving authority usually accepts this certificate only for a limited time after issue, so have it translated soon after you get it."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["gulf-states", "europe-uk-north-america", "sudanese-authorities"],
+    "guides": ["schengen-uk-canada-visa", "degree-attestation-gulf"],
+    "faqs": [
+      { "q": { "ar": "كم تبقى الشهادة صالحة؟", "en": "How long is the certificate valid?" }, "a": { "ar": "تحدد ذلك الجهة المستلمة وليس نحن. تأكد منها قبل التقديم.", "en": "The receiving authority decides, not us. Check before you apply." } },
+      { "q": { "ar": "هل يمكن إنجازها بشكل عاجل؟", "en": "Can it be done urgently?" }, "a": { "ar": "نعم، حسب قدرة الفريق، وقد تُطبّق رسوم استعجال.", "en": "Yes, depending on team capacity. Rush fees may apply." } },
+      { "q": { "ar": "هل تساعدون في توثيقها؟", "en": "Can you help attest it?" }, "a": { "ar": "نساعدك في توثيق الترجمة لدى الوزارات السودانية بعد إنجازها.", "en": "We help you get the translation attested by Sudanese ministries once it is done." } }
+    ]
+  },
+  {
+    "slug": "bank-statement",
+    "icon": "bank",
+    "service": "financial-translation",
+    "popular": false,
+    "title": { "ar": "ترجمة كشف الحساب البنكي", "en": "Bank statement translation" },
+    "short": { "ar": "كشف الحساب البنكي", "en": "Bank statement" },
+    "summary": { "ar": "ترجمة معتمدة لكشف الحساب وخطابات البنك لإثبات الملاءة المالية.", "en": "Certified translation of bank statements and letters to show proof of funds." },
+    "when": {
+      "ar": ["إثبات الملاءة المالية لتأشيرات السياحة والدراسة", "طلبات الإقامة والاستثمار", "طلبات القروض أو فتح الحسابات في الخارج"],
+      "en": ["Proof of funds for tourist and student visas", "Residency and investment applications", "Loan applications or opening accounts abroad"]
+    },
+    "send": {
+      "ar": ["صفحات الكشف المطلوبة كلها بصيغة PDF أو صور واضحة", "أن يظهر ختم البنك وتاريخ الإصدار", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["Every required page as a PDF or clear photos", "The bank's stamp and issue date visible", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["السفارات", "الجامعات", "البنوك"], "en": ["Embassies", "Universities", "Banks"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم، ونراجع كل رقم ومجموع مقابل الأصل.",
+      "en": "We stamp and sign the translation with the translator's statement, and check every figure and total against the original."
+    },
+    "turnaround": { "ar": "الكشوف القصيرة خلال 24 ساعة غالباً.", "en": "Short statements are usually ready within 24 hours." },
+    "embassies": ["europe-uk-north-america", "egypt"],
+    "guides": ["schengen-uk-canada-visa"],
+    "faqs": [
+      { "q": { "ar": "كم شهراً أحتاج؟", "en": "How many months do I need?" }, "a": { "ar": "تحدد ذلك الجهة المستلمة. تأكد من متطلباتها الحالية قبل الترجمة.", "en": "The receiving authority decides. Check its current requirements before translating." } },
+      { "q": { "ar": "هل تحافظون على شكل الجدول؟", "en": "Do you keep the table layout?" }, "a": { "ar": "نعم، نحافظ على ترتيب الأعمدة والأرقام ليسهل مقارنته بالأصل.", "en": "Yes, columns and figures keep their order so it is easy to compare with the original." } },
+      { "q": { "ar": "هل تحتاج الترجمة ختم البنك؟", "en": "Does the translation need the bank's stamp?" }, "a": { "ar": "ختم البنك يكون على الأصل، ونترجمه ونشير إلى موضعه. الترجمة تحمل ختمنا وتوقيع المترجم.", "en": "The bank's stamp is on the original; we translate it and show where it is. The translation carries our stamp and the translator's signature." } }
+    ]
+  },
+  {
+    "slug": "power-of-attorney",
+    "icon": "pen",
+    "service": "legal-translation",
+    "popular": true,
+    "title": { "ar": "ترجمة التوكيل", "en": "Power of attorney translation" },
+    "short": { "ar": "التوكيل", "en": "Power of attorney" },
+    "summary": { "ar": "ترجمة معتمدة للتوكيلات العامة والخاصة لاستخدامها داخل السودان وخارجه.", "en": "Certified translation of general and special powers of attorney for use in Sudan and abroad." },
+    "when": {
+      "ar": ["توكيل شخص لإنهاء معاملاتك في السودان وأنت في الخارج", "بيع أو شراء عقار أو سيارة", "متابعة قضية أو معاملة حكومية", "إدارة حساب بنكي أو شركة"],
+      "en": ["Letting someone handle your affairs in Sudan while you are abroad", "Selling or buying property or a car", "Following up a case or government procedure", "Managing a bank account or company"]
+    },
+    "send": {
+      "ar": ["صورة واضحة أو PDF للتوكيل كاملاً", "أن تظهر الأختام والتوقيعات وبيانات الموثّق", "صور جوازات الموكّل والوكيل لتهجئة الأسماء", "اللغة المطلوبة والجهة المستلمة"],
+      "en": ["A clear photo or PDF of the whole power of attorney", "Stamps, signatures and notary details visible", "Passport copies of both parties, for the spelling of names", "The target language and receiving authority"]
+    },
+    "uses": { "ar": ["المحاكم", "السفارات والقنصليات", "البنوك", "الجهات الحكومية"], "en": ["Courts", "Embassies and consulates", "Banks", "Government offices"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم. التوكيلات الصادرة في الخارج تحتاج غالباً توثيقاً من السفارة ثم من الوزارات السودانية، فتأكد من الجهة التي ستستخدم التوكيل.",
+      "en": "We stamp and sign the translation with the translator's statement. Powers of attorney issued abroad often need attestation by the embassy and then Sudanese ministries, so check with the body that will use it."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً.", "en": "Usually within 24 hours." },
+    "embassies": ["sudanese-authorities", "gulf-states", "egypt"],
+    "guides": [],
+    "faqs": [
+      { "q": { "ar": "هل تكتبون التوكيل نفسه؟", "en": "Do you draft the power of attorney itself?" }, "a": { "ar": "لا، نحن نترجم التوكيل. صياغته وتوثيقه يتمان لدى محامٍ أو موثّق.", "en": "No, we translate it. Drafting and notarising are done by a lawyer or notary." } },
+      { "q": { "ar": "هل تترجمون التوكيل إلى لغة غير الإنجليزية؟", "en": "Can you translate it into a language other than English?" }, "a": { "ar": "نعم، من وإلى أكثر من 20 لغة.", "en": "Yes, between more than 20 languages." } },
+      { "q": { "ar": "أنا في الخارج، فكيف أرسل التوكيل؟", "en": "I am abroad. How do I send it?" }, "a": { "ar": "أرسل نسخة ممسوحة عبر واتساب أو البريد، ونرسل لك الترجمة المختومة بصيغة PDF. راجع صفحة الطلب من الخارج.", "en": "Send a scan on WhatsApp or by email and we will send the stamped translation as a PDF. See our page on ordering from abroad." } }
+    ]
+  },
+  {
+    "slug": "medical-report",
+    "icon": "med",
+    "service": "medical-translation",
+    "popular": false,
+    "title": { "ar": "ترجمة التقرير الطبي", "en": "Medical report translation" },
+    "short": { "ar": "التقرير الطبي", "en": "Medical report" },
+    "summary": { "ar": "ترجمة معتمدة للتقارير الطبية للعلاج في الخارج والتأمين والتأشيرات.", "en": "Certified translation of medical reports for treatment abroad, insurance and visas." },
+    "when": {
+      "ar": ["السفر للعلاج في الخارج", "تأشيرة علاج أو مرافقة مريض", "مطالبات التأمين", "إثبات حالة صحية لجهة عمل أو دراسة"],
+      "en": ["Travelling for treatment abroad", "A medical or companion visa", "Insurance claims", "Proving a health condition to an employer or university"]
+    },
+    "send": {
+      "ar": ["صور واضحة أو PDF لكل صفحات التقرير", "نتائج الفحوصات المرفقة إن طُلبت ترجمتها", "أن يظهر ختم المستشفى وتوقيع الطبيب", "اللغة المطلوبة وموعد السفر أو الموعد الطبي"],
+      "en": ["Clear photos or a PDF of every page", "Attached test results, if they need translating", "Hospital stamp and doctor's signature visible", "The target language and your travel or appointment date"]
+    },
+    "uses": { "ar": ["المستشفيات في الخارج", "السفارات", "شركات التأمين", "جهات العمل"], "en": ["Hospitals abroad", "Embassies", "Insurers", "Employers"] },
+    "certification": {
+      "ar": "نختم الترجمة ونوقّعها مع إقرار المترجم، ونراجع الجرعات والقياسات والأرقام مرتين.",
+      "en": "We stamp and sign the translation with the translator's statement, and check doses, measurements and figures twice."
+    },
+    "turnaround": { "ar": "خلال 24 ساعة غالباً، مع أولوية للحالات العلاجية العاجلة.", "en": "Usually within 24 hours, with priority for urgent treatment cases." },
+    "embassies": ["egypt", "europe-uk-north-america"],
+    "guides": [],
+    "faqs": [
+      { "q": { "ar": "هل تبقى معلوماتي سرية؟", "en": "Will my information stay private?" }, "a": { "ar": "نعم، لا يطّلع على التقرير إلا المترجم والمراجع المكلّفان به.", "en": "Yes. Only the assigned translator and reviewer see the report." } },
+      { "q": { "ar": "خط الطبيب غير واضح، فهل تترجمونه؟", "en": "The doctor's handwriting is unclear. Can you translate it?" }, "a": { "ar": "نترجم كل ما هو مقروء، ونشير إلى ما يتعذّر قراءته بدلاً من التخمين.", "en": "We translate everything that is readable and mark what is not, rather than guess." } },
+      { "q": { "ar": "موعد سفري قريب، فهل يمكن الاستعجال؟", "en": "I travel soon. Can you rush it?" }, "a": { "ar": "نعم، نعطي الحالات العلاجية أولوية حسب قدرة الفريق. أخبرنا بموعدك.", "en": "Yes, treatment cases get priority depending on team capacity. Tell us your date." } }
+    ]
+  }
+]

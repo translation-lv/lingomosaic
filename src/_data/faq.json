@@ -1,0 +1,42 @@
+[
+  {
+    "group": { "ar": "الطلب والأسعار", "en": "Ordering and prices" },
+    "items": [
+      { "home": true, "q": { "ar": "كم تكلّف الترجمة؟", "en": "How much does a translation cost?" }, "a": { "ar": "يعتمد السعر على نوع المستند وعدد صفحاته واللغة وموعد التسليم. أرسل صورة المستند عبر واتساب ونرد عليك بعرض سعر مجاني قبل البدء، بلا رسوم خفية.", "en": "The price depends on the type of document, the number of pages, the languages and the deadline. Send a photo of the document on WhatsApp and we reply with a free quote before we start, with no hidden fees." } },
+      { "q": { "ar": "ما طرق الدفع المتاحة؟", "en": "Which payment methods do you accept?" }, "a": { "ar": "نقبل الدفع عبر بنكك (بنك الخرطوم) وفودافون كاش وإنستاباي. نرسل لك تفاصيل الحساب مع عرض السعر.", "en": "We accept Bankak (Bank of Khartoum), Vodafone Cash and InstaPay. We send the account details with your quote." } },
+      { "q": { "ar": "ما صيغ الملفات التي تقبلونها؟", "en": "Which file formats do you accept?" }, "a": { "ar": "الصور الواضحة من الهاتف وملفات PDF وWord وExcel. المهم أن تظهر كل صفحة كاملة بأختامها وتوقيعاتها.", "en": "Clear phone photos, PDF, Word and Excel files. What matters is that every page is complete with its stamps and signatures visible." } }
+    ]
+  },
+  {
+    "group": { "ar": "الاعتماد والقبول", "en": "Certification and acceptance" },
+    "items": [
+      { "home": true, "q": { "ar": "ماذا تعني الترجمة المعتمدة؟", "en": "What does “certified translation” mean?" }, "a": { "ar": "تعني أن كل صفحة مختومة بختم مكتب لينقو موزاييك وموقّعة، ومعها إقرار من المترجم بأن الترجمة مطابقة للأصل، ويوقّعها مترجم محلّف/مرخّص. وبعد ذلك نساعدك في توثيقها لدى وزارة الخارجية أو وزارة العدل السودانية إن احتجت.", "en": "Every page carries the LingoMosaic office seal and a signature, with the translator's statement that it is accurate to the original, signed by a sworn/licensed translator. Afterwards we can help you get it attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice if you need to." } },
+      { "home": true, "q": { "ar": "هل تقبل السفارات ترجمتكم؟", "en": "Will embassies accept your translation?" }, "a": { "ar": "نُعدّ ترجماتنا للاستخدام الرسمي أمام السفارات والجامعات والوزارات. لكن لكل جهة شروطها، وبعضها يطلب توثيقاً إضافياً أو مترجمين معتمدين لديها، لذلك تأكد دائماً من الجهة المستلمة. وإذا طلبت الجهة تعديلاً على ترجمتنا، نصحّحها مجاناً.", "en": "We prepare our translations for official use at embassies, universities and ministries. Each authority has its own rules, and some ask for further attestation or translators they have approved, so always check with the receiving body. If it asks for changes to our translation, we correct it free of charge." } },
+      { "q": { "ar": "هل تساعدون في التوثيق لدى الوزارات؟", "en": "Do you help with attestation at the ministries?" }, "a": { "ar": "نعم، نساعدك في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل السودانية بعد إنجازها، ونوضح لك الخطوات المطلوبة لملفك.", "en": "Yes. After the translation is done, we help you get it attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice and explain the steps your file needs." } },
+      { "q": { "ar": "ماذا لو طلبت الجهة تعديلاً على الترجمة؟", "en": "What if an authority asks for a change?" }, "a": { "ar": "إذا طلبت سفارة أو جهة رسمية تعديلاً على ترجمتنا، نصحّحها مجاناً. أرسل لنا ما طلبته الجهة وسنعدّل الترجمة ونعيد اعتمادها.", "en": "If an embassy or authority asks for changes to our translation, we correct it free of charge. Send us what the authority asked for and we will revise and re-certify it." } }
+    ]
+  },
+  {
+    "group": { "ar": "التسليم والطلب من الخارج", "en": "Delivery and ordering from abroad" },
+    "items": [
+      { "home": true, "q": { "ar": "كم يستغرق التسليم؟", "en": "How long does it take?" }, "a": { "ar": "المستندات القصيرة جاهزة خلال 24 ساعة. المشاريع الكبيرة نتفق على موعد تسليمها قبل البدء، والطلبات العاجلة تحصل على أولوية حسب قدرة الفريق وقد تُطبَّق رسوم استعجال.", "en": "Short documents are ready within 24 hours. Large projects get a clear deadline agreed before we start, and urgent requests get priority depending on team capacity; rush fees may apply." } },
+      { "home": true, "q": { "ar": "أنا خارج السودان، فهل يمكنني الطلب؟", "en": "I am outside Sudan. Can I still order?" }, "a": { "ar": "نعم. أرسل نسخة ممسوحة من مستندك عبر واتساب أو البريد الإلكتروني، واستلم الترجمة المختومة بصيغة PDF. ويمكن إرسال الأصل المختوم بالبريد السريع عند الطلب.", "en": "Yes. Send a scan of your document on WhatsApp or by email and receive the stamped translation as a PDF. The stamped original can be sent by courier on request." } },
+      { "q": { "ar": "هل ترسلون النسخة الأصلية المختومة بالبريد؟", "en": "Can you courier the stamped original?" }, "a": { "ar": "نعم، عند الطلب. تكلفة الشحن ومدته تعتمد على الوجهة، ونخبرك بها قبل الإرسال.", "en": "Yes, on request. Shipping cost and time depend on the destination, and we tell you both before sending." } }
+    ]
+  },
+  {
+    "group": { "ar": "الخصوصية والضمان", "en": "Privacy and guarantee" },
+    "items": [
+      { "q": { "ar": "هل تبقى مستنداتي سرية؟", "en": "Are my documents kept confidential?" }, "a": { "ar": "نعم. لا يطّلع على مستنداتك إلا المترجم والمراجع المكلّفان بها، ولا نشاركها مع أي طرف آخر. راجع سياسة الخصوصية لمعرفة كيف نتعامل مع ملفاتك.", "en": "Yes. Only the translator and reviewer assigned to your file see it, and we never share it with anyone else. See our privacy policy for how we handle your files." } },
+      { "q": { "ar": "من يراجع الترجمة؟", "en": "Who checks the translation?" }, "a": { "ar": "بعد أن يترجمها مترجم متخصص، يراجعها لغوي ثانٍ مقابل الأصل سطراً بسطر قبل الختم والتوقيع.", "en": "After a specialist translator finishes, a second linguist checks it line by line against the original before it is stamped and signed." } }
+    ]
+  },
+  {
+    "group": { "ar": "اللغات والترجمة الفورية", "en": "Languages and interpretation" },
+    "items": [
+      { "q": { "ar": "ما اللغات التي تترجمون منها وإليها؟", "en": "Which languages do you work with?" }, "a": { "ar": "نعمل بأكثر من 20 لغة، منها العربية والإنجليزية والفرنسية والألمانية والتركية والصينية والأمهرية. اطّلع على صفحة اللغات، وإن لم تجد لغتك فاسألنا.", "en": "More than 20, including Arabic, English, French, German, Turkish, Chinese and Amharic. See our languages page, and if yours is not listed, ask us." } },
+      { "q": { "ar": "كيف أحجز مترجماً فورياً؟", "en": "How do I book an interpreter?" }, "a": { "ar": "أرسل لنا عبر واتساب التاريخ والمكان واللغات والمدة ونوع المناسبة، ونرد عليك بالترشيح وعرض السعر. ننصح بالحجز مبكراً للمؤتمرات والفعاليات الطويلة.", "en": "Send us the date, place, languages, duration and type of event on WhatsApp, and we reply with a proposed interpreter and a quote. Book early for conferences and long events." } },
+      { "q": { "ar": "هل تعملون مع الشركات والمنظمات؟", "en": "Do you work with companies and organisations?" }, "a": { "ar": "نعم، نترجم العقود والتقارير والسياسات والمواقع ونوفّر مترجمين لورش العمل، مع فواتير رسمية. راجع صفحة الشركات والمنظمات.", "en": "Yes. We translate contracts, reports, policies and websites, provide interpreters for workshops, and issue proper invoices. See our page for businesses and organisations." } }
+    ]
+  }
+]
