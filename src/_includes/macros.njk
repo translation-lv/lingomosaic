@@ -165,3 +165,25 @@
 </section>
 {% endif %}
 {% endmacro %}
+
+{# the three ways a translation is certified (owner-confirmed) #}
+{% macro certPoints() %}
+<div class="grid g3">
+{% for c in certification %}
+  <div class="panel"><span class="ccard" style="padding:0;border:0;background:none"><span class="ci">{% icon c.icon %}</span></span><h3 style="margin-top:16px">{{ c.title | t(lang) }}</h3><p>{{ c.body | t(lang) }}{% if c.authorityPrefix %} {{ c.authorityPrefix | t(lang) }}<span class="todo">{{ site.licensingAuthority | orTodo(lang, "lbl.comingSoon" | tr(lang)) }}</span>{% endif %}</p></div>
+{% endfor %}
+</div>
+{% endmacro %}
+
+{# quote card used in sticky asides #}
+{% macro quoteCard(title, lead, msg) %}
+<div class="panel qcard">
+  <h2 class="h3like">{{ title }}</h2>
+  <p>{{ lead }}</p>
+  <div class="cta-row" style="margin-top:18px;flex-direction:column">
+    {{ btnWa("cta.quoteWa" | tr(lang), msg, "full") }}
+    <a class="btn btn-ghost full" href="{{ '/quote/' | lurl(lang) }}"><span>{{ "cta.fullForm" | tr(lang) }}</span></a>
+  </div>
+  <div style="margin-top:16px">{{ gbadge() }}</div>
+</div>
+{% endmacro %}

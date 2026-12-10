@@ -1,0 +1,63 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/services/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "services" -%}
+{%- set ttl = "nav.services" | tr(lang) -%}
+{%- set meta = {
+  title: "خدمات الترجمة المعتمدة | لينقو موزاييك بورتسودان" if lang == "ar" else "Certified translation services | LingoMosaic Port Sudan",
+  desc: "ترجمة قانونية ورسمية وأكاديمية وطبية وتقنية ومالية وتسويقية وأدبية، وترجمة فورية للاجتماعات والمؤتمرات. كلها بمراجعة لغوي ثانٍ وختم وتوقيع." if lang == "ar" else "Legal, official, academic, medical, technical, financial, marketing and literary translation, plus interpreters for meetings and conferences. All reviewed by a second linguist, stamped and signed."
+} -%}
+{%- set crumbs = [{ name: ttl, url: page.url }] -%}
+{% block main %}
+{% call ihero("خدمات ترجمة لكل مجال" if lang == "ar" else "Translation services for every field", "h.servicesLead" | tr(lang), "services", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}</div>
+{% endcall %}
+
+<section class="band" aria-labelledby="all-h">
+  <div class="wrap">
+    {{ m.sh("خدمات الترجمة التحريرية والفورية" if lang == "ar" else "Written translation and interpretation", "اختر الخدمة لتعرف المستندات التي نترجمها فيها، ولمن هي، وكيف نعمل عليها." if lang == "ar" else "Choose a service to see the documents we handle, who it is for and how we work on it.", "", "all-h") }}
+    <div class="grid" style="--min:270px">
+      {%- for s in services %}{{ m.serviceCard(s) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="proc-h">
+  <div class="wrap">
+    {{ m.sh("h.process" | tr(lang), "h.processLead" | tr(lang), "", "proc-h") }}
+    {{ m.processSteps() }}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="cert-h">
+  <div class="wrap">
+    {{ m.sh("h.certification" | tr(lang), "g.text" | tr(lang), "", "cert-h") }}
+    {{ m.certPoints() }}
+    <div style="margin-top:28px">{{ m.gbadge() }}</div>
+  </div>
+</section>
+
+<section class="band tight" aria-labelledby="docs-h">
+  <div class="wrap">
+    <div class="sh row"><div><h2 id="docs-h">{{ "h.popularDocs" | tr(lang) }}</h2><p class="lead">{{ "h.popularDocsLead" | tr(lang) }}</p></div>{{ m.linkArrow("nav.allDocuments" | tr(lang), "/documents/" | lurl(lang)) }}</div>
+    <div class="grid g3">{% for d in documents | whereTrue("popular") %}{{ m.docCard(d) }}{% endfor %}</div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.business" | tr(lang), url: "/business/" | lurl(lang), icon: "briefcase" },
+  { title: "nav.languages" | tr(lang), url: "/languages/" | lurl(lang), icon: "globe" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "eye" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

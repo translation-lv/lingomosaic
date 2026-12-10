@@ -1,0 +1,23 @@
+---
+permalink: /404.html
+eleventyExcludeFromCollections: true
+lang: ar
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = "ar" -%}
+{%- set noindex = true -%}
+{%- set section = "home" -%}
+{%- set meta = { title: "الصفحة غير موجودة | لينقو موزاييك · Page not found", desc: "انجرفت هذه الصفحة بعيداً. This page drifted away." } -%}
+{%- set waMsg = "wa.default" | tr(lang) -%}
+{% block main %}
+{% call ihero("p404.title" | tr("ar"), "ربما تغيّر الرابط أو حُذفت الصفحة. ارجع إلى الرئيسية أو اطلب عرض سعر مباشرة.", "404") %}
+  <p class="lead" lang="en" dir="ltr" style="margin-inline:auto">{{ "p404.title" | tr("en") }}. The link may have changed or the page was removed.</p>
+  <div class="cta-row">
+    <a class="btn btn-blue" href="/ar/"><span>الصفحة الرئيسية</span></a>
+    <a class="btn btn-ghost" href="/ar/quote/"><span>اطلب عرض سعر</span></a>
+    <a class="btn btn-ghost" href="/en/" lang="en"><span>English home</span></a>
+    <a class="btn btn-ghost" href="/en/quote/" lang="en"><span>Get a quote</span></a>
+  </div>
+{% endcall %}
+{% endblock %}

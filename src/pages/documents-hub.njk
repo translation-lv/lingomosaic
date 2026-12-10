@@ -1,0 +1,62 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/documents/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "documents" -%}
+{%- set meta = {
+  title: "ترجمة المستندات الرسمية المعتمدة | لينقو موزاييك" if lang == "ar" else "Certified document translation | LingoMosaic",
+  desc: "ترجمة معتمدة لشهادات الميلاد والزواج والجوازات والشهادات الجامعية وكشوف الدرجات والتوكيلات والتقارير الطبية وغيرها. ماذا ترسل وكيف نعتمد الترجمة." if lang == "ar" else "Certified translation of birth and marriage certificates, passports, degrees, transcripts, powers of attorney, medical reports and more. What to send and how we certify it."
+} -%}
+{%- set crumbs = [{ name: "nav.documents" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("مستندك، مترجَم ومعتمد" if lang == "ar" else "Your document, translated and certified", "لكل مستند صفحة توضح متى تحتاج ترجمته، وما الذي ترسله لنا، وأين يُقدَّم عادةً، وكيف نعتمده." if lang == "ar" else "Each document has a page explaining when you need it translated, what to send us, where it is usually submitted and how we certify it.", "documents", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}</div>
+{% endcall %}
+
+{%- set groups = [
+  { key: "certificate-translation", title: "الوثائق المدنية والشخصية" if lang == "ar" else "Civil and personal documents" },
+  { key: "academic-translation", title: "الوثائق الدراسية" if lang == "ar" else "Academic documents" },
+  { key: "other", title: "الوثائق القانونية والمالية والطبية" if lang == "ar" else "Legal, financial and medical documents" }
+] %}
+{%- for g in groups %}
+<section class="band {{ 'alt' if loop.index == 2 }}{{ ' tight' if not loop.first }}" aria-labelledby="g{{ loop.index }}-h">
+  <div class="wrap">
+    {{ m.sh(g.title, "", "", "g" + loop.index + "-h") }}
+    <div class="grid g3">
+    {%- for d in documents %}
+      {%- if (g.key == "other" and d.service != "certificate-translation" and d.service != "academic-translation") or d.service == g.key %}{{ m.docCard(d) }}{% endif %}
+    {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endfor %}
+
+<section class="band" aria-labelledby="send-h">
+  <div class="wrap">
+    <div class="feature blue">
+      <div>
+        <h2 id="send-h">{{ "مستندك غير موجود في القائمة؟" if lang == "ar" else "Document not on the list?" }}</h2>
+        <p class="lead">{{ "نترجم أي مستند رسمي تقريباً. أرسل صورته عبر واتساب وأخبرنا بالجهة التي ستقدّمه إليها." if lang == "ar" else "We translate almost any official document. Send a photo on WhatsApp and tell us where it will be submitted." }}</p>
+        <div class="cta-row">{{ m.btnWa("cta.messageWa" | tr(lang), waMsg) }}</div>
+      </div>
+      {{ m.ticks(["صورة واضحة لكل صفحة ولكل وجه", "أن تظهر الأختام والتوقيعات", "صورة جواز السفر لتهجئة الأسماء", "اللغة المطلوبة والجهة المستلمة"] if lang == "ar" else ["A clear photo of every page and both sides", "Stamps and signatures visible", "A passport copy for the spelling of names", "The target language and receiving authority"]) }}
+    </div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.embassies" | tr(lang), url: "/embassies/" | lurl(lang), icon: "landmark" },
+  { title: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang), icon: "book" },
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

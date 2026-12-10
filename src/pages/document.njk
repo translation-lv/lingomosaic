@@ -1,0 +1,89 @@
+---
+pagination:
+  data: documentPages
+  size: 1
+  alias: dp
+permalink: "/{{ dp.lang }}/documents/{{ dp.item.slug }}/"
+eleventyComputed:
+  lang: "{{ dp.lang }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = dp.lang -%}
+{%- set d = dp.item -%}
+{%- set section = "documents" -%}
+{%- set title = d.title | t(lang) -%}
+{%- set svc = services | bySlug(d.service) -%}
+{%- set meta = {
+  title: title + (" | ترجمة معتمدة في بورتسودان" if lang == "ar" else " | Certified, Port Sudan"),
+  desc: (d.summary | t(lang)) + (" ما الذي ترسله، وكيف نعتمد الترجمة، ومدة التسليم. عرض سعر مجاني عبر واتساب." if lang == "ar" else " What to send, how we certify it and how long it takes. Free quote on WhatsApp.")
+} -%}
+{%- set waMsg = ("wa.document" | tr(lang)) + (d.short | t(lang)) -%}
+{%- set crumbs = [{ name: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang) }, { name: d.short | t(lang), url: page.url }] -%}
+{%- set schema = [{ "@context": "https://schema.org", "@type": "Service", "name": title, "description": d.summary | t(lang), "serviceType": svc.title | t(lang), "provider": { "@id": site.url + "/#business" }, "url": site.url + page.url }, d.faqs | faqLd(lang)] -%}
+{% block main %}
+{% call ihero(title, d.summary | t(lang), "documents", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}</div>
+{% endcall %}
+
+<div class="band">
+  <div class="wrap split">
+    <div class="stack">
+      <section aria-labelledby="when-h">
+        {{ m.sh("h.when" | tr(lang), "", "", "when-h") }}
+        {{ m.ticks(d.when | t(lang)) }}
+      </section>
+
+      <section aria-labelledby="send-h">
+        {{ m.sh("h.send" | tr(lang), "صورة واضحة بالهاتف تكفي. لا تحتاج إحضار الأصل إلى المكتب." if lang == "ar" else "A clear phone photo is enough. You do not need to bring the original to the office.", "", "send-h") }}
+        <div class="panel">{{ m.ticks(d.send | t(lang)) }}</div>
+      </section>
+
+      <section aria-labelledby="uses-h">
+        {{ m.sh("h.uses" | tr(lang), "", "", "uses-h") }}
+        <ul class="pills">{% for u in d.uses | t(lang) %}<li>{{ u }}</li>{% endfor %}</ul>
+      </section>
+
+      <section aria-labelledby="cert-h">
+        {{ m.sh("h.certNotes" | tr(lang), "", "", "cert-h") }}
+        <p class="lead" style="margin-top:0;max-width:68ch">{{ d.certification | t(lang) }}</p>
+        <div class="grid" style="--min:200px;margin-top:24px">
+          {%- for c in certification %}<div class="panel"><h3 class="h3like" style="font-size:17px!important">{{ c.title | t(lang) }}</h3></div>{% endfor %}
+        </div>
+        <div style="margin-top:20px">{{ m.gbadge() }}</div>
+      </section>
+
+      <section aria-labelledby="turn-h">
+        {{ m.sh("h.turnaround" | tr(lang), "", "", "turn-h") }}
+        <div class="facts panel">
+          <div>{% icon "clock" %}<div><b>{{ d.turnaround | t(lang) }}</b><span>{{ "الطلبات العاجلة تحصل على أولوية حسب قدرة الفريق، وقد تُطبَّق رسوم استعجال." if lang == "ar" else "Urgent requests get priority depending on team capacity. Rush fees may apply." }}</span></div></div>
+          <div>{% icon "tag" %}<div><b>{{ "lbl.price" | tr(lang) }}</b><span><a class="link-arrow" style="min-height:0" href="{{ '/pricing/' | lurl(lang) }}#p-{{ d.slug }}">{{ "اطّلع على الأسعار" if lang == "ar" else "See pricing" }}{{ m.arrow() }}</a></span></div></div>
+        </div>
+      </section>
+
+      {%- set rembs = embassies | bySlugs(d.embassies) %}
+      {%- if rembs.length %}
+      <section aria-labelledby="emb-h">
+        {{ m.sh("h.relatedEmbassies" | tr(lang), "", "", "emb-h") }}
+        <div class="grid" style="--min:240px">{% for e in rembs %}{{ m.linkCard(e.title | t(lang), ('/embassies/' + e.slug + '/') | lurl(lang), e.icon) }}{% endfor %}</div>
+      </section>
+      {%- endif %}
+
+      <section aria-labelledby="faq-h">
+        {{ m.sh("h.docFaqs" | tr(lang), "", "", "faq-h") }}
+        {{ m.faq(d.faqs) }}
+      </section>
+    </div>
+    <aside aria-label="{{ 'h.quoteCard' | tr(lang) }}">
+      {{ m.quoteCard("h.quoteCard" | tr(lang), "h.quoteCardLead" | tr(lang), waMsg) }}
+    </aside>
+  </div>
+</div>
+
+{%- set rel = [{ title: svc.title | t(lang), url: ('/services/' + svc.slug + '/') | lurl(lang), icon: svc.icon }] %}
+{%- for g in guides.items | bySlugs(d.guides) %}{% set rel = (rel.push({ title: g.short | t(lang), url: ('/guides/' + g.slug + '/') | lurl(lang), icon: "book" }), rel) %}{% endfor %}
+{%- for o in documents %}{% if o.slug != d.slug and o.service == d.service and rel.length < 6 %}{% set rel = (rel.push({ title: o.short | t(lang), url: ('/documents/' + o.slug + '/') | lurl(lang), icon: o.icon }), rel) %}{% endif %}{% endfor %}
+{%- set rel = (rel.push({ title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" }), rel) %}
+{{ m.related(rel) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

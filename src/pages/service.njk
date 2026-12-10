@@ -1,0 +1,158 @@
+---
+pagination:
+  data: servicePages
+  size: 1
+  alias: sp
+permalink: "/{{ sp.lang }}/services/{{ sp.item.slug }}/"
+eleventyComputed:
+  lang: "{{ sp.lang }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = sp.lang -%}
+{%- set s = sp.item -%}
+{%- set isInterp = (s.slug == "interpretation") -%}
+{%- set section = "services" -%}
+{%- set title = s.title | t(lang) -%}
+{%- set meta = {
+  title: title + (" في بورتسودان | لينقو موزاييك" if lang == "ar" else " in Port Sudan | LingoMosaic"),
+  desc: (s.summary | t(lang)) + (" ترجمة معتمدة بختم وتوقيع ومراجعة لغوي ثانٍ. عرض سعر مجاني عبر واتساب." if lang == "ar" else " Certified, stamped and signed, checked by a second linguist. Free quote on WhatsApp.")
+} -%}
+{%- if isInterp -%}{%- set meta = { title: meta.title, desc: (s.summary | t(lang)) + (" مترجمون فوريون في بورتسودان، ترجمة تتابعية ومتزامنة. احجز عبر واتساب." if lang == "ar" else " Interpreters in Port Sudan, consecutive and simultaneous. Book on WhatsApp.") } -%}{%- endif -%}
+{%- set waMsg = (("wa.interpretation" | tr(lang)) if isInterp else (("wa.service" | tr(lang)) + title)) -%}
+{%- set crumbs = [{ name: "nav.services" | tr(lang), url: "/services/" | lurl(lang) }, { name: title, url: page.url }] -%}
+{%- set schema = [s | serviceLd(lang, page.url), s.faqs | faqLd(lang)] -%}
+{% block main %}
+{% call ihero(title, s.summary | t(lang), "services", crumbs) %}
+  <div class="cta-row">
+    {{ m.btnWa(("احجز مترجماً فورياً" if lang == "ar" else "Book an interpreter") if isInterp else ("cta.quoteWa" | tr(lang)), waMsg) }}
+    <a class="btn btn-ghost" href="{{ '/quote/' | lurl(lang) }}"><span>{{ "cta.fullForm" | tr(lang) }}</span></a>
+  </div>
+{% endcall %}
+
+<section class="band" aria-labelledby="intro-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="intro-h">{{ ("عن خدمة " + title) if lang == "ar" else ("About our " + (title | lower)) }}</h2>
+      <p class="lead" style="max-width:68ch">{{ s.intro | t(lang) }}</p>
+      <div style="margin-top:28px">{{ m.gbadge() }}</div>
+    </div>
+    <aside class="panel" aria-label="{{ 'h.turnaround' | tr(lang) }}">
+      <div class="facts">
+        <div>{% icon "clock" %}<div><b>{{ "h.turnaround" | tr(lang) }}</b><span>{{ s.turnaround | t(lang) }}</span></div></div>
+        <div>{% icon "eye" %}<div><b>{{ "مراجعة لغوي ثانٍ" if lang == "ar" else "Second-linguist review" }}</b><span>{{ "كل ترجمة تُراجع مقابل الأصل قبل اعتمادها." if lang == "ar" else "Every translation is checked against the original before it is certified." }}</span></div></div>
+        <div>{% icon "lock" %}<div><b>{{ "سرية تامة" if lang == "ar" else "Confidential" }}</b><span>{{ "لا يطّلع على ملفاتك إلا الفريق المكلّف بها." if lang == "ar" else "Only the assigned team sees your files." }}</span></div></div>
+        <div>{% icon "plane" %}<div><b>{{ "nav.abroad" | tr(lang) }}</b><span><a class="link-arrow" style="min-height:0" href="{{ '/abroad/' | lurl(lang) }}">{{ "كيف تطلب عن بُعد" if lang == "ar" else "How to order remotely" }}</a></span></div></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="handles-h">
+  <div class="wrap">
+    {{ m.sh(("ما نغطيه" if lang == "ar" else "What we cover") if isInterp else ("h.handles" | tr(lang)), "", "", "handles-h") }}
+    {{ m.ticks(s.handles | t(lang), "cols") }}
+    {%- set rdocs = documents | bySlugs(s.relatedDocs) %}
+    {%- if rdocs.length %}
+    <h3 style="margin:48px 0 20px">{{ "صفحات المستندات" if lang == "ar" else "Document pages" }}</h3>
+    <div class="grid" style="--min:250px">{% for d in rdocs %}{{ m.docCard(d) }}{% endfor %}</div>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="aud-h">
+  <div class="wrap">
+    {{ m.sh("h.audience" | tr(lang), "", "", "aud-h") }}
+    <div class="grid" style="--min:240px">
+      {%- for a in s.audience | t(lang) %}<div class="panel"><p style="color:var(--ink)">{{ a }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{%- if isInterp %}
+<section class="band alt" aria-labelledby="modes-h">
+  <div class="wrap">
+    {{ m.sh("التتابعية أم المتزامنة؟" if lang == "ar" else "Consecutive or simultaneous?", "نساعدك في اختيار النوع المناسب حسب حجم المناسبة ومدتها والمعدات المتوفرة." if lang == "ar" else "We help you choose based on the size and length of the event and the equipment available.", "", "modes-h") }}
+    <div class="modes">
+      {%- for md in s.modes %}<div class="panel"><h3>{{ md.title | t(lang) }}</h3><p>{{ md.body | t(lang) }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="band" aria-labelledby="book-h">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <h2 id="book-h">{{ "كيف تحجز مترجماً فورياً" if lang == "ar" else "How to book an interpreter" }}</h2>
+        <p class="lead">{{ "أرسل لنا هذه التفاصيل عبر واتساب، ونرد عليك بترشيح المترجم وعرض السعر." if lang == "ar" else "Send us these details on WhatsApp and we will reply with a proposed interpreter and a quote." }}</p>
+        <div class="cta-row">{{ m.btnWa("احجز عبر واتساب" if lang == "ar" else "Book on WhatsApp", waMsg) }}</div>
+      </div>
+      <ol class="flow">
+        {%- set bk = ["التاريخ والوقت", "المكان", "اللغات", "المدة", "نوع المناسبة وعدد الحضور"] if lang == "ar" else ["Date and time", "Place", "Languages", "Duration", "Type of event and audience size"] -%}
+        {%- set bi = ["calendar", "pin", "globe", "clock", "users"] -%}
+        {%- for x in bk %}<li>{{ x }}{% icon bi[loop.index0] %}</li>{% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band {{ 'alt' if not isInterp }}" aria-labelledby="proc-h">
+  <div class="wrap">
+    {%- if isInterp %}
+    {{ m.sh("h.ourProcess" | tr(lang), "", "", "proc-h") }}
+    {{ m.ticks(s.process | t(lang), "cols") }}
+    {%- else %}
+    {{ m.sh("h.ourProcess" | tr(lang), "h.processLead" | tr(lang), "", "proc-h") }}
+    {{ m.processSteps() }}
+    <div class="panel" style="margin-top:24px">
+      <h3>{{ ("في " + title) if lang == "ar" else ("For " + (title | lower)) }}</h3>
+      {{ m.ticks(s.process | t(lang)) }}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+{%- if not isInterp %}
+<section class="band" aria-labelledby="cert-h">
+  <div class="wrap">
+    {{ m.sh("h.certification" | tr(lang), "g.text" | tr(lang), "", "cert-h") }}
+    {{ m.certPoints() }}
+  </div>
+</section>
+{%- endif %}
+
+<section class="band tight" aria-labelledby="price-h">
+  <div class="wrap">
+    <div class="cta-box">
+      <div><h2 id="price-h" class="h3like">{{ "h.pricingPointer" | tr(lang) }}</h2><p>{{ "h.pricingPointerLead" | tr(lang) }}</p></div>
+      <div class="cta-row" style="margin:0">
+        <a class="btn btn-ghost" href="{{ '/pricing/' | lurl(lang) }}"><span>{{ "nav.pricing" | tr(lang) }}</span></a>
+        {{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}
+      </div>
+    </div>
+  </div>
+</section>
+
+{%- set rguides = guides.items | bySlugs(s.relatedGuides) %}
+{%- if rguides.length %}
+<section class="band" aria-labelledby="rg-h">
+  <div class="wrap">
+    {{ m.sh("h.relatedGuides" | tr(lang), "", "", "rg-h") }}
+    <div class="grid" style="--min:300px">{% for g in rguides %}{{ m.guideCard(g) }}{% endfor %}</div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band alt" aria-labelledby="faq-h">
+  <div class="wrap">
+    {{ m.sh("h.faqs" | tr(lang), "", "", "faq-h") }}
+    {{ m.faq(s.faqs) }}
+  </div>
+</section>
+
+{%- set rel = [] %}
+{%- for o in services %}{% if o.slug != s.slug and rel.length < 5 %}{% set rel = (rel.push({ title: o.title | t(lang), url: ('/services/' + o.slug + '/') | lurl(lang), icon: o.icon }), rel) %}{% endif %}{% endfor %}
+{%- set rel = (rel.push({ title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" }), rel) %}
+{{ m.related(rel) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

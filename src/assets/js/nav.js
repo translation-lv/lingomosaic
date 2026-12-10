@@ -28,7 +28,7 @@ items.forEach((item) => {
   const links = () => [...item.querySelectorAll(".mm-panel a")];
   btn.addEventListener("click", () => setOpen(item, !item.classList.contains("open")));
   btn.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowDown") { e.preventDefault(); setOpen(item, true, true); }
+    if (e.key === "ArrowDown") { e.preventDefault(); e.stopPropagation(); setOpen(item, true, true); }
   });
   item.addEventListener("keydown", (e) => {
     const ls = links();

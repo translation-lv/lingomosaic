@@ -1,0 +1,18 @@
+[
+  {
+    "icon": "seal",
+    "title": { "ar": "ختم المكتب وتوقيعه على كل صفحة", "en": "Office seal and signature on every page" },
+    "body": { "ar": "تُختم كل صفحة من الترجمة بختم مكتب لينقو موزاييك وتُوقَّع، ويُرفق بها إقرار المترجم بأن الترجمة كاملة ومطابقة للأصل.", "en": "Every page is stamped with the LingoMosaic office seal and signed, with the translator's statement that the translation is complete and accurate." }
+  },
+  {
+    "icon": "pen",
+    "title": { "ar": "مترجم محلّف / مرخّص", "en": "A sworn / licensed translator" },
+    "body": { "ar": "يوقّع الترجمة مترجم محلّف ومرخّص.", "en": "The translation is signed by a sworn, licensed translator." },
+    "authorityPrefix": { "ar": "جهة الترخيص: ", "en": "Licensing authority: " }
+  },
+  {
+    "icon": "landmark",
+    "title": { "ar": "المساعدة في التوثيق الحكومي", "en": "Help with government attestation" },
+    "body": { "ar": "بعد إنجاز الترجمة نساعدك في توثيقها لدى وزارة الخارجية أو وزارة العدل السودانية.", "en": "Once the translation is done, we help you get it attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice." }
+  }
+]
