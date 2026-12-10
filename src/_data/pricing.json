@@ -1,0 +1,218 @@
+{
+  "currency": {
+    "primary": "SDG",
+    "abroad": "TODO-LM"
+  },
+  "groups": [
+    {
+      "id": "documents",
+      "title": {
+        "ar": "المستندات الرسمية",
+        "en": "Official documents"
+      },
+      "rows": [
+        {
+          "key": "birth-certificate",
+          "doc": "birth-certificate",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "marriage-certificate",
+          "doc": "marriage-certificate",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "passport",
+          "doc": "passport",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "national-id",
+          "doc": "national-id",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "university-degree",
+          "doc": "university-degree",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "academic-transcript",
+          "doc": "academic-transcript",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "driving-licence",
+          "doc": "driving-licence",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "police-clearance",
+          "doc": "police-clearance",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "bank-statement",
+          "doc": "bank-statement",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "power-of-attorney",
+          "doc": "power-of-attorney",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "medical-report",
+          "doc": "medical-report",
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "title": {
+        "ar": "الترجمة العامة",
+        "en": "General translation"
+      },
+      "rows": [
+        {
+          "key": "per-page",
+          "label": {
+            "ar": "الترجمة العامة",
+            "en": "General translation"
+          },
+          "unit": {
+            "ar": "للصفحة",
+            "en": "per page"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "per-word",
+          "label": {
+            "ar": "المستندات الطويلة",
+            "en": "Long documents"
+          },
+          "unit": {
+            "ar": "للكلمة",
+            "en": "per word"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        }
+      ]
+    },
+    {
+      "id": "urgent",
+      "title": {
+        "ar": "التسليم العاجل",
+        "en": "Urgent delivery"
+      },
+      "rows": [
+        {
+          "key": "urgent",
+          "label": {
+            "ar": "رسوم الاستعجال",
+            "en": "Urgent surcharge"
+          },
+          "unit": {
+            "ar": "نسبة تضاف إلى السعر",
+            "en": "% added to the price"
+          },
+          "percent": "TODO-LM"
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "title": {
+        "ar": "الترجمة الفورية",
+        "en": "Interpretation"
+      },
+      "rows": [
+        {
+          "key": "interp-hour",
+          "label": {
+            "ar": "الترجمة الفورية",
+            "en": "Interpretation"
+          },
+          "unit": {
+            "ar": "للساعة",
+            "en": "per hour"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        },
+        {
+          "key": "interp-day",
+          "label": {
+            "ar": "الترجمة الفورية",
+            "en": "Interpretation"
+          },
+          "unit": {
+            "ar": "لليوم الكامل",
+            "en": "per full day"
+          },
+          "sdg": "TODO-LM",
+          "abroad": "TODO-LM"
+        }
+      ]
+    }
+  ]
+}

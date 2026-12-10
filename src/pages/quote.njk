@@ -1,0 +1,53 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/quote/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "quote" -%}
+{%- set scripts = ["quote"] -%}
+{%- set meta = {
+  title: "اطلب عرض سعر مجاني | لينقو موزاييك" if lang == "ar" else "Get a free quote | LingoMosaic",
+  desc: "املأ النموذج ليُفتح واتساب برسالة جاهزة فيها تفاصيل طلبك، ثم أرفق صور مستندك. نرد بعرض سعر مجاني وموعد تسليم." if lang == "ar" else "Fill in the form and WhatsApp opens with your request already written. Attach your document photos and we reply with a free quote and delivery date."
+} -%}
+{%- set crumbs = [{ name: "nav.quote" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("اطلب عرض سعر مجاني" if lang == "ar" else "Get a free quote", "أخبرنا عن مستندك، ونرد عليك بالسعر وموعد التسليم قبل أن نبدأ. لا التزام عليك حتى توافق." if lang == "ar" else "Tell us about your document and we reply with the price and delivery date before we start. Nothing is binding until you agree.", "default", crumbs) %}{% endcall %}
+
+<div class="band">
+  <div class="wrap split">
+    <section aria-labelledby="form-h">
+      {{ m.sh("تفاصيل الطلب" if lang == "ar" else "Your request", "الحقول المعلّمة مطلوبة. كلما زادت التفاصيل كان عرض السعر أدق." if lang == "ar" else "Marked fields are required. The more detail you give, the more accurate the quote.", "", "form-h") }}
+      {% include "partials/quote-form.njk" %}
+    </section>
+    <aside aria-label="{{ 'h.contactUs' | tr(lang) }}">
+      <div class="panel">
+        <h2 class="h3like">{{ "ماذا يحدث بعد الإرسال؟" if lang == "ar" else "What happens next?" }}</h2>
+        <ol class="callouts" style="margin-top:18px">
+          <li><div><b>{{ "يُفتح واتساب" if lang == "ar" else "WhatsApp opens" }}</b><span>{{ "برسالة فيها كل تفاصيل طلبك." if lang == "ar" else "With every detail of your request filled in." }}</span></div></li>
+          <li><div><b>{{ "أرفق ملفاتك" if lang == "ar" else "Attach your files" }}</b><span>{{ "صور واضحة أو PDF في المحادثة نفسها." if lang == "ar" else "Clear photos or a PDF, in the same chat." }}</span></div></li>
+          <li><div><b>{{ "نرسل لك عرض السعر" if lang == "ar" else "We send your quote" }}</b><span>{{ "مع موعد التسليم وتفاصيل الدفع." if lang == "ar" else "With the delivery date and payment details." }}</span></div></li>
+        </ol>
+        <div style="margin-top:22px">{{ m.gbadge() }}</div>
+        <h3 style="margin-top:24px;font-size:16px">{{ "h.payment" | tr(lang) }}</h3>
+        <div style="margin-top:10px">{{ m.payment(true) }}</div>
+        <p class="hint" style="margin-top:18px">{{ "تفضّل الاتصال؟" if lang == "ar" else "Prefer to call?" }} <a href="tel:{{ site.phoneE164 }}" dir="ltr" style="color:var(--blue2)">{{ site.phone }}</a></p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+{{ m.related([
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang), icon: "cert" },
+  { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" },
+  { title: "nav.faq" | tr(lang), url: "/faq/" | lurl(lang), icon: "chat" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

@@ -156,6 +156,14 @@ export default function (cfg) {
     }
     return out;
   });
+  /* the estimator only appears once every document price and the urgent surcharge are real numbers */
+  cfg.addGlobalData("estimatorReady", () => {
+    const pr = readJSON("pricing");
+    const num = (v) => typeof v === "number" || (typeof v === "string" && v !== "TODO-LM" && !isNaN(parseFloat(v)));
+    const docs = pr.groups.find((g) => g.id === "documents").rows;
+    const urgent = pr.groups.find((g) => g.id === "urgent").rows[0];
+    return docs.every((r) => num(r.sdg)) && num(urgent.percent);
+  });
   cfg.addGlobalData("buildDate", () => new Date().toISOString().slice(0, 10));
 
   cfg.addCollection("guides_ar", (api) => api.getFilteredByGlob("src/guides/ar/*.md").sort((a, b) => (a.data.order || 0) - (b.data.order || 0)));

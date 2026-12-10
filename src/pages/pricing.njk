@@ -1,0 +1,123 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/pricing/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "pricing" -%}
+{%- set scripts = ["estimator"] if estimatorReady else [] -%}
+{%- set meta = {
+  title: "أسعار الترجمة المعتمدة | لينقو موزاييك" if lang == "ar" else "Certified translation prices | LingoMosaic",
+  desc: "كيف نسعّر الترجمة المعتمدة والترجمة الفورية، وما الذي يشمله السعر، ورسوم الاستعجال وطرق الدفع. عرض سعر مجاني قبل البدء." if lang == "ar" else "How we price certified translation and interpretation, what every price includes, urgent delivery and payment methods. A free quote before we start."
+} -%}
+{%- set waMsg = "مرحباً، أريد معرفة سعر ترجمة مستند" if lang == "ar" else "Hello, I would like a price for translating a document" -%}
+{%- set crumbs = [{ name: "nav.pricing" | tr(lang), url: page.url }] -%}
+{%- set onReq = "lbl.priceOnRequest" | tr(lang) -%}
+{%- macro price(v, suffix="") -%}{% if v | isTodo %}<span class="tbd">{{ onReq }}</span>{% else %}{{ v }}{{ suffix }}{% endif %}{%- endmacro -%}
+{% block main %}
+{% call ihero("أسعار واضحة، وعرض سعر مجاني قبل البدء" if lang == "ar" else "Clear prices, and a free quote before we start", "يعتمد السعر على نوع المستند وعدد صفحاته واللغة وموعد التسليم. نرسل لك السعر النهائي قبل أن نبدأ، بلا رسوم خفية." if lang == "ar" else "The price depends on the type of document, number of pages, languages and deadline. You get the final price before we start, with no hidden fees.", "default", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}<a class="btn btn-ghost" href="{{ '/quote/' | lurl(lang) }}"><span>{{ "cta.fullForm" | tr(lang) }}</span></a></div>
+{% endcall %}
+
+<section class="band" aria-labelledby="tbl-h">
+  <div class="wrap">
+    {{ m.sh("جدول الأسعار" if lang == "ar" else "Price list", "الأسعار بالجنيه السوداني. الأسعار المعلَنة تقديرية، والسعر النهائي في عرض السعر الذي نرسله لك." if lang == "ar" else "Prices in Sudanese pounds (SDG). Listed prices are a guide; the final price is in the quote we send you.", "", "tbl-h") }}
+    {%- set colDoc = "المستند / الخدمة" if lang == "ar" else "Document / service" -%}
+    {%- set colUnit = "الوحدة" if lang == "ar" else "Unit" -%}
+    {%- set colSdg = "داخل السودان (SDG)" if lang == "ar" else "Inside Sudan (SDG)" -%}
+    {%- set colAbroad = "خارج السودان" if lang == "ar" else "Abroad" -%}
+    <table class="ptable">
+      <caption class="vh">{{ "جدول الأسعار" if lang == "ar" else "Price list" }}</caption>
+      <thead><tr><th scope="col">{{ colDoc }}</th><th scope="col">{{ colUnit }}</th><th scope="col">{{ colSdg }}</th><th scope="col">{{ colAbroad }}{% if not (pricing.currency.abroad | isTodo) %} ({{ pricing.currency.abroad }}){% endif %}</th></tr></thead>
+      {%- for g in pricing.groups %}{% if g.id != "urgent" %}
+      <tbody>
+        <tr class="grp"><th colspan="4" scope="colgroup" id="pg-{{ g.id }}">{{ g.title | t(lang) }}</th></tr>
+        {%- for r in g.rows %}
+        {%- set d = documents | bySlug(r.doc) if r.doc else null %}
+        <tr id="p-{{ r.key }}">
+          <th scope="row">{% if d %}<a href="{{ ('/documents/' + d.slug + '/') | lurl(lang) }}">{{ d.short | t(lang) }}</a>{% else %}{{ r.label | t(lang) }}{% endif %}</th>
+          <td data-label="{{ colUnit }}">{{ r.unit | t(lang) }}</td>
+          <td data-label="{{ colSdg }}" class="num">{{ price(r.sdg) }}</td>
+          <td data-label="{{ colAbroad }}" class="num">{{ price(r.abroad) }}</td>
+        </tr>
+        {%- endfor %}
+      </tbody>
+      {%- endif %}{% endfor %}
+    </table>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="inc-h">
+  <div class="wrap">
+    {{ m.sh("ما يشمله كل سعر" if lang == "ar" else "What every price includes", "", "", "inc-h") }}
+    {%- set inc = [
+      ["pen", "الترجمة", "على يد مترجم متخصص في مجال المستند."] if lang == "ar" else ["pen", "Translation", "By a translator who specialises in the document's field."],
+      ["eye", "المراجعة", "لغوي ثانٍ يراجع الترجمة مقابل الأصل."] if lang == "ar" else ["eye", "Review", "A second linguist checks it against the original."],
+      ["seal", "الختم والتوقيع", "ختم المكتب وتوقيع المترجم على كل صفحة."] if lang == "ar" else ["seal", "Stamp and signature", "The office seal and translator's signature on every page."],
+      ["cert", "إقرار المترجم", "تعهّد مكتوب بأن الترجمة مطابقة للأصل."] if lang == "ar" else ["cert", "Translator's statement", "A written declaration that the translation is accurate."],
+      ["upload", "نسخة PDF", "نسخة رقمية مختومة تصلك عبر واتساب أو البريد."] if lang == "ar" else ["upload", "Digital PDF", "A stamped digital copy by WhatsApp or email."],
+      ["refresh", "ضمان التصحيح المجاني", "g.text" | tr(lang)] if lang == "ar" else ["refresh", "Free correction guarantee", "g.text" | tr(lang)]
+    ] -%}
+    <div class="why flat included">
+      {%- for i in inc %}<div>{% icon i[0] %}<h3>{{ i[1] }}</h3><p>{{ i[2] }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{%- set urgent = (pricing.groups | bySlug("urgent")).rows[0] %}
+<section class="band" aria-labelledby="urg-h">
+  <div class="wrap grid g2" style="gap:24px">
+    <div class="panel">
+      <span class="ccard" style="padding:0;border:0;background:none"><span class="ci">{% icon "bolt" %}</span></span>
+      <h2 id="urg-h" class="h3like" style="margin-top:16px">{{ "التسليم العاجل" if lang == "ar" else "Urgent delivery" }}</h2>
+      <p>{{ "المستندات القصيرة جاهزة خلال 24 ساعة في المعتاد. إذا احتجت الترجمة أسرع، نعطي طلبك أولوية حسب قدرة الفريق، وقد تُطبَّق رسوم استعجال." if lang == "ar" else "Short documents are normally ready within 24 hours. If you need it sooner, we give your request priority depending on team capacity, and rush fees may apply." }}</p>
+      <p style="margin-top:12px"><b style="color:var(--ink)">{{ urgent.label | t(lang) }}:</b> {% if urgent.percent | isTodo %}<span class="tbd">{{ onReq }}</span>{% else %}+{{ urgent.percent }}%{% endif %}</p>
+    </div>
+    <div class="panel">
+      <span class="ccard" style="padding:0;border:0;background:none"><span class="ci">{% icon "mic" %}</span></span>
+      <h2 class="h3like" style="margin-top:16px">{{ "أسعار الترجمة الفورية" if lang == "ar" else "Interpretation rates" }}</h2>
+      <p>{{ "تُحسب بالساعة أو باليوم حسب المدة ونوع الترجمة واللغات وعدد المترجمين." if lang == "ar" else "Charged by the hour or the day, depending on duration, type of interpretation, languages and number of interpreters." }}</p>
+      {%- for r in (pricing.groups | bySlug("interpretation")).rows %}
+      <p style="margin-top:8px"><b style="color:var(--ink)">{{ r.unit | t(lang) }}:</b> {{ price(r.sdg) }}</p>
+      {%- endfor %}
+      <p style="margin-top:12px">{{ m.linkArrow("الترجمة الفورية" if lang == "ar" else "Interpretation", "/services/interpretation/" | lurl(lang)) }}</p>
+    </div>
+  </div>
+</section>
+
+{%- if estimatorReady %}
+<section class="band alt" aria-labelledby="est-h" id="estimator">
+  <div class="wrap">
+    {{ m.sh("est.title" | tr(lang), "est.note" | tr(lang), "", "est-h") }}
+    <form class="panel est" data-estimator onsubmit="return false">
+      <div class="field"><label for="est-doc">{{ "est.doc" | tr(lang) }}</label><select id="est-doc" name="doc">{% for r in (pricing.groups | bySlug("documents")).rows %}<option value="{{ r.sdg }}">{{ (documents | bySlug(r.doc)).short | t(lang) }}</option>{% endfor %}</select></div>
+      <div class="field"><label for="est-pages">{{ "est.pages" | tr(lang) }}</label><input id="est-pages" name="pages" type="number" min="1" max="500" value="1" inputmode="numeric"></div>
+      <div class="field"><label class="radios" style="display:block"><span style="display:flex;align-items:center;gap:10px;min-height:50px"><input type="checkbox" name="urgent" value="{{ urgent.percent }}" style="width:20px;height:20px;min-height:0"> {{ "est.urgent" | tr(lang) }}</span></label></div>
+      <div class="field"><span class="hint">{{ "est.total" | tr(lang) }}</span><output name="total" aria-live="polite">—</output></div>
+    </form>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band" aria-labelledby="pay-h">
+  <div class="wrap">
+    {{ m.sh("h.payment" | tr(lang), "h.paymentLead" | tr(lang), "", "pay-h") }}
+    {{ m.payment() }}
+    <div style="margin-top:28px">{{ m.gbadge() }}</div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.quote" | tr(lang), url: "/quote/" | lurl(lang), icon: "tag" },
+  { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" },
+  { title: "nav.business" | tr(lang), url: "/business/" | lurl(lang), icon: "briefcase" },
+  { title: "nav.faq" | tr(lang), url: "/faq/" | lurl(lang), icon: "chat" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

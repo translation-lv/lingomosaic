@@ -31,6 +31,7 @@
   "fileRetention": { "ar": "TODO-LM", "en": "TODO-LM" },
   "courier": { "ar": "TODO-LM", "en": "TODO-LM" },
   "legalReviewed": "TODO-LM",
+  "business": { "invoicing": { "ar": "TODO-LM", "en": "TODO-LM" }, "volumePricing": { "ar": "TODO-LM", "en": "TODO-LM" } },
   "payment": [
     { "id": "bankak", "icon": "bank", "name": { "ar": "بنكك (بنك الخرطوم)", "en": "Bankak (Bank of Khartoum)" }, "details": "TODO-LM" },
     { "id": "vodafone-cash", "icon": "phone", "name": { "ar": "فودافون كاش", "en": "Vodafone Cash" }, "details": "TODO-LM" },

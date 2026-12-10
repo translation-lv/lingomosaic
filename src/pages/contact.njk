@@ -1,0 +1,88 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/contact/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "contact" -%}
+{%- set scripts = ["quote"] -%}
+{%- set qfShort = true -%}
+{%- set meta = {
+  title: "تواصل معنا | لينقو موزاييك بورتسودان، شارع المطار" if lang == "ar" else "Contact us | LingoMosaic, Airport Street, Port Sudan",
+  desc: "واتساب وهاتف: " + site.phone + "، البريد: " + site.email + ". شارع المطار، بورتسودان. السبت – الخميس، 9 صباحاً – 6 مساءً." if lang == "ar" else "WhatsApp and phone: " + site.phone + ", email: " + site.email + ". Airport Street, Port Sudan. Saturday to Thursday, 9 AM to 6 PM."
+} -%}
+{%- set crumbs = [{ name: "nav.contact" | tr(lang), url: page.url }] -%}
+{%- set mapsUrl = site.googleMapsSearchFallback if (site.googleMapsLink | isTodo) else site.googleMapsLink -%}
+{% block main %}
+{% call ihero("تواصل معنا" if lang == "ar" else "Contact us", "أسرع طريقة هي واتساب: أرسل صورة مستندك ونرد عليك بعرض سعر. ويسعدنا استقبالك في المكتب." if lang == "ar" else "WhatsApp is fastest: send a photo of your document and we reply with a quote. You are also welcome at the office.", "default", crumbs) %}{% endcall %}
+
+<section class="band" aria-labelledby="ways-h">
+  <div class="wrap">
+    <h2 id="ways-h" class="vh">{{ "طرق التواصل" if lang == "ar" else "Ways to reach us" }}</h2>
+    <div class="grid g3">
+      <div class="ccard"><span class="ci wa">{{ m.waIcon() }}</span><h3>WhatsApp</h3><p class="v" dir="ltr">{{ site.phone }}</p><p class="hint">{{ "للأسئلة وعروض الأسعار وإرسال المستندات." if lang == "ar" else "For questions, quotes and sending documents." }}</p>{{ m.btnWa("cta.messageWa" | tr(lang), waMsg) }}</div>
+      <div class="ccard"><span class="ci">{% icon "phone" %}</span><h3>{{ "lbl.phone" | tr(lang) }}</h3><p class="v" dir="ltr">{{ site.phone }}</p><p class="hint">{{ site.hours | t(lang) }}</p><a class="btn btn-ghost" href="tel:{{ site.phoneE164 }}"><span>{{ "cta.call" | tr(lang) }}</span></a></div>
+      <div class="ccard"><span class="ci">{% icon "mail" %}</span><h3>{{ "lbl.email" | tr(lang) }}</h3><p class="v">{{ site.email }}</p><p class="hint">{{ "للملفات الكبيرة والشركات والمنظمات." if lang == "ar" else "For large files, companies and organisations." }}</p><a class="btn btn-ghost" href="mailto:{{ site.email }}"><span>{{ "cta.email" | tr(lang) }}</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="visit-h">
+  <div class="wrap grid g2" style="gap:clamp(24px,4vw,48px);align-items:start">
+    <div>
+      {{ m.sh("زرنا في المكتب" if lang == "ar" else "Visit the office", "", "", "visit-h") }}
+      <div class="facts panel">
+        <div>{% icon "pin" %}<div><b>{{ "lbl.address" | tr(lang) }}</b><span>{{ site.address | t(lang) }}<br><span dir="ltr">Plus Code: {{ site.plusCode }}</span></span></div></div>
+        <div>{% icon "clock" %}<div><b>{{ "lbl.hours" | tr(lang) }}</b><span>{{ site.hours | t(lang) }}</span></div></div>
+        <div>{% icon "chat" %}<div><b>{{ "خارج ساعات العمل" if lang == "ar" else "Outside office hours" }}</b><span>{{ "أرسل رسالتك عبر واتساب وسنرد عليها في أول يوم عمل." if lang == "ar" else "Send your message on WhatsApp and we will reply on the next working day." }}</span></div></div>
+      </div>
+      <h3 style="margin:32px 0 14px">{{ "h.payment" | tr(lang) }}</h3>
+      {{ m.payment() }}
+    </div>
+    <div class="map">
+      {%- if site.mapEmbedUrl | isTodo %}
+      <svg class="art" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="450" fill="#081a35"/>
+        <path d="M0 0H800V120C680 150 600 110 520 160S380 240 300 220 120 260 0 230Z" fill="#0c2b55"/>
+        <g stroke="#173a68" stroke-width="2" fill="none">{% for i in range(0, 12) %}<path d="M{{ i * 70 }} 0V450"/>{% endfor %}{% for i in range(0, 7) %}<path d="M0 {{ i * 70 }}H800"/>{% endfor %}</g>
+        <path d="M0 330C200 320 300 260 420 250S640 210 800 200" stroke="#2a4f82" stroke-width="16" fill="none" stroke-linecap="round"/>
+        <path d="M400 450V250" stroke="#2a4f82" stroke-width="12"/>
+        <path d="M0 330C200 320 300 260 420 250S640 210 800 200" stroke="#ffc66d" stroke-opacity=".5" stroke-width="2" stroke-dasharray="10 12" fill="none"/>
+        <text x="560" y="196" fill="#a3b5cf" font-size="15" font-family="Inter,Cairo,sans-serif">{{ "شارع المطار" if lang == "ar" else "Airport Street" }}</text>
+        <text x="400" y="70" text-anchor="middle" fill="#7cb6ff" font-size="15" font-family="Inter,Cairo,sans-serif" opacity=".7">{{ "البحر الأحمر" if lang == "ar" else "Red Sea" }}</text>
+      </svg>
+      <div class="pinbox">{% icon "pin" %}<span>{{ site.name | t(lang) }}</span></div>
+      {%- else %}
+      <iframe src="{{ site.mapEmbedUrl }}" title="{{ 'lbl.address' | tr(lang) }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      {%- endif %}
+      <a class="btn btn-blue" href="{{ mapsUrl }}" target="_blank" rel="noopener"><span>{{ "cta.openMaps" | tr(lang) }}</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="form-h">
+  <div class="wrap split">
+    <div>
+      {{ m.sh("أرسل طلباً سريعاً" if lang == "ar" else "Send a quick request", "نموذج مختصر يفتح واتساب برسالة جاهزة. لطلب مفصّل استخدم النموذج الكامل." if lang == "ar" else "A short form that opens WhatsApp with your message ready. For a detailed request, use the full form.", "", "form-h") }}
+      {% include "partials/quote-form.njk" %}
+    </div>
+    <aside>
+      {{ m.quoteCard("هل لديك ملف كبير أو عدة مستندات؟" if lang == "ar" else "Several documents or a large file?", "استخدم نموذج الطلب الكامل أو أرسلها عبر البريد الإلكتروني." if lang == "ar" else "Use the full quote form, or send them by email.", waMsg) }}
+    </aside>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.quote" | tr(lang), url: "/quote/" | lurl(lang), icon: "tag" },
+  { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" },
+  { title: "nav.business" | tr(lang), url: "/business/" | lurl(lang), icon: "briefcase" },
+  { title: "nav.faq" | tr(lang), url: "/faq/" | lurl(lang), icon: "chat" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

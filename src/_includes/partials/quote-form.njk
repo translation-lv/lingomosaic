@@ -1,0 +1,90 @@
+{#- Quote form. Set qfShort = true before including for the short version (contact page). -#}
+{%- set fs = "" if (site.formspreeEndpoint | isTodo) else site.formspreeEndpoint -%}
+{%- set req = '<span class="req">(' + ("form.required" | tr(lang)) + ')</span>' -%}
+<form class="form panel" id="quoteForm" novalidate data-quote data-wa="{{ site.whatsapp }}" data-email="{{ site.email }}"{% if fs %} data-endpoint="{{ fs }}"{% endif %}
+  data-msg-title="{{ 'form.msgTitle' | tr(lang) }}" data-msg-attach="{{ 'form.msgAttach' | tr(lang) }}"
+  data-t-invalid="{{ 'form.invalid' | tr(lang) }}" data-t-sending="{{ 'form.sending' | tr(lang) }}" data-t-sent="{{ 'form.sent' | tr(lang) }}" data-t-wa="{{ 'form.waOnly' | tr(lang) }}" data-t-error="{{ 'form.error' | tr(lang) }}">
+  <div class="field">
+    <label for="qf-name">{{ "form.name" | tr(lang) }} {{ req | safe }}</label>
+    <input id="qf-name" name="name" autocomplete="name" required aria-describedby="qf-name-err">
+    <span class="err" id="qf-name-err" hidden>{{ "form.invalid" | tr(lang) }}</span>
+  </div>
+  <div class="field">
+    <label for="qf-phone">{{ "form.phone" | tr(lang) }} {{ req | safe }}</label>
+    <input id="qf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required dir="ltr" pattern="[0-9+ \-\(\)]{7,20}" aria-describedby="qf-phone-err">
+    <span class="err" id="qf-phone-err" hidden>{{ "form.invalid" | tr(lang) }}</span>
+  </div>
+  <div class="field">
+    <label for="qf-email">{{ "form.email" | tr(lang) }}</label>
+    <input id="qf-email" name="email" type="email" autocomplete="email" dir="ltr" aria-describedby="qf-email-err">
+    <span class="err" id="qf-email-err" hidden>{{ "form.invalid" | tr(lang) }}</span>
+  </div>
+  <div class="field">
+    <label for="qf-service">{{ "form.service" | tr(lang) }}</label>
+    <select id="qf-service" name="service">
+      <option value="">{{ "form.choose" | tr(lang) }}</option>
+      {%- for s in services %}<option value="{{ s.slug }}">{{ s.title | t(lang) }}</option>{% endfor %}
+      <option value="other">{{ "form.other" | tr(lang) }}</option>
+    </select>
+  </div>
+  {%- if not qfShort %}
+  <div class="field">
+    <label for="qf-doc">{{ "form.document" | tr(lang) }}</label>
+    <select id="qf-doc" name="doc">
+      <option value="">{{ "form.choose" | tr(lang) }}</option>
+      {%- for d in documents %}<option value="{{ d.slug }}">{{ d.short | t(lang) }}</option>{% endfor %}
+      <option value="other">{{ "form.other" | tr(lang) }}</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="qf-pages">{{ "form.pages" | tr(lang) }}</label>
+    <input id="qf-pages" name="pages" type="number" min="1" max="2000" inputmode="numeric">
+  </div>
+  {%- endif %}
+  <div class="field">
+    <label for="qf-from">{{ "form.from" | tr(lang) }}</label>
+    <select id="qf-from" name="from">
+      <option value="">{{ "form.choose" | tr(lang) }}</option>
+      {%- for l in languages %}<option value="{{ l.code }}">{{ l[lang] }}</option>{% endfor %}
+      <option value="other">{{ "form.other" | tr(lang) }}</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="qf-to">{{ "form.to" | tr(lang) }}</label>
+    <select id="qf-to" name="to">
+      <option value="">{{ "form.choose" | tr(lang) }}</option>
+      {%- for l in languages %}<option value="{{ l.code }}">{{ l[lang] }}</option>{% endfor %}
+      <option value="other">{{ "form.other" | tr(lang) }}</option>
+    </select>
+  </div>
+  {%- if not qfShort %}
+  <div class="field">
+    <label for="qf-deadline">{{ "form.deadline" | tr(lang) }}</label>
+    <input id="qf-deadline" name="deadline" type="date">
+  </div>
+  <div class="field">
+    <label for="qf-where">{{ "form.where" | tr(lang) }}</label>
+    <input id="qf-where" name="where" placeholder="{{ 'مثال: السفارة السعودية، جامعة القاهرة' if lang == 'ar' else 'e.g. Saudi embassy, Cairo University' }}">
+  </div>
+  <fieldset class="field full">
+    <legend>{{ "form.location" | tr(lang) }}</legend>
+    <div class="radios">
+      <label><input type="radio" name="location" value="inside" checked> {{ "form.inside" | tr(lang) }}</label>
+      <label><input type="radio" name="location" value="abroad"> {{ "form.abroad" | tr(lang) }}</label>
+    </div>
+  </fieldset>
+  {%- endif %}
+  <div class="field full">
+    <label for="qf-notes">{{ "form.notes" | tr(lang) }}</label>
+    <textarea id="qf-notes" name="notes" rows="4"></textarea>
+  </div>
+  <div class="form-foot">
+    {{ m.notice("", "form.attachNote" | tr(lang), "info", "blue") }}
+    <div class="cta-row" style="margin:0">
+      <button class="btn btn-wa" type="submit">{{ m.waIcon() }}<span>{{ "form.submit" | tr(lang) }}</span></button>
+      <a class="btn btn-ghost" id="qf-mail" href="{{ ('form.msgTitle' | tr(lang)) | mailto }}"><span>{{ "form.emailInstead" | tr(lang) }}</span></a>
+    </div>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+    <p class="hint">{{ "form.draftSaved" | tr(lang) }}</p>
+  </div>
+</form>

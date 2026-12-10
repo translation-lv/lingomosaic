@@ -1,0 +1,73 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/business/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "services" -%}
+{%- set meta = {
+  title: "ترجمة للشركات والمنظمات في بورتسودان | لينقو موزاييك" if lang == "ar" else "Translation for businesses and organisations in Port Sudan | LingoMosaic",
+  desc: "عقود وتقارير وسياسات ومواد تسويقية وترجمة فورية لورش العمل، بسرية تامة." if lang == "ar" else "Contracts, reports, policies, marketing material and interpreters for workshops, in full confidence."
+} -%}
+{%- set waMsg = "wa.business" | tr(lang) -%}
+{%- set crumbs = [{ name: "nav.business" | tr(lang), url: page.url }] -%}
+{%- set bizServices = services | bySlugs(["legal-translation","financial-translation","technical-translation","medical-translation","marketing-translation","interpretation"]) -%}
+{%- set soon = "lbl.comingSoon" | tr(lang) -%}
+{%- set offers = [
+  { icon: "lock", t: ("سرية تامة" if lang == "ar" else "Full confidentiality"), d: ("مستنداتكم وبياناتكم تبقى سرية." if lang == "ar" else "Your documents and details stay private.") },
+  { icon: "refresh", t: ("ترجمة مستمرة" if lang == "ar" else "Ongoing translation"), d: ("للمؤسسات التي تحتاج ترجمة منتظمة للتقارير والمراسلات." if lang == "ar" else "For organisations that need reports and correspondence translated regularly.") },
+  { icon: "mic", t: ("ترجمة فورية للاجتماعات" if lang == "ar" else "Interpreters for meetings"), d: ("للاجتماعات وورش العمل والزيارات الميدانية." if lang == "ar" else "For meetings, workshops and field visits.") },
+  { icon: "list", t: ("الفواتير" if lang == "ar" else "Invoicing"), d: (soon if (site.business.invoicing | isTodo) else (site.business.invoicing | t(lang))) }
+] -%}
+{% block main %}
+{% call ihero("h.business" | tr(lang), "h.businessLead" | tr(lang), "services", crumbs) %}
+<div class="cta-row">{{ m.btnWa("اطلب عرض سعر للمؤسسة" if lang == "ar" else "Request a business quote", waMsg) }}<a class="btn btn-ghost" href="{{ ('طلب عرض سعر للمؤسسة' if lang == 'ar' else 'Business quote request') | mailto('') }}"><span>{{ "cta.email" | tr(lang) }}</span></a></div>
+{% endcall %}
+
+{{ m.clientsStrip() }}
+
+<section class="band" aria-labelledby="what-h">
+  <div class="wrap">
+    {{ m.sh("ما نترجمه للمؤسسات" if lang == "ar" else "What we translate for organisations", "للشركات والمنظمات غير الحكومية والوكالات الدولية وشركاء الأمم المتحدة في بورتسودان: عقود وتقارير وسياسات ووثائق المتابعة والتقييم ومواقع إلكترونية." if lang == "ar" else "For companies, NGOs, international agencies and UN partners in Port Sudan: contracts, reports, policies, M&E documents and websites.", "", "what-h") }}
+    <div class="grid g3">{%- for s in bizServices %}{{ m.serviceCard(s) }}{% endfor %}</div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="why-h">
+  <div class="wrap">
+    {{ m.sh("لماذا تعمل معنا المؤسسات" if lang == "ar" else "Why organisations work with us", "", "", "why-h") }}
+    <div class="grid g4">
+      {%- for o in offers %}
+      <div class="panel mo"><span class="ci">{% icon o.icon %}</span><h3 style="margin:14px 0 8px;font-size:18px">{{ o.t }}</h3><p class="hint">{{ o.d }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="vol-h">
+  <div class="wrap split">
+    <div>
+      {{ m.sh("أسعار الكميات والعقود" if lang == "ar" else "Volume and contract pricing", "", "", "vol-h") }}
+      <div class="prose"><p>{{ "للمشاريع الكبيرة والطلبات المتكررة نعدّ عرض سعر خاصاً بحجم العمل والمواعيد. أرسل لنا نموذجاً من المستندات وتقديراً للحجم الشهري." if lang == "ar" else "For large projects and recurring orders we prepare a quote based on the volume and deadlines. Send us a sample document and an estimate of your monthly volume." }}</p></div>
+      {% if site.business.volumePricing | isTodo %}{{ m.notice("lbl.price" | tr(lang), "تفاصيل أسعار الكميات ستُضاف قريباً. حتى ذلك الحين نعطيكم عرض سعر لكل مشروع." if lang == "ar" else "Volume pricing details will be added soon. Until then we quote each project.", "tag") }}{% else %}{{ m.notice("lbl.price" | tr(lang), site.business.volumePricing | t(lang), "tag") }}{% endif %}
+    </div>
+    <aside>
+      {{ m.quoteCard("اطلب عرض سعر للمؤسسة" if lang == "ar" else "Request a business quote", "أخبرنا بنوع المستندات والحجم والموعد." if lang == "ar" else "Tell us the document types, the volume and your deadline.", waMsg) }}
+    </aside>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.services" | tr(lang), url: "/services/" | lurl(lang), icon: "layers" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" },
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang), icon: "phone" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

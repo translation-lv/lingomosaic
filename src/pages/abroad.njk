@@ -1,0 +1,77 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/abroad/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "contact" -%}
+{%- set meta = {
+  title: "طلب ترجمة معتمدة من خارج السودان | لينقو موزاييك" if lang == "ar" else "Order a certified translation from abroad | LingoMosaic",
+  desc: "تعيش خارج السودان؟ أرسل نسخة ممسوحة من مستندك عبر واتساب أو البريد، واستلم الترجمة المعتمدة المختومة بصيغة PDF." if lang == "ar" else "Living outside Sudan? Send a scan of your document on WhatsApp or by email and receive the stamped certified translation as a PDF."
+} -%}
+{%- set waMsg = "wa.abroad" | tr(lang) -%}
+{%- set crumbs = [{ name: "nav.abroad" | tr(lang), url: page.url }] -%}
+{%- set courierSoon = site.courier | isTodo -%}
+{%- set steps = [
+  { icon: "upload", t: ("امسح مستندك ضوئياً" if lang == "ar" else "Scan your document"), d: ("صورة واضحة بالهاتف تكفي غالباً: كل الصفحة، بإضاءة جيدة ومن دون ظلال. وإن وُجدت أختام أو ملاحظات على الظهر فأرسل الوجهين." if lang == "ar" else "A clear phone photo is usually enough: the whole page, good light, no shadows. If there are stamps or notes on the back, send both sides.") },
+  { icon: "chat", t: ("أرسله عبر واتساب" if lang == "ar" else "Send it on WhatsApp"), d: ("أو عبر البريد الإلكتروني للملفات الكبيرة. اذكر اللغة المطلوبة والجهة التي ستقدّم لها الترجمة." if lang == "ar" else "Or by email for large files. Tell us the target language and where the translation will be submitted.") },
+  { icon: "tag", t: ("استلم عرض السعر" if lang == "ar" else "Get your quote"), d: ("نرد بالسعر وموعد التسليم قبل أن نبدأ. لا التزام عليك حتى توافق." if lang == "ar" else "We reply with the price and delivery date before we start. Nothing is binding until you agree.") },
+  { icon: "wallet", t: ("ادفع" if lang == "ar" else "Pay"), d: ("عبر بنكك (بنك الخرطوم) أو فودافون كاش أو إنستاباي. نرسل لك التفاصيل عند تأكيد الطلب." if lang == "ar" else "By Bankak (Bank of Khartoum), Vodafone Cash or InstaPay. We send the details when you confirm the order.") },
+  { icon: "seal", t: ("استلم PDF مختوماً" if lang == "ar" else "Receive a stamped PDF"), d: ("ترجمة معتمدة مختومة وموقّعة بصيغة PDF، عبر واتساب أو البريد." if lang == "ar" else "A certified translation, stamped and signed, as a PDF on WhatsApp or by email.") },
+  { icon: "box", t: ("الأصل بالبريد السريع (اختياري)" if lang == "ar" else "Original by courier (optional)"), d: ("إذا طلبت جهتك النسخة الورقية المختومة نرسلها لك بالبريد السريع." if lang == "ar" else "If the receiving authority needs the stamped paper copy, we send it to you by courier.") }
+] -%}
+{% block main %}
+{% call ihero("h.abroad" | tr(lang), "h.abroadLead" | tr(lang), "embassies", crumbs) %}
+<div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}<a class="btn btn-ghost" href="mailto:{{ site.email }}"><span>{{ "cta.email" | tr(lang) }}</span></a></div>
+{% endcall %}
+
+<section class="band" aria-labelledby="steps-h">
+  <div class="wrap">
+    {{ m.sh("كيف تطلب من الخارج" if lang == "ar" else "How ordering from abroad works", "ستّ خطوات، كلها عبر الإنترنت إلا الخطوة الأخيرة إن احتجتها." if lang == "ar" else "Six steps, all online except the last one if you need it.", "", "steps-h") }}
+    <ol class="psteps" style="--n:6">
+      {%- for s in steps %}
+      <li class="pstep"><div class="k" aria-hidden="true">{{ loop.index | pad2 }}</div><h3>{{ s.t }}</h3><p>{{ s.d }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="know-h">
+  <div class="wrap split">
+    <div>
+      {{ m.sh("قبل أن تطلب" if lang == "ar" else "Before you order", "", "", "know-h") }}
+      <div class="prose">
+        <p>{{ "معظم الجهات تقبل الترجمة المعتمدة المختومة بصيغة PDF، لكن بعضها يطلب النسخة الورقية الأصلية أو تصديقاً إضافياً من جهة رسمية. اسأل الجهة التي ستقدّم لها الترجمة عمّا تحتاجه بالضبط قبل الطلب، وأخبرنا به." if lang == "ar" else "Most authorities accept a stamped certified translation as a PDF, but some ask for the stamped paper original or for further attestation by an official body. Ask the authority you are submitting to exactly what they need before you order, and tell us." }}</p>
+      </div>
+      {{ m.ticks([
+        ("نترجم من النسخة الممسوحة، فلا تحتاج إلى إرسال الأصل إلينا." if lang == "ar" else "We translate from the scan, so you do not need to send us the original."),
+        ("ترجمة الأسماء تطابق جواز السفر إذا أرسلت صورته معها." if lang == "ar" else "Names match your passport spelling if you send a copy with the document."),
+        ("نتعامل مع ملفاتك بسرية تامة." if lang == "ar" else "Your files are handled in full confidence.")
+      ]) }}
+      {{ m.notice("البريد السريع" if lang == "ar" else "Courier delivery",
+        ("تفاصيل شركات الشحن والتكلفة ومدد التوصيل ستُضاف قريباً. اسألنا عبر واتساب عن بلدك." if lang == "ar" else "Courier partners, costs and delivery times will be added soon. Ask us on WhatsApp about your country.") if courierSoon else (site.courier | t(lang)),
+        "box") }}
+      {{ m.embassyNotice() }}
+    </div>
+    <aside>
+      <h3 style="margin-bottom:12px">{{ "h.payment" | tr(lang) }}</h3>
+      <div style="margin-bottom:24px">{{ m.payment(true) }}</div>
+      {{ m.quoteCard("أرسل مستندك الآن" if lang == "ar" else "Send your document now", "صورة واضحة تكفي لنعطيك سعراً وموعداً." if lang == "ar" else "A clear photo is enough for a price and a delivery date.", waMsg) }}
+    </aside>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.embassies" | tr(lang), url: "/embassies/" | lurl(lang), icon: "landmark" },
+  { title: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang), icon: "compass" },
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang), icon: "phone" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}
