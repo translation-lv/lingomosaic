@@ -51,7 +51,7 @@ eleventyComputed:
       </div>
       {{ m.ticks([
         ("نترجم من النسخة الممسوحة، فلا تحتاج إلى إرسال الأصل إلينا." if lang == "ar" else "We translate from the scan, so you do not need to send us the original."),
-        ("ترجمة الأسماء تطابق جواز السفر إذا أرسلت صورته معها." if lang == "ar" else "Names match your passport spelling if you send a copy with the document."),
+        ("أرسل صورة جواز سفرك مع المستند لنكتب الأسماء كما فيه." if lang == "ar" else "Send a copy of your passport with the document so we spell names the same way."),
         ("نتعامل مع ملفاتك بسرية تامة." if lang == "ar" else "Your files are handled in full confidence.")
       ]) }}
       {{ m.notice("البريد السريع" if lang == "ar" else "Courier delivery",

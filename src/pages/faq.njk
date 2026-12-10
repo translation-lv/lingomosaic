@@ -1,0 +1,46 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/faq/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set meta = {
+  title: "الأسئلة الشائعة عن الترجمة المعتمدة | لينقو موزاييك" if lang == "ar" else "Certified translation FAQ | LingoMosaic",
+  desc: "إجابات عن الأسعار ومدة التسليم والاعتماد والتوثيق والطلب من خارج السودان." if lang == "ar" else "Answers about prices, delivery times, certification, attestation and ordering from abroad."
+} -%}
+{%- set crumbs = [{ name: "nav.faq" | tr(lang), url: page.url }] -%}
+{%- set schema = [faq | flatFaq | faqLd(lang)] -%}
+{% block main %}
+{% call ihero("h.faq" | tr(lang), "لم تجد إجابتك؟ اسألنا عبر واتساب، نرد عادةً خلال ساعات العمل." if lang == "ar" else "Not finding your answer? Ask us on WhatsApp. We usually reply during office hours.", "default", crumbs) %}{% endcall %}
+
+<div class="band">
+  <div class="wrap split">
+    <div>
+      {%- for g in faq %}
+      <section class="faq-group" aria-labelledby="fg-{{ loop.index }}"{% if not loop.first %} style="margin-top:48px"{% endif %}>
+        <h2 id="fg-{{ loop.index }}" class="h3like" style="margin-bottom:18px">{{ g.group | t(lang) }}</h2>
+        {{ m.faq(g.items, "q" + loop.index) }}
+      </section>
+      {%- endfor %}
+    </div>
+    <aside>
+      {{ m.quoteCard("سؤالك غير موجود؟" if lang == "ar" else "Question not here?", "أرسل سؤالك مع صورة المستند إن وُجد." if lang == "ar" else "Send your question, with a photo of the document if you have one.", waMsg) }}
+    </aside>
+  </div>
+</div>
+
+{{ m.related([
+  { title: "nav.pricing" | tr(lang), url: "/pricing/" | lurl(lang), icon: "tag" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" },
+  { title: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang), icon: "compass" },
+  { title: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang), icon: "phone" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

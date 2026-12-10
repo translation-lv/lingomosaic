@@ -1,0 +1,90 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/about/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set meta = {
+  title: "عن لينقو موزاييك | مكتب ترجمة معتمدة في بورتسودان" if lang == "ar" else "About LingoMosaic | Certified translation office in Port Sudan",
+  desc: "مكتب ترجمة معتمدة في شارع المطار ببورتسودان. أكثر من 5 سنوات خبرة وأكثر من 5,000 مستند مترجم بأكثر من 20 لغة." if lang == "ar" else "A certified translation office on Airport Street, Port Sudan. More than 5 years of experience and 5,000+ documents translated in 20+ languages."
+} -%}
+{%- set crumbs = [{ name: "nav.about" | tr(lang), url: page.url }] -%}
+{%- set values = [
+  { icon: "check", t: ("الدقة" if lang == "ar" else "Accuracy"), d: ("نترجم ما في المستند كما هو: الأسماء والأرقام والتواريخ والأختام، ثم يراجعه لغوي ثانٍ مقابل الأصل." if lang == "ar" else "We translate what the document says: names, numbers, dates and stamps. Then a second linguist checks it against the original.") },
+  { icon: "lock", t: ("السرية" if lang == "ar" else "Confidentiality"), d: ("مستنداتك وبياناتك الشخصية تبقى سرية، ولا يطّلع عليها إلا من يعمل على ترجمتها." if lang == "ar" else "Your documents and personal details stay private. Only the people working on your translation see them.") },
+  { icon: "clock", t: ("الالتزام بالمواعيد" if lang == "ar" else "Punctuality"), d: ("نتفق معك على موعد التسليم قبل أن نبدأ، ونلتزم به. الملفات القصيرة خلال 24 ساعة." if lang == "ar" else "We agree the delivery date with you before we start, and we keep it. Short files within 24 hours.") }
+] -%}
+{% block main %}
+{% call ihero("عن لينقو موزاييك" if lang == "ar" else "About LingoMosaic", (site.tagline | t(lang)) + ("، من بورتسودان إلى أي جهة في العالم." if lang == "ar" else ", from Port Sudan to any authority in the world."), "about", crumbs) %}{% endcall %}
+
+<section class="band" aria-labelledby="story-h">
+  <div class="wrap grid g2" style="gap:clamp(28px,5vw,64px);align-items:center">
+    <div>
+      {{ m.sh("قصتنا" if lang == "ar" else "Our story", "", "", "story-h") }}
+      <div class="prose">
+        {% if lang == "ar" %}
+        <p>لينقو موزاييك مكتب ترجمة معتمدة في شارع المطار ببورتسودان. نترجم المستندات القانونية والطبية والأكاديمية والرسمية لأفراد يستعدون للسفر أو الدراسة أو العمل، ولجامعات ومراكز بحث ومؤسسات تعمل في السودان.</p>
+        <p>خلال أكثر من خمس سنوات ترجمنا أكثر من 5,000 مستند بأكثر من 20 لغة. تعلّمنا أن المستند المترجم ليس مجرد نص: إنه خطوة في معاملة مهمة لصاحبه، وخطأ واحد في اسم أو تاريخ قد يؤخّرها أسابيع. لذلك نراجع كل ترجمة مرتين، ونختمها ونوقّعها، ونبقى معك حتى تقبلها الجهة التي قدّمتها لها.</p>
+        {% else %}
+        <p>LingoMosaic is a certified translation office on Airport Street in Port Sudan. We translate legal, medical, academic and official documents for people preparing to travel, study or work, and for universities, research centres and organisations working in Sudan.</p>
+        <p>Over more than five years we have translated more than 5,000 documents in more than 20 languages. We have learned that a translated document is not just text. It is one step in something important to its owner, and one wrong name or date can delay it by weeks. So we check every translation twice, stamp and sign it, and stay with you until the authority accepts it.</p>
+        {% endif %}
+      </div>
+    </div>
+    <div class="stats panel" style="display:grid;gap:22px">
+      {%- for s in site.stats %}
+      <div><b class="num" style="font-family:Sora,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:800;color:#fff">{{ s.value }}</b><span class="hint" style="display:block">{{ s.label | t(lang) }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="mission-h">
+  <div class="wrap">
+    <h2 id="mission-h" class="eyebrow-h">{{ "مهمتنا" if lang == "ar" else "Our mission" }}</h2>
+    <p class="mission">{{ "أن يصل مستندك إلى أي جهة في العالم بترجمة دقيقة ومعتمدة تُقبل من أول مرة، بسعر واضح وموعد تعرفه مسبقاً." if lang == "ar" else "To get your document to any authority in the world with an accurate, certified translation that is accepted the first time, at a clear price and on a date you know in advance." }}</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="cert-h">
+  <div class="wrap">
+    {{ m.sh("كيف نعتمد الترجمة" if lang == "ar" else "How certification works", "تنطبق النقاط الثلاث على كل ترجمة معتمدة نسلّمها." if lang == "ar" else "All three apply to every certified translation we deliver.", "", "cert-h") }}
+    {{ m.certPoints() }}
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="team-h">
+  <div class="wrap">
+    {{ m.sh("مترجمونا" if lang == "ar" else "Our translators", "يعمل على كل مستند مترجم متخصص، ويراجعه لغوي ثانٍ." if lang == "ar" else "A specialist translator works on every document, and a second linguist reviews it.", "", "team-h") }}
+    <div class="grid g3">{%- for p in team %}{{ m.teamCard(p) }}{% endfor %}</div>
+  </div>
+</section>
+
+{{ m.clientsStrip() }}
+
+<section class="band" aria-labelledby="values-h">
+  <div class="wrap">
+    {{ m.sh("قيمنا" if lang == "ar" else "Our values", "", "", "values-h") }}
+    <div class="grid g3">
+      {%- for v in values %}
+      <div class="panel mo"><span class="ci">{% icon v.icon %}</span><h3 style="margin:14px 0 8px">{{ v.t }}</h3><p class="hint">{{ v.d }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" },
+  { title: "nav.languages" | tr(lang), url: "/languages/" | lurl(lang), icon: "globe" },
+  { title: "nav.business" | tr(lang), url: "/business/" | lurl(lang), icon: "briefcase" },
+  { title: "nav.careers" | tr(lang), url: "/careers/" | lurl(lang), icon: "users" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

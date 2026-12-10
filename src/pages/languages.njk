@@ -1,0 +1,56 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/languages/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set meta = {
+  title: "اللغات التي نترجم منها وإليها | لينقو موزاييك" if lang == "ar" else "Languages we translate | LingoMosaic",
+  desc: "ترجمة معتمدة من وإلى 24 لغة، منها الإنجليزية والفرنسية والألمانية والصينية والتركية والأمهرية، بالمعيار نفسه لكل لغة." if lang == "ar" else "Certified translation from and into 24 languages, including English, French, German, Chinese, Turkish and Amharic, to the same standard for every language."
+} -%}
+{%- set crumbs = [{ name: "nav.languages" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("h.languages" | tr(lang), "كل اللغات تُعامل بالمعيار نفسه: مترجم متخصص، ومراجعة لغوي ثانٍ، وختم وتوقيع." if lang == "ar" else "Every language gets the same standard: a specialist translator, a second linguist's review, and a stamp and signature.", "default", crumbs) %}{% endcall %}
+
+<section class="band" aria-labelledby="lang-h">
+  <div class="wrap">
+    <h2 id="lang-h" class="vh">{{ "nav.languages" | tr(lang) }}</h2>
+    <ul class="grid lgrid" role="list">
+      {%- for l in languages %}
+      <li class="lang-card mo">
+        <span class="nat" lang="{{ l.code }}"{% if l.code in ["ar","fa"] %} dir="rtl"{% else %} dir="ltr"{% endif %}>{{ l.native }}</span>
+        <span class="loc">{{ l[lang] }}</span>
+        <a class="link-arrow" href="{{ (('wa.language' | tr(lang)) + l[lang]) | wa }}" target="_blank" rel="noopener" aria-label="{{ ('اطلب ترجمة باللغة ' if lang == 'ar' else 'Ask about ') + l[lang] }}"><span>{{ "cta.askService" | tr(lang) }}</span>{{ m.arrow() }}</a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="other-h">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <h2 id="other-h" class="h3like">{{ "لا ترى لغتك؟" if lang == "ar" else "Don't see your language?" }}</h2>
+        <p>{{ "اسألنا. إن لم نستطع ترجمتها بالمعيار نفسه، سنخبرك بصراحة." if lang == "ar" else "Ask us. If we cannot translate it to the same standard, we will tell you honestly." }}</p>
+      </div>
+      {{ m.btnWa("cta.otherLang" | tr(lang), "wa.otherLang" | tr(lang)) }}
+    </div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.services" | tr(lang), url: "/services/" | lurl(lang), icon: "layers" },
+  { title: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang), icon: "cert" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" },
+  { title: "nav.quote" | tr(lang), url: "/quote/" | lurl(lang), icon: "tag" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

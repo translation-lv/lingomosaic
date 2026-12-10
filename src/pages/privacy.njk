@@ -1,0 +1,68 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/privacy/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set meta = {
+  title: "سياسة الخصوصية | لينقو موزاييك" if lang == "ar" else "Privacy policy | LingoMosaic",
+  desc: "ما البيانات التي نجمعها عبر النموذج وواتساب، وكيف نتعامل مع مستنداتك." if lang == "ar" else "What data we collect through the form and WhatsApp, and how we handle your documents."
+} -%}
+{%- set crumbs = [{ name: "nav.privacy" | tr(lang), url: page.url }] -%}
+{%- set fsOn = not (site.formspreeEndpoint | isTodo) -%}
+{%- set anOn = not (site.analytics.cloudflareToken | isTodo) -%}
+{%- set soon = "lbl.comingSoon" | tr(lang) -%}
+{%- set legalSoon = site.legalReviewed | isTodo -%}
+{% block main %}
+{% call ihero("سياسة الخصوصية" if lang == "ar" else "Privacy policy", "بلغة بسيطة: ما نجمعه، ولماذا، وماذا نفعل به." if lang == "ar" else "In plain words: what we collect, why, and what we do with it.", "default", crumbs) %}{% endcall %}
+
+<div class="band">
+  <div class="wrap">
+    <article class="prose" style="max-width:760px">
+      {% if legalSoon %}{{ m.notice("disc.title" | tr(lang), "هذه الصفحة بانتظار المراجعة القانونية." if lang == "ar" else "This page is awaiting legal review.", "info") }}{% endif %}
+      {% if lang == "ar" %}
+      <h2>من نحن</h2>
+      <p>لينقو موزاييك مكتب ترجمة معتمدة في شارع المطار ببورتسودان. للتواصل بشأن بياناتك: {{ site.email }} أو واتساب <span dir="ltr">{{ site.phone }}</span>.</p>
+      <h2>نموذج طلب عرض السعر</h2>
+      <p>يطلب النموذج اسمك ورقم هاتفك، واختيارياً بريدك الإلكتروني وتفاصيل طلبك. عند الإرسال يُفتح واتساب برسالة تحتوي هذه البيانات، ولا تُرسل إلا إذا ضغطت إرسال في واتساب.</p>
+      <p>يحفظ متصفحك مسودة ما كتبته على جهازك فقط حتى تُرسلها، ثم تُحذف. لا نرى المسودة.</p>
+      {% if fsOn %}<p>تُرسل نسخة من حقول النموذج النصية أيضاً إلى خدمة Formspree لتصل إلى بريدنا. لا تُرسل أي ملفات.</p>{% endif %}
+      <h2>واتساب</h2>
+      <p>عندما تراسلنا عبر واتساب تخضع المحادثة لسياسة خصوصية واتساب. نستخدم رقمك ورسائلك للرد عليك وإنجاز طلبك فقط.</p>
+      <h2>مستنداتك</h2>
+      <p>نستخدم المستندات التي ترسلها لترجمتها فقط. لا يطّلع عليها إلا المترجم والمراجع اللذان يعملان عليها، ولا نشاركها مع أي جهة أخرى إلا إذا طلبت منا ذلك، مثل التوثيق لدى وزارة الخارجية.</p>
+      <p>مدة الاحتفاظ بالملفات قبل حذفها: {{ site.fileRetention | orTodo(lang, soon) }}</p>
+      <h2>الإحصاءات</h2>
+      {% if anOn %}<p>نستخدم Cloudflare Web Analytics لمعرفة عدد زيارات الصفحات. لا يستخدم ملفات تعريف الارتباط ولا يتتبعك بين المواقع.</p>{% else %}<p>لا يستخدم الموقع حالياً أي أداة إحصاء أو ملفات تعريف ارتباط للتتبع.</p>{% endif %}
+      <h2>حقوقك</h2>
+      <p>يمكنك أن تطلب منا معرفة البيانات التي لدينا عنك، أو تصحيحها، أو حذفها. راسلنا على {{ site.email }}.</p>
+      {% else %}
+      <h2>Who we are</h2>
+      <p>LingoMosaic is a certified translation office on Airport Street, Port Sudan. To contact us about your data: {{ site.email }} or WhatsApp <span dir="ltr">{{ site.phone }}</span>.</p>
+      <h2>The quote form</h2>
+      <p>The form asks for your name and phone number, and optionally your email and the details of your request. When you submit it, WhatsApp opens with a message containing these details. Nothing is sent until you press send in WhatsApp.</p>
+      <p>Your browser keeps a draft of what you typed on your device only, until you send it. Then it is deleted. We never see the draft.</p>
+      {% if fsOn %}<p>A copy of the form's text fields is also sent to the Formspree service so that it reaches our email. No files are sent.</p>{% endif %}
+      <h2>WhatsApp</h2>
+      <p>When you message us on WhatsApp, the conversation is covered by WhatsApp's privacy policy. We use your number and messages only to reply to you and complete your order.</p>
+      <h2>Your documents</h2>
+      <p>We use the documents you send only to translate them. Only the translator and the reviewer working on them see them, and we do not share them with anyone else unless you ask us to, for example for attestation at the Ministry of Foreign Affairs.</p>
+      <p>How long files are kept before deletion: {{ site.fileRetention | orTodo(lang, soon) }}</p>
+      <h2>Analytics</h2>
+      {% if anOn %}<p>We use Cloudflare Web Analytics to count page visits. It does not use cookies and does not track you across sites.</p>{% else %}<p>The site does not currently use any analytics tool or tracking cookies.</p>{% endif %}
+      <h2>Your rights</h2>
+      <p>You can ask us what data we hold about you, or ask us to correct or delete it. Email {{ site.email }}.</p>
+      {% endif %}
+      <p class="hint">{{ "آخر تحديث" if lang == "ar" else "Last updated" }}: {{ buildDate | dateFmt(lang) }}</p>
+    </article>
+  </div>
+</div>
+{{ m.finalCta(waMsg) }}
+{% endblock %}

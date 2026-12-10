@@ -1,0 +1,63 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/terms/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set meta = {
+  title: "الشروط والأحكام | لينقو موزاييك" if lang == "ar" else "Terms | LingoMosaic",
+  desc: "كيف تعمل عروض الأسعار والتسليم والدفع وضمان التصحيح المجاني." if lang == "ar" else "How quotes, delivery, payment and the free correction guarantee work."
+} -%}
+{%- set crumbs = [{ name: "nav.terms" | tr(lang), url: page.url }] -%}
+{%- set legalSoon = site.legalReviewed | isTodo -%}
+{% block main %}
+{% call ihero("الشروط والأحكام" if lang == "ar" else "Terms", "قصيرة وواضحة: ما نلتزم به وما نحتاجه منك." if lang == "ar" else "Short and clear: what we commit to and what we need from you.", "default", crumbs) %}{% endcall %}
+
+<div class="band">
+  <div class="wrap">
+    <article class="prose" style="max-width:760px">
+      {% if legalSoon %}{{ m.notice("disc.title" | tr(lang), "هذه الصفحة بانتظار المراجعة القانونية." if lang == "ar" else "This page is awaiting legal review.", "info") }}{% endif %}
+      {% if lang == "ar" %}
+      <h2>عروض الأسعار</h2>
+      <p>عرض السعر مجاني ولا يُلزمك بشيء. نرسل لك السعر وموعد التسليم قبل أن نبدأ، ولا نبدأ العمل إلا بعد موافقتك.</p>
+      <h2>التسليم</h2>
+      <p>تُسلَّم الملفات القصيرة عادةً خلال 24 ساعة. للملفات الكبيرة نتفق معك على موعد واضح قبل البدء. الطلبات العاجلة تأخذ الأولوية حسب قدرتنا، وقد تُضاف إليها رسوم استعجال نخبرك بها مسبقاً.</p>
+      <h2>الدفع</h2>
+      <p>نقبل الدفع عبر بنكك (بنك الخرطوم) وفودافون كاش وإنستاباي. نرسل لك تفاصيل الدفع عند تأكيد الطلب.</p>
+      <h2>مسؤوليتك</h2>
+      <p>نترجم المستند كما وصلنا. تأكد أن الصور واضحة وكاملة، وأخبرنا بالجهة التي ستقدّم لها الترجمة وبكتابة الأسماء كما في جواز سفرك. لا نغيّر محتوى المستند الأصلي ولا نضيف إليه.</p>
+      <h2>ضمان التصحيح المجاني</h2>
+      <p>إذا طلبت سفارة أو جهة رسمية تعديلاً على الترجمة، نصحّحها مجاناً ونعيد ختمها. أرسل لنا ملاحظة الجهة عبر واتساب أو البريد. يغطي الضمان الترجمة نفسها، ولا يغطي متطلبات الجهة الأخرى مثل الرسوم أو التوثيق أو المستندات الإضافية.</p>
+      <h2>متطلبات الجهات</h2>
+      <p>تتغيّر متطلبات السفارات والجهات الرسمية من وقت لآخر. المعلومات في أدلتنا وصفحات السفارات عامة، فتأكد دائماً من الجهة المعنية قبل التقديم.</p>
+      <h2>التواصل</h2>
+      <p>{{ site.email }} · واتساب <span dir="ltr">{{ site.phone }}</span> · {{ site.address | t(lang) }}</p>
+      {% else %}
+      <h2>Quotes</h2>
+      <p>Quotes are free and not binding. We send you the price and delivery date before we start, and we only begin work once you agree.</p>
+      <h2>Delivery</h2>
+      <p>Short files are usually delivered within 24 hours. For large files we agree a clear deadline with you before we start. Urgent requests get priority depending on capacity, and a rush fee may apply, which we tell you about in advance.</p>
+      <h2>Payment</h2>
+      <p>We accept Bankak (Bank of Khartoum), Vodafone Cash and InstaPay. We send you the payment details when you confirm the order.</p>
+      <h2>What we need from you</h2>
+      <p>We translate the document as we receive it. Please make sure the photos are clear and complete, and tell us where the translation will be submitted and how names are spelled in your passport. We do not change or add to the content of the original document.</p>
+      <h2>The free correction guarantee</h2>
+      <p>If an embassy or authority asks for changes to the translation, we correct it free of charge and stamp it again. Send us the authority's note on WhatsApp or by email. The guarantee covers the translation itself. It does not cover the other authority's requirements, such as fees, attestation or additional documents.</p>
+      <h2>Authority requirements</h2>
+      <p>Embassy and authority requirements change from time to time. The information in our guides and embassy pages is general, so always confirm with the authority before you apply.</p>
+      <h2>Contact</h2>
+      <p>{{ site.email }} · WhatsApp <span dir="ltr">{{ site.phone }}</span> · {{ site.address | t(lang) }}</p>
+      {% endif %}
+      <p class="hint">{{ "آخر تحديث" if lang == "ar" else "Last updated" }}: {{ buildDate | dateFmt(lang) }}</p>
+    </article>
+  </div>
+</div>
+{{ m.finalCta(waMsg) }}
+{% endblock %}

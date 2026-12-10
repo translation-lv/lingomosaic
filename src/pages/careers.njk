@@ -1,0 +1,81 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/careers/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "about" -%}
+{%- set scripts = ["careers"] -%}
+{%- set waMsg = "wa.careers" | tr(lang) -%}
+{%- set meta = {
+  title: "انضم إلى فريقنا: مترجمون ومترجمون فوريون | لينقو موزاييك" if lang == "ar" else "Join our team: translators and interpreters | LingoMosaic",
+  desc: "نبحث عن مترجمين ومترجمين فوريين دقيقين. أرسل سيرتك الذاتية عبر واتساب أو البريد الإلكتروني." if lang == "ar" else "We are looking for careful translators and interpreters. Send your CV on WhatsApp or by email."
+} -%}
+{%- set crumbs = [{ name: "nav.careers" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("انضم إلى فريقنا" if lang == "ar" else "Join our team", "نعمل مع مترجمين ومترجمين فوريين يهتمون بالتفاصيل. إن كنت منهم، فنحن نودّ أن نسمع منك." if lang == "ar" else "We work with translators and interpreters who care about detail. If that is you, we would like to hear from you.", "about", crumbs) %}
+<div class="cta-row">{{ m.btnWa("أرسل سيرتك عبر واتساب" if lang == "ar" else "Send your CV on WhatsApp", waMsg) }}<a class="btn btn-ghost" href="{{ ('طلب انضمام: مترجم' if lang == 'ar' else 'Application: translator') | mailto('') }}"><span>{{ "cta.email" | tr(lang) }}</span></a></div>
+{% endcall %}
+
+<section class="band" aria-labelledby="req-h">
+  <div class="wrap grid g2" style="gap:clamp(24px,4vw,48px)">
+    <div>
+      {{ m.sh("للمترجمين" if lang == "ar" else "Translators", "", "", "req-h") }}
+      {{ m.ticks([
+        ("إتقان العربية ولغة أخرى على الأقل كتابةً." if lang == "ar" else "Excellent written Arabic and at least one other language."),
+        ("خبرة في ترجمة المستندات الرسمية أو القانونية أو الطبية أو الأكاديمية." if lang == "ar" else "Experience translating official, legal, medical or academic documents."),
+        ("دقة في الأسماء والأرقام والتواريخ." if lang == "ar" else "Precision with names, numbers and dates."),
+        ("الالتزام بالمواعيد والسرية." if lang == "ar" else "Commitment to deadlines and confidentiality.")
+      ]) }}
+    </div>
+    <div>
+      {{ m.sh("للمترجمين الفوريين" if lang == "ar" else "Interpreters", "", "", "") }}
+      {{ m.ticks([
+        ("طلاقة في التحدث بالعربية ولغة أخرى على الأقل." if lang == "ar" else "Fluent spoken Arabic and at least one other language."),
+        ("خبرة في الاجتماعات أو المحاكم أو المؤتمرات أو ورش العمل." if lang == "ar" else "Experience in meetings, courts, conferences or workshops."),
+        ("حضور مهني وهدوء تحت الضغط." if lang == "ar" else "A professional manner and calm under pressure."),
+        ("الاستعداد للعمل في بورتسودان." if lang == "ar" else "Available to work in Port Sudan.")
+      ]) }}
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="apply-h">
+  <div class="wrap split">
+    <div>
+      {{ m.sh("كيف تتقدّم" if lang == "ar" else "How to apply", "أرسل سيرتك الذاتية عبر واتساب أو البريد الإلكتروني، أو املأ النموذج ليُفتح بريدك برسالة جاهزة ثم أرفق السيرة الذاتية." if lang == "ar" else "Send your CV on WhatsApp or by email, or fill in the form and your email app opens with a message ready. Then attach your CV.", "", "apply-h") }}
+      <form class="form panel" data-careers action="mailto:{{ site.email }}" method="post" enctype="text/plain"
+        data-subject="{{ 'طلب انضمام إلى فريق لينقو موزاييك' if lang == 'ar' else 'Application to join LingoMosaic' }}"
+        data-attach="{{ 'سأرفق سيرتي الذاتية بهذه الرسالة.' if lang == 'ar' else 'My CV is attached to this email.' }}">
+          <div class="field"><label for="cf-name">{{ "form.name" | tr(lang) }} <span class="req">({{ "form.required" | tr(lang) }})</span></label><input id="cf-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="cf-phone">{{ "form.phone" | tr(lang) }}</label><input id="cf-phone" name="phone" type="tel" autocomplete="tel" dir="ltr"></div>
+          <div class="field"><label for="cf-role">{{ "الدور" if lang == "ar" else "Role" }}</label><select id="cf-role" name="role">
+            <option>{{ "مترجم" if lang == "ar" else "Translator" }}</option><option>{{ "مترجم فوري" if lang == "ar" else "Interpreter" }}</option><option>{{ "كلاهما" if lang == "ar" else "Both" }}</option></select></div>
+          <div class="field"><label for="cf-langs">{{ "nav.languages" | tr(lang) }} <span class="req">({{ "form.required" | tr(lang) }})</span></label><input id="cf-langs" name="languages" required></div>
+          <div class="field full"><label for="cf-exp">{{ "خبرتك باختصار" if lang == "ar" else "Your experience, briefly" }}</label><textarea id="cf-exp" name="experience" rows="4"></textarea></div>
+        <div class="field full"><button class="btn btn-blue" type="submit" style="justify-self:start"><span>{{ "افتح البريد برسالة جاهزة" if lang == "ar" else "Open email with a ready message" }}</span></button>
+        <p class="hint">{{ "لا نستقبل الملفات عبر هذا النموذج. أرفق سيرتك الذاتية في رسالة البريد." if lang == "ar" else "This form does not upload files. Attach your CV to the email." }}</p></div>
+      </form>
+    </div>
+    <aside class="panel">
+      <h2 class="h3like">{{ "أو تواصل مباشرة" if lang == "ar" else "Or get in touch directly" }}</h2>
+      <p class="hint" style="margin:10px 0 18px">WhatsApp: <span dir="ltr">{{ site.phone }}</span><br>{{ "lbl.email" | tr(lang) }}: {{ site.email }}</p>
+      {{ m.btnWa("أرسل سيرتك عبر واتساب" if lang == "ar" else "Send your CV on WhatsApp", waMsg, "full") }}
+    </aside>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.about" | tr(lang), url: "/about/" | lurl(lang), icon: "users" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" },
+  { title: "nav.languages" | tr(lang), url: "/languages/" | lurl(lang), icon: "globe" },
+  { title: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang), icon: "phone" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

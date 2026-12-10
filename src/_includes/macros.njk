@@ -170,7 +170,7 @@
 {% macro certPoints() %}
 <div class="grid g3">
 {% for c in certification %}
-  <div class="panel"><span class="ccard" style="padding:0;border:0;background:none"><span class="ci">{% icon c.icon %}</span></span><h3 style="margin-top:16px">{{ c.title | t(lang) }}</h3><p>{{ c.body | t(lang) }}{% if c.authorityPrefix %} {{ c.authorityPrefix | t(lang) }}<span class="todo">{{ site.licensingAuthority | orTodo(lang, "lbl.comingSoon" | tr(lang)) }}</span>{% endif %}</p></div>
+  <div class="panel"><span class="ci">{% icon c.icon %}</span><h3 style="margin-top:16px">{{ c.title | t(lang) }}</h3><p>{{ c.body | t(lang) }}{% if c.authorityPrefix %} {{ c.authorityPrefix | t(lang) }}<span class="todo">{{ site.licensingAuthority | orTodo(lang, "lbl.comingSoon" | tr(lang)) }}</span>{% endif %}</p></div>
 {% endfor %}
 </div>
 {% endmacro %}
