@@ -1,0 +1,60 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/embassies/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "embassies" -%}
+{%- set meta = {
+  title: "ترجمة مستندات السفارات والجهات الرسمية | لينقو موزاييك" if lang == "ar" else "Translation for embassies and authorities | LingoMosaic",
+  desc: "دول الخليج ومصر وأوروبا وبريطانيا وأمريكا الشمالية والجهات السودانية: ما المستندات التي تُطلب عادةً، وبأي ترتيب تُترجم وتُوثَّق." if lang == "ar" else "Gulf states, Egypt, Europe, the UK, North America and Sudanese authorities: the documents usually requested, and the order to translate and attest them."
+} -%}
+{%- set crumbs = [{ name: "nav.embassies" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("السفارات والجهات الرسمية" if lang == "ar" else "Embassies and authorities", "اختر الجهة التي ستقدّم لها مستنداتك لتعرف ما يُطلب عادةً، والترتيب المعتاد للترجمة والتوثيق، ودورنا في كل خطوة." if lang == "ar" else "Choose where you are submitting your documents to see what is usually requested, the usual order of translation and attestation, and our part in each step.", "embassies", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}</div>
+{% endcall %}
+
+<section class="band" aria-labelledby="eg-h">
+  <div class="wrap">
+    <h2 id="eg-h" class="vh">{{ "nav.allEmbassies" | tr(lang) }}</h2>
+    <div class="grid g2">
+      {%- for e in embassies %}
+      <article class="dcard ecard">
+        <div class="di">{% icon e.icon %}</div>
+        <h3><a href="{{ ('/embassies/' + e.slug + '/') | lurl(lang) }}">{{ e.title | t(lang) }}</a></h3>
+        <p>{{ e.summary | t(lang) }}</p>
+        <ul class="pills small" aria-label="{{ 'الدول والجهات' if lang == 'ar' else 'Countries and bodies' }}">{% for c in e.countries | t(lang) %}<li>{{ c }}</li>{% endfor %}</ul>
+        <span class="go" aria-hidden="true">{{ "cta.learnMore" | tr(lang) }}{{ m.arrow() }}</span>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="order-h">
+  <div class="wrap">
+    {{ m.sh("الترتيب المعتاد" if lang == "ar" else "The usual order", "تختلف التفاصيل من جهة لأخرى، لكن معظم الملفات تمرّ بهذه المراحل الثلاث." if lang == "ar" else "Details differ from one authority to another, but most files go through these three stages.", "", "order-h") }}
+    <ol class="flow" style="max-width:720px">
+      <li>{{ "الترجمة المعتمدة: نترجم ونختم ونوقّع" if lang == "ar" else "Certified translation: we translate, stamp and sign" }}{% icon "seal" %}</li>
+      <li>{{ "التوثيق: لدى الوزارات السودانية، ثم السفارة إن طُلب ذلك" if lang == "ar" else "Attestation: at Sudanese ministries, then the embassy if required" }}{% icon "landmark" %}</li>
+      <li>{{ "التقديم: للجهة التي تطلب المستندات" if lang == "ar" else "Submission: to the body that asked for the documents" }}{% icon "check" %}</li>
+    </ol>
+    <div style="margin-top:28px;max-width:720px">{{ m.embassyNotice() }}</div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang), icon: "compass" },
+  { title: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang), icon: "cert" },
+  { title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" },
+  { title: "nav.quality" | tr(lang), url: "/quality/" | lurl(lang), icon: "shield" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

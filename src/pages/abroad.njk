@@ -34,7 +34,7 @@ eleventyComputed:
 <section class="band" aria-labelledby="steps-h">
   <div class="wrap">
     {{ m.sh("كيف تطلب من الخارج" if lang == "ar" else "How ordering from abroad works", "ستّ خطوات، كلها عبر الإنترنت إلا الخطوة الأخيرة إن احتجتها." if lang == "ar" else "Six steps, all online except the last one if you need it.", "", "steps-h") }}
-    <ol class="psteps" style="--n:6">
+    <ol class="psteps" style="--n:3">
       {%- for s in steps %}
       <li class="pstep"><div class="k" aria-hidden="true">{{ loop.index | pad2 }}</div><h3>{{ s.t }}</h3><p>{{ s.d }}</p></li>
       {%- endfor %}

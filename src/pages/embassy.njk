@@ -1,0 +1,85 @@
+---
+pagination:
+  data: embassyPages
+  size: 1
+  alias: ep
+permalink: "/{{ ep.lang }}/embassies/{{ ep.item.slug }}/"
+eleventyComputed:
+  lang: "{{ ep.lang }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = ep.lang -%}
+{%- set e = ep.item -%}
+{%- set section = "embassies" -%}
+{%- set title = e.title | t(lang) -%}
+{%- set meta = {
+  title: ("ترجمة مستندات " + title + " | لينقو موزاييك") if lang == "ar" else ("Document translation for " + title + " | LingoMosaic"),
+  desc: e.summary | t(lang)
+} -%}
+{%- set waMsg = ("wa.embassy" | tr(lang)) + title -%}
+{%- set crumbs = [{ name: "nav.embassies" | tr(lang), url: "/embassies/" | lurl(lang) }, { name: title, url: page.url }] -%}
+{%- set schema = [e.faqs | faqLd(lang)] -%}
+{% block main %}
+{% call ihero(title, e.summary | t(lang), "embassies", crumbs) %}
+  <div class="cta-row">{{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}</div>
+{% endcall %}
+
+<div class="band">
+  <div class="wrap split">
+    <div class="stack">
+      <section aria-labelledby="intro-h">
+        <h2 id="intro-h" class="vh">{{ title }}</h2>
+        <p class="lead" style="margin-top:0;max-width:68ch">{{ e.intro | t(lang) }}</p>
+        <ul class="pills" style="margin-top:20px" aria-label="{{ 'الدول والجهات' if lang == 'ar' else 'Countries and bodies' }}">{% for c in e.countries | t(lang) %}<li>{{ c }}</li>{% endfor %}</ul>
+      </section>
+
+      <section aria-labelledby="pur-h">
+        {{ m.sh("h.purposes" | tr(lang), "", "", "pur-h") }}
+        {{ m.ticks(e.purposes | t(lang)) }}
+      </section>
+
+      <section aria-labelledby="docs-h">
+        {{ m.sh("h.docsRequested" | tr(lang), "القائمة الفعلية تحددها الجهة المعنية وغرضك من التقديم." if lang == "ar" else "The actual list depends on the authority and the purpose of your application.", "", "docs-h") }}
+        <div class="grid g2">{% for d in documents | bySlugs(e.documents) %}{{ m.docCard(d) }}{% endfor %}</div>
+      </section>
+
+      <section aria-labelledby="steps-h">
+        {{ m.sh("h.steps" | tr(lang), "", "", "steps-h") }}
+        <ol class="psteps vlist" style="--n:{{ e.steps | length }}">
+          {%- for st in e.steps %}<li class="pstep"><div class="k" aria-hidden="true">{{ loop.index | pad2 }}</div><h3>{{ st.title | t(lang) }}</h3><p>{{ st.body | t(lang) }}</p></li>{% endfor %}
+        </ol>
+      </section>
+
+      <section aria-labelledby="role-h">
+        {{ m.sh("دورنا" if lang == "ar" else "Our role", "", "", "role-h") }}
+        <div class="panel">{{ m.ticks(e.role | t(lang)) }}</div>
+      </section>
+
+      <section aria-labelledby="tips-h">
+        {{ m.sh("نصائح قبل التقديم" if lang == "ar" else "Tips before you apply", "", "", "tips-h") }}
+        {{ m.ticks(e.tips | t(lang)) }}
+      </section>
+
+      <section aria-labelledby="faq-h">
+        {{ m.sh("h.faq" | tr(lang), "", "", "faq-h") }}
+        {{ m.faq(e.faqs) }}
+      </section>
+
+      <section aria-label="{{ 'disc.title' | tr(lang) }}" class="emb-note">
+        {{ m.embassyNotice(e.lastReviewed) }}
+      </section>
+    </div>
+    <aside aria-label="{{ 'h.quoteCard' | tr(lang) }}">
+      {{ m.quoteCard("جهّز ملفك معنا" if lang == "ar" else "Prepare your file with us", "أرسل صور مستنداتك واذكر الجهة التي ستقدّم لها." if lang == "ar" else "Send photos of your documents and tell us where you are applying.", waMsg) }}
+    </aside>
+  </div>
+</div>
+
+{%- set rel = [] %}
+{%- for g in guides.items | bySlugs(e.guides) %}{% set rel = (rel.push({ title: g.short | t(lang), url: ('/guides/' + g.slug + '/') | lurl(lang), icon: "book" }), rel) %}{% endfor %}
+{%- for o in embassies %}{% if o.slug != e.slug and rel.length < 4 %}{% set rel = (rel.push({ title: o.title | t(lang), url: ('/embassies/' + o.slug + '/') | lurl(lang), icon: o.icon }), rel) %}{% endif %}{% endfor %}
+{%- set rel = (rel.push({ title: "nav.abroad" | tr(lang), url: "/abroad/" | lurl(lang), icon: "plane" }), rel) %}
+{{ m.related(rel.slice(0, 4)) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

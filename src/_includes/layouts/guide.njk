@@ -1,0 +1,72 @@
+{#- Guide article layout. Front matter in src/guides/{lang}/{slug}.md:
+    layout, lang, guide (slug in guides.json), order, permalink, points (summary box bullets). -#}
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set g = guides.items | bySlug(guide) -%}
+{%- set topic = guides.topics | bySlug(g.topic) -%}
+{%- set section = "guides" -%}
+{%- set title = g.title | t(lang) -%}
+{%- set body = content | withIds -%}
+{%- set tocItems = content | toc -%}
+{%- set minutes = guideMinutes[g.slug][lang] -%}
+{%- set author = "فريق لينقو موزاييك" if lang == "ar" else "LingoMosaic team" -%}
+{%- set meta = { title: title + " | " + (site.name | t(lang)), desc: g.summary | t(lang) } -%}
+{%- set ogType = "article" -%}
+{%- set waMsg = ("wa.page" | tr(lang)) + (g.short | t(lang)) -%}
+{%- set crumbs = [{ name: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang) }, { name: g.short | t(lang), url: page.url }] -%}
+{%- set schema = [{
+  "@context": "https://schema.org", "@type": "Article",
+  "headline": title, "description": g.summary | t(lang), "inLanguage": lang,
+  "datePublished": g.published, "dateModified": g.updated or g.published,
+  "author": { "@type": "Organization", "name": author, "url": site.url + "/" + lang + "/about/" },
+  "publisher": { "@id": site.url + "/#business" },
+  "image": site.url + "/assets/og/guides-" + lang + ".png",
+  "mainEntityOfPage": site.url + page.url
+}] -%}
+{% block main %}
+<div class="read-prog" aria-hidden="true"></div>
+{% call ihero(title, g.summary | t(lang), "guides", crumbs) %}
+  <p class="art-meta"><span class="chip">{{ topic.name | t(lang) }}</span><span>{{ "lbl.by" | tr(lang) }} {{ author }}</span><span>{{ "lbl.published" | tr(lang) }}: <time datetime="{{ g.published }}">{{ g.published | dateFmt(lang) }}</time></span><span>{{ minutes }} {{ "lbl.minRead" | tr(lang) }}</span></p>
+{% endcall %}
+
+<div class="band">
+  <div class="wrap art-grid">
+    <aside class="toc-wrap">
+      <nav class="toc" aria-labelledby="toc-h">
+        <h2 id="toc-h">{{ "h.toc" | tr(lang) }}</h2>
+        <ol>{% for t in tocItems %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol>
+      </nav>
+    </aside>
+    <div class="art-main">
+      <section class="sumbox" aria-labelledby="sum-h">
+        <h2 id="sum-h">{{ "h.summary" | tr(lang) }}</h2>
+        <ul>{% for p in points %}<li>{% icon "check" %}<span>{{ p }}</span></li>{% endfor %}</ul>
+      </section>
+      <article class="prose" data-article>
+        {{ body | safe }}
+      </article>
+      <div class="emb-note" style="margin-top:40px">{{ m.embassyNotice() }}</div>
+      <div class="cta-box" style="margin-top:28px">
+        <div>
+          <h2 class="h3like" style="font-size:22px">{{ "جاهز لترجمة مستنداتك؟" if lang == "ar" else "Ready to translate your documents?" }}</h2>
+          <p>{{ "أرسل صورها عبر واتساب واحصل على عرض سعر مجاني وموعد تسليم." if lang == "ar" else "Send photos on WhatsApp for a free quote and a delivery date." }}</p>
+        </div>
+        {{ m.btnWa("cta.quoteWa" | tr(lang), waMsg) }}
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="band alt" aria-labelledby="rg-h">
+  <div class="wrap">
+    {{ m.sh("h.relatedGuides" | tr(lang), "", "", "rg-h") }}
+    <div class="grid g3">{% for o in guides.items %}{% if o.slug != g.slug %}{{ m.guideCard(o) }}{% endif %}{% endfor %}</div>
+  </div>
+</section>
+
+{%- set rel = [] %}
+{%- for d in documents | bySlugs(g.documents) %}{% set rel = (rel.push({ title: d.short | t(lang), url: ('/documents/' + d.slug + '/') | lurl(lang), icon: d.icon }), rel) %}{% endfor %}
+{%- for e in embassies | bySlugs(g.embassies) %}{% set rel = (rel.push({ title: e.title | t(lang), url: ('/embassies/' + e.slug + '/') | lurl(lang), icon: e.icon }), rel) %}{% endfor %}
+{{ m.related(rel.slice(0, 4)) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

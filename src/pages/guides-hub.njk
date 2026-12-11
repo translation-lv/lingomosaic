@@ -1,0 +1,41 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: L
+permalink: "/{{ L }}/guides/"
+eleventyComputed:
+  lang: "{{ L }}"
+---
+{% extends "layouts/base.njk" %}
+{%- from "partials/ihero.njk" import ihero with context -%}
+{%- set lang = L -%}
+{%- set section = "guides" -%}
+{%- set meta = {
+  title: "أدلة إرشادية للترجمة والتوثيق | لينقو موزاييك" if lang == "ar" else "Guides to translation and attestation | LingoMosaic",
+  desc: "أدلة عملية لتجهيز مستنداتك للسفارات والجامعات وجهات العمل: ما يُترجم، وبأي ترتيب يُوثَّق، والأخطاء الشائعة." if lang == "ar" else "Practical guides to preparing your documents for embassies, universities and employers: what to translate, the order of attestation and common mistakes."
+} -%}
+{%- set crumbs = [{ name: "nav.guides" | tr(lang), url: page.url }] -%}
+{% block main %}
+{% call ihero("h.guides" | tr(lang), "h.guidesLead" | tr(lang), "guides", crumbs) %}{% endcall %}
+
+<section class="band" aria-labelledby="gl-h">
+  <div class="wrap">
+    <h2 id="gl-h" class="vh">{{ "nav.guides" | tr(lang) }}</h2>
+    <div class="filters" role="group" aria-label="{{ 'lbl.filter' | tr(lang) }}" hidden>
+      <button type="button" data-f="all" aria-pressed="true">{{ "lbl.all" | tr(lang) }}</button>
+      {%- for t in guides.topics %}<button type="button" data-f="{{ t.slug }}" aria-pressed="false">{{ t.name | t(lang) }}</button>{% endfor %}
+    </div>
+    <p class="vh" id="filter-live" aria-live="polite"></p>
+    <div class="grid g2">{% for g in guides.items %}{{ m.guideCard(g) }}{% endfor %}</div>
+  </div>
+</section>
+
+{{ m.related([
+  { title: "nav.embassies" | tr(lang), url: "/embassies/" | lurl(lang), icon: "landmark" },
+  { title: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang), icon: "cert" },
+  { title: "nav.faq" | tr(lang), url: "/faq/" | lurl(lang), icon: "chat" },
+  { title: "nav.quote" | tr(lang), url: "/quote/" | lurl(lang), icon: "tag" }
+]) }}
+{{ m.finalCta(waMsg) }}
+{% endblock %}

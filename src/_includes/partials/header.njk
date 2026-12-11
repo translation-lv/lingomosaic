@@ -20,7 +20,7 @@
   { key: "contact", label: "nav.contact" | tr(lang), url: "/contact/" | lurl(lang) }
 ] -%}
 {%- set other = lang | other -%}
-{%- set altUrl = ("/" + other + (page.url | pathKey)) if not isRoot else "/en/" -%}
+{%- set altUrl = ("/" + other + (page.url | pathKey)) if not (isRoot or page.url == "/404.html") else "/" + other + "/" -%}
 <header class="nav" id="nav">
   <div class="nav-in">
     <a class="brand" href="{{ '/' | lurl(lang) }}" aria-label="{{ 'nav.brandHome' | tr(lang) }}"><img src="/assets/mark.webp" alt="" width="44" height="36"><span><b>Lingo</b>Mosaic</span></a>
