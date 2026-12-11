@@ -1,7 +1,13 @@
 {
   "url": "https://lingomosaic.us.ci",
-  "name": { "ar": "لينقو موزاييك", "en": "LingoMosaic" },
-  "tagline": { "ar": "حيث تلتقي اللغات", "en": "Where Languages Meet" },
+  "name": {
+    "ar": "لينقو موزاييك",
+    "en": "LingoMosaic"
+  },
+  "tagline": {
+    "ar": "حيث تلتقي اللغات",
+    "en": "Where Languages Meet"
+  },
   "phone": "+249 99 930 5112",
   "phoneE164": "+249999305112",
   "whatsapp": "249999305112",
@@ -15,7 +21,18 @@
     "ar": "السبت – الخميس، 9 صباحاً – 6 مساءً",
     "en": "Saturday to Thursday, 9 AM to 6 PM"
   },
-  "hoursSchema": { "days": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "18:00" },
+  "hoursSchema": {
+    "days": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
   "social": {
     "instagram": "https://www.instagram.com/lingo_mosaic/",
     "facebook": "https://www.facebook.com/share/18zKmt4Zbz/"
@@ -24,24 +41,92 @@
   "googleMapsLink": "TODO-LM",
   "googleMapsSearchFallback": "https://www.google.com/maps/search/?api=1&query=H8363%2BRP%20Port%20Sudan",
   "googleReviewLink": "TODO-LM",
-  "reviews": { "enabled": false, "rating": null, "count": null, "items": [] },
+  "reviews": {
+    "enabled": false,
+    "rating": null,
+    "count": null,
+    "items": []
+  },
   "formspreeEndpoint": "TODO-LM",
-  "analytics": { "cloudflareToken": "TODO-LM" },
-  "licensingAuthority": { "ar": "TODO-LM", "en": "TODO-LM" },
-  "fileRetention": { "ar": "TODO-LM", "en": "TODO-LM" },
-  "courier": { "ar": "TODO-LM", "en": "TODO-LM" },
+  "analytics": {
+    "cloudflareToken": "TODO-LM"
+  },
+  "licensingAuthority": {
+    "ar": "TODO-LM",
+    "en": "TODO-LM"
+  },
+  "fileRetention": {
+    "ar": "TODO-LM",
+    "en": "TODO-LM"
+  },
+  "courier": {
+    "ar": "TODO-LM",
+    "en": "TODO-LM"
+  },
   "legalReviewed": "TODO-LM",
-  "business": { "invoicing": { "ar": "TODO-LM", "en": "TODO-LM" }, "volumePricing": { "ar": "TODO-LM", "en": "TODO-LM" } },
+  "business": {
+    "invoicing": {
+      "ar": "TODO-LM",
+      "en": "TODO-LM"
+    },
+    "volumePricing": {
+      "ar": "TODO-LM",
+      "en": "TODO-LM"
+    }
+  },
   "payment": [
-    { "id": "bankak", "icon": "bank", "name": { "ar": "بنكك (بنك الخرطوم)", "en": "Bankak (Bank of Khartoum)" }, "details": "TODO-LM" },
-    { "id": "vodafone-cash", "icon": "phone", "name": { "ar": "فودافون كاش", "en": "Vodafone Cash" }, "details": "TODO-LM" },
-    { "id": "instapay", "icon": "wallet", "name": { "ar": "إنستاباي", "en": "InstaPay" }, "details": "TODO-LM" }
+    {
+      "id": "bankak",
+      "icon": "bank",
+      "name": {
+        "ar": "بنكك (بنك الخرطوم)",
+        "en": "Bankak (Bank of Khartoum)"
+      },
+      "details": "TODO-LM"
+    },
+    {
+      "id": "vodafone-cash",
+      "icon": "phone",
+      "name": {
+        "ar": "فودافون كاش",
+        "en": "Vodafone Cash"
+      },
+      "details": "TODO-LM"
+    },
+    {
+      "id": "instapay",
+      "icon": "wallet",
+      "name": {
+        "ar": "إنستاباي",
+        "en": "InstaPay"
+      },
+      "details": "TODO-LM"
+    }
   ],
   "stats": [
-    { "value": "20+", "label": { "ar": "لغة", "en": "languages" } },
-    { "value": "5,000+", "label": { "ar": "مستند مترجم", "en": "documents translated" } },
-    { "value": "5+", "label": { "ar": "سنوات خبرة", "en": "years of experience" } }
+    {
+      "value": "20+",
+      "label": {
+        "ar": "لغة",
+        "en": "languages"
+      }
+    },
+    {
+      "value": "5,000+",
+      "label": {
+        "ar": "مستند مترجم",
+        "en": "documents translated"
+      }
+    },
+    {
+      "value": "5+",
+      "label": {
+        "ar": "سنوات خبرة",
+        "en": "years of experience"
+      }
+    }
   ],
   "guarantee": true,
-  "founded": null
+  "founded": null,
+  "indexNowKey": "370c033c9acf91a6ecebabbdc97cd06c"
 }

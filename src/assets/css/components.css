@@ -518,3 +518,10 @@ html:not(.mo) .pline i{transform:none}
 .art-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;color:#c9d7ea;font-size:14.5px}
 .art-main{min-width:0}
 .art-main .prose{margin-top:36px}
+.glance{margin-top:28px;display:grid;border:1px solid var(--line);border-radius:var(--r3);overflow:hidden;background:var(--deep)}
+.glance>div{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:16px;padding:14px 22px;border-top:1px solid var(--line)}
+.glance>div:first-child{border-top:0}
+.glance dt{font-weight:700;color:#fff}
+.glance dd{color:#c9d7ea;overflow-wrap:anywhere}
+.glance a{color:var(--blue2)}
+@media (max-width:600px){.glance>div{grid-template-columns:minmax(0,1fr);gap:4px}}

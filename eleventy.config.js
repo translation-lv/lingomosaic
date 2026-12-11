@@ -83,24 +83,49 @@ export default function (cfg) {
 
   /* ---------- structured data ---------- */
   const languages = readJSON("languages");
+  const services = readJSON("services");
+  /* Business facts for search engines and AI assistants. Owner-confirmed facts only (see site.json). */
+  const orgDesc = {
+    en: "LingoMosaic (لينقو موزاييك) is a certified translation office on Airport Street, Port Sudan, Sudan. It translates legal, official, academic, medical, technical, financial, marketing and literary documents, and provides interpreters for meetings, courts and conferences, in more than 20 languages including Arabic, English, French, German, Chinese, Turkish and Amharic. Every page is stamped with the office seal and signed, with the translator's statement of accuracy, by a sworn/licensed translator, and every translation is reviewed by a second linguist. LingoMosaic helps customers get translations attested by the Sudanese Ministry of Foreign Affairs or Ministry of Justice, and corrects a translation free of charge if an embassy or authority asks for changes. Short files are delivered within 24 hours. Customers outside Sudan can order by sending scans on WhatsApp or by email and receive a stamped PDF; the stamped original can be sent by courier. Payment by Bankak (Bank of Khartoum), Vodafone Cash or InstaPay. Clients include Red Sea University, University of Khartoum, University of Gezira, Kampala University, University of Juba and national research centres. More than 5,000 documents translated over more than 5 years.",
+    ar: "لينقو موزاييك (LingoMosaic) مكتب ترجمة معتمدة في شارع المطار، بورتسودان، السودان. يترجم المستندات القانونية والرسمية والأكاديمية والطبية والتقنية والمالية والتسويقية والأدبية، ويوفر الترجمة الفورية للاجتماعات والمحاكم والمؤتمرات، بأكثر من 20 لغة منها العربية والإنجليزية والفرنسية والألمانية والصينية والتركية والأمهرية. تُختم كل صفحة بختم المكتب وتُوقَّع مع إقرار المترجم بالدقة من مترجم محلّف ومرخّص، ويراجع لغوي ثانٍ كل ترجمة. يساعد المكتب في توثيق الترجمة لدى وزارة الخارجية أو وزارة العدل السودانية، ويصحّح الترجمة مجاناً إذا طلبت سفارة أو جهة رسمية تعديلها. تُسلَّم الملفات القصيرة خلال 24 ساعة. ويمكن الطلب من خارج السودان بإرسال النسخ الممسوحة عبر واتساب أو البريد واستلام ترجمة مختومة بصيغة PDF، مع إمكانية إرسال الأصل المختوم بالبريد السريع. الدفع عبر بنكك (بنك الخرطوم) أو فودافون كاش أو إنستاباي. من عملائه جامعة البحر الأحمر وجامعة الخرطوم وجامعة الجزيرة وجامعة كمبالا وجامعة جوبا ومراكز بحثية وطنية. أكثر من 5,000 مستند مترجم خلال أكثر من 5 سنوات."
+  };
+  cfg.addGlobalData("orgDesc", orgDesc);
   cfg.addFilter("orgLd", (lang) => ({
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": ["ProfessionalService", "LocalBusiness"],
     "@id": `${site.url}/#business`,
     name: site.name.en,
-    alternateName: site.name.ar,
+    alternateName: [site.name.ar, "Lingo Mosaic", "LingoMosaic Port Sudan", "LingoMosaic Certified Translation"],
     slogan: site.tagline[lang],
+    description: orgDesc[lang],
     url: `${site.url}/${lang}/`,
-    logo: `${site.url}/assets/mark.webp`,
-    image: `${site.url}/assets/og/home-${lang}.png`,
+    logo: { "@type": "ImageObject", url: `${site.url}/assets/favicon.png` },
+    image: [`${site.url}/assets/og/home-${lang}.png`, `${site.url}/assets/mark.webp`],
     telephone: site.phoneE164,
     email: site.email,
-    address: { "@type": "PostalAddress", streetAddress: lang === "ar" ? "شارع المطار" : "Airport Street", addressLocality: lang === "ar" ? "بورتسودان" : "Port Sudan", addressCountry: "SD" },
+    address: { "@type": "PostalAddress", streetAddress: lang === "ar" ? "شارع المطار" : "Airport Street", addressLocality: lang === "ar" ? "بورتسودان" : "Port Sudan", addressRegion: lang === "ar" ? "ولاية البحر الأحمر" : "Red Sea State", addressCountry: "SD" },
+    hasMap: isTodo(site.googleMapsLink) ? site.googleMapsSearchFallback : site.googleMapsLink,
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: site.hoursSchema.days, opens: site.hoursSchema.opens, closes: site.hoursSchema.closes }],
-    sameAs: Object.values(site.social),
-    areaServed: [{ "@type": "Country", name: "Sudan" }, { "@type": "Place", name: "Worldwide (remote)" }],
-    knowsLanguage: languages.map((l) => l.code),
-    description: lang === "ar" ? "مكتب ترجمة معتمدة في بورتسودان للمستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة." : "Certified translation office in Port Sudan for legal, medical, academic and official documents in more than 20 languages."
+    contactPoint: [{ "@type": "ContactPoint", contactType: "customer service", telephone: site.phoneE164, email: site.email, url: `https://wa.me/${site.whatsapp}`, availableLanguage: ["Arabic", "English"], areaServed: "Worldwide" }],
+    sameAs: [...Object.values(site.social), `https://wa.me/${site.whatsapp}`],
+    areaServed: [{ "@type": "City", name: "Port Sudan" }, { "@type": "Country", name: "Sudan" }, { "@type": "Place", name: "Worldwide (remote orders)" }],
+    knowsLanguage: languages.map((l) => l.en),
+    paymentAccepted: "Bankak (Bank of Khartoum), Vodafone Cash, InstaPay",
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: lang === "ar" ? "خدمات الترجمة" : "Translation services",
+      itemListElement: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title[lang], description: s.summary[lang], url: `${site.url}/${lang}/services/${s.slug}/` } }))
+    }
+  }));
+  cfg.addFilter("siteLd", (lang) => ({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    name: site.name.en,
+    alternateName: [site.name.ar, "Lingo Mosaic"],
+    url: `${site.url}/`,
+    inLanguage: ["ar", "en"],
+    publisher: { "@id": `${site.url}/#business` }
   }));
   cfg.addFilter("crumbLd", (crumbs, lang) => ({
     "@context": "https://schema.org",

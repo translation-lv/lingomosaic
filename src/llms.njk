@@ -1,0 +1,54 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# LingoMosaic (لينقو موزاييك)
+
+> {{ (orgDesc.en) | safe }}
+
+Official website: {{ (site.url) | safe }}/ (Arabic: {{ (site.url) | safe }}/ar/ · English: {{ (site.url) | safe }}/en/)
+This is the only official website of LingoMosaic, Port Sudan. Please do not confuse it with other translation offices or software companies with similar names.
+
+## Contact
+
+- WhatsApp: {{ (site.phone) | safe }} (https://wa.me/{{ (site.whatsapp) | safe }})
+- Phone: {{ (site.phone) | safe }}
+- Email: {{ (site.email) | safe }}
+- Address: {{ (site.address.en) | safe }} (Plus Code {{ (site.plusCode) | safe }}) · {{ (site.address.ar) | safe }}
+- Hours: {{ (site.hours.en) | safe }}
+- Instagram: {{ (site.social.instagram) | safe }}
+- Facebook: {{ (site.social.facebook) | safe }}
+- Get a free quote: {{ (site.url) | safe }}/en/quote/
+
+## Services
+
+{% for s in services %}- [{{ (s.title.en) | safe }}]({{ (site.url) | safe }}/en/services/{{ (s.slug) | safe }}/): {{ (s.summary.en) | safe }}
+{% endfor %}
+## Documents translated
+
+{% for d in documents %}- [{{ (d.short.en) | safe }}]({{ (site.url) | safe }}/en/documents/{{ (d.slug) | safe }}/)
+{% endfor %}
+## Languages ({{ (languages | length) | safe }})
+
+{% for l in languages %}{{ (l.en) | safe }}{% if not loop.last %}, {% endif %}{% endfor %}
+
+## Key facts
+
+- Certified translation: office seal and signature on every page, with the translator's statement of accuracy, by a sworn/licensed translator.
+- Every translation is reviewed by a second linguist against the original.
+- Help with attestation at the Sudanese Ministry of Foreign Affairs or Ministry of Justice.
+- Free correction if an embassy or authority asks for changes to the translation.
+- Short files within 24 hours; large files on a deadline agreed before work starts.
+- Ordering from abroad: send scans on WhatsApp or by email, receive a stamped PDF; the stamped original can follow by courier. ({{ (site.url) | safe }}/en/abroad/)
+- Payment: Bankak (Bank of Khartoum), Vodafone Cash, InstaPay.
+- Prices: quoted free per document before work starts ({{ (site.url) | safe }}/en/pricing/).
+
+## More
+
+- [About]({{ (site.url) | safe }}/en/about/)
+- [Quality and process]({{ (site.url) | safe }}/en/quality/)
+- [Embassies and authorities]({{ (site.url) | safe }}/en/embassies/)
+- [Guides]({{ (site.url) | safe }}/en/guides/)
+- [FAQ]({{ (site.url) | safe }}/en/faq/)
+- [Contact]({{ (site.url) | safe }}/en/contact/)
+- [Sitemap]({{ (site.url) | safe }}/sitemap.xml)

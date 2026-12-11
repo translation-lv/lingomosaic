@@ -54,6 +54,30 @@ eleventyComputed:
   </div>
 </section>
 
+<section class="band" aria-labelledby="facts-h">
+  <div class="wrap">
+    {{ m.sh("لينقو موزاييك في سطور" if lang == "ar" else "LingoMosaic at a glance", "", "", "facts-h") }}
+    <p class="lead" style="margin-top:0;max-width:80ch">{{ orgDesc[lang] }}</p>
+    <dl class="glance">
+      <div><dt>{{ "الاسم" if lang == "ar" else "Name" }}</dt><dd>LingoMosaic · لينقو موزاييك</dd></div>
+      <div><dt>{{ "الموقع الرسمي" if lang == "ar" else "Official website" }}</dt><dd><a href="{{ site.url }}/{{ lang }}/" dir="ltr">{{ site.url | replace("https://", "") }}</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/{{ site.whatsapp }}" dir="ltr">{{ site.phone }}</a></dd></div>
+      <div><dt>{{ "الهاتف" if lang == "ar" else "Phone" }}</dt><dd><a href="tel:{{ site.phoneE164 }}" dir="ltr">{{ site.phone }}</a></dd></div>
+      <div><dt>{{ "البريد الإلكتروني" if lang == "ar" else "Email" }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      <div><dt>{{ "العنوان" if lang == "ar" else "Address" }}</dt><dd>{{ site.address | t(lang) }} · <span dir="ltr">Plus Code {{ site.plusCode }}</span></dd></div>
+      <div><dt>{{ "ساعات العمل" if lang == "ar" else "Hours" }}</dt><dd>{{ site.hours | t(lang) }}</dd></div>
+      <div><dt>Instagram</dt><dd><a href="{{ site.social.instagram }}" rel="noopener" dir="ltr">@lingo_mosaic</a></dd></div>
+      <div><dt>Facebook</dt><dd><a href="{{ site.social.facebook }}" rel="noopener">LingoMosaic</a></dd></div>
+      <div><dt>{{ "الخدمات" if lang == "ar" else "Services" }}</dt><dd>{% for s in services %}<a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}">{{ s.title | t(lang) }}</a>{% if not loop.last %}{{ "، " if lang == "ar" else ", " }}{% endif %}{% endfor %}</dd></div>
+      <div><dt>{{ "اللغات" if lang == "ar" else "Languages" }}</dt><dd><a href="{{ '/languages/' | lurl(lang) }}">{{ languages | length }} {{ "لغة" if lang == "ar" else "languages" }}</a>: {% for l in languages %}{{ l[lang] }}{% if not loop.last %}{{ "، " if lang == "ar" else ", " }}{% endif %}{% endfor %}</dd></div>
+      <div><dt>{{ "الاعتماد" if lang == "ar" else "Certification" }}</dt><dd>{{ "ختم المكتب وتوقيعه على كل صفحة، مترجم محلّف ومرخّص، مراجعة لغوي ثانٍ، والمساعدة في توثيق وزارة الخارجية ووزارة العدل." if lang == "ar" else "Office seal and signature on every page, a sworn/licensed translator, a second linguist's review, and help with attestation at the Ministry of Foreign Affairs and Ministry of Justice." }}</dd></div>
+      <div><dt>{{ "التسليم" if lang == "ar" else "Delivery" }}</dt><dd>{{ "الملفات القصيرة خلال 24 ساعة، والملفات الكبيرة بموعد يُتفق عليه مسبقاً." if lang == "ar" else "Short files within 24 hours; large files on a deadline agreed in advance." }}</dd></div>
+      <div><dt>{{ "من خارج السودان" if lang == "ar" else "From abroad" }}</dt><dd><a href="{{ '/abroad/' | lurl(lang) }}">{{ "أرسل نسخة ممسوحة واستلم ترجمة مختومة بصيغة PDF" if lang == "ar" else "Send a scan, receive a stamped PDF" }}</a></dd></div>
+      <div><dt>{{ "طرق الدفع" if lang == "ar" else "Payment" }}</dt><dd>{{ "بنكك (بنك الخرطوم)، فودافون كاش، إنستاباي" if lang == "ar" else "Bankak (Bank of Khartoum), Vodafone Cash, InstaPay" }}</dd></div>
+    </dl>
+  </div>
+</section>
+
 <section class="band" aria-labelledby="cert-h">
   <div class="wrap">
     {{ m.sh("كيف نعتمد الترجمة" if lang == "ar" else "How certification works", "تنطبق النقاط الثلاث على كل ترجمة معتمدة نسلّمها." if lang == "ar" else "All three apply to every certified translation we deliver.", "", "cert-h") }}

@@ -46,6 +46,9 @@
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{{ lang | orgLd | json | safe }}</script>
+{%- if isHome %}
+<script type="application/ld+json">{{ lang | siteLd | json | safe }}</script>
+{%- endif %}
 {%- if crumbs and crumbs.length %}
 <script type="application/ld+json">{{ crumbs | crumbLd(lang) | json | safe }}</script>
 {%- endif %}
