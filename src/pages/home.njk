@@ -2,6 +2,7 @@
 pagination:
   data: homeVariants
   size: 1
+  addAllPagesToCollections: true
   alias: hv
 permalink: "{{ hv.url }}"
 eleventyComputed:
@@ -13,7 +14,7 @@ eleventyComputed:
 {%- set section = "home" -%}
 {%- set meta = {
   title: "لينقو موزاييك | ترجمة معتمدة في بورتسودان" if lang == "ar" else "LingoMosaic | Certified translation in Port Sudan",
-  desc: "مكتب لينقو موزاييك للترجمة المعتمدة في بورتسودان: ترجمة المستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة، بمراجعة لغوي ثانٍ وتسليم سريع. عرض سعر مجاني عبر واتساب." if lang == "ar" else "LingoMosaic provides certified legal, medical, academic and official document translation in Port Sudan, in more than 20 languages, with a second-linguist review and fast delivery. Get a free quote on WhatsApp."
+  desc: "لينقو موزاييك للترجمة المعتمدة في بورتسودان: ترجمة المستندات القانونية والطبية والأكاديمية والرسمية بأكثر من 20 لغة، بمراجعة لغوي ثانٍ. عرض سعر مجاني عبر واتساب." if lang == "ar" else "Certified legal, medical, academic and official translation in Port Sudan, in 20+ languages, reviewed by a second linguist. Free quote on WhatsApp."
 } -%}
 {%- set waMsg = "wa.default" | tr(lang) -%}
 {%- set homeFaq = faq | flatFaq | whereTrue("home") -%}

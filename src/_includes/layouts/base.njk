@@ -38,9 +38,12 @@
 <meta name="twitter:description" content="{{ meta.desc }}">
 <meta name="twitter:image" content="{{ ogImg }}">
 <script>(function(d){d.className+=' js';try{if(sessionStorage.getItem('lm-intro'))d.className+=' seen';if(sessionStorage.getItem('lm-curtain')){sessionStorage.removeItem('lm-curtain');d.className+=' curtain-in'}}catch(e){}setTimeout(function(){document.body&&document.body.classList.add('ready')},4500)})(document.documentElement)</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+{%- if lang == "ar" %}
+<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+{%- else %}
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+{%- endif %}
+<link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{{ lang | orgLd | json | safe }}</script>
 {%- if crumbs and crumbs.length %}

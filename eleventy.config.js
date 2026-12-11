@@ -12,6 +12,7 @@ export default function (cfg) {
   cfg.addPassthroughCopy({ "src/assets/clients": "assets/clients" });
   cfg.addPassthroughCopy({ "src/assets/js": "assets/js" });
   cfg.addPassthroughCopy({ "src/assets/og": "assets/og" });
+  cfg.addPassthroughCopy({ "src/assets/fonts": "assets/fonts" });
   cfg.addPassthroughCopy({ "src/assets/favicon.png": "assets/favicon.png" });
   cfg.addPassthroughCopy({ "src/assets/mark.webp": "assets/mark.webp" });
   cfg.addPassthroughCopy({ "src/assets/lenis.min.js": "assets/lenis.min.js" });

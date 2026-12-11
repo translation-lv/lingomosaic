@@ -10,7 +10,7 @@
 {%- set tocItems = content | toc -%}
 {%- set minutes = guideMinutes[g.slug][lang] -%}
 {%- set author = "فريق لينقو موزاييك" if lang == "ar" else "LingoMosaic team" -%}
-{%- set meta = { title: title + " | " + (site.name | t(lang)), desc: g.summary | t(lang) } -%}
+{%- set meta = { title: (title if title.length <= 55 else (g.short | t(lang)) + (": دليل عملي" if lang == "ar" else ": a practical guide")) + " | " + (site.name | t(lang)), desc: g.summary | t(lang) } -%}
 {%- set ogType = "article" -%}
 {%- set waMsg = ("wa.page" | tr(lang)) + (g.short | t(lang)) -%}
 {%- set crumbs = [{ name: "nav.guides" | tr(lang), url: "/guides/" | lurl(lang) }, { name: g.short | t(lang), url: page.url }] -%}

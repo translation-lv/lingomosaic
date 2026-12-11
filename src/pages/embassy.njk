@@ -2,6 +2,7 @@
 pagination:
   data: embassyPages
   size: 1
+  addAllPagesToCollections: true
   alias: ep
 permalink: "/{{ ep.lang }}/embassies/{{ ep.item.slug }}/"
 eleventyComputed:
@@ -15,7 +16,7 @@ eleventyComputed:
 {%- set title = e.title | t(lang) -%}
 {%- set meta = {
   title: ("ترجمة مستندات " + title + " | لينقو موزاييك") if lang == "ar" else ("Document translation for " + title + " | LingoMosaic"),
-  desc: e.summary | t(lang)
+  desc: (e.summary | t(lang)) + (" الوثائق المطلوبة عادةً وترتيب الترجمة والتوثيق." if lang == "ar" else "")
 } -%}
 {%- set waMsg = ("wa.embassy" | tr(lang)) + title -%}
 {%- set crumbs = [{ name: "nav.embassies" | tr(lang), url: "/embassies/" | lurl(lang) }, { name: title, url: page.url }] -%}

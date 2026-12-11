@@ -2,6 +2,7 @@
 pagination:
   data: langs
   size: 1
+  addAllPagesToCollections: true
   alias: L
 permalink: "/{{ L }}/services/"
 eleventyComputed:
@@ -14,7 +15,7 @@ eleventyComputed:
 {%- set ttl = "nav.services" | tr(lang) -%}
 {%- set meta = {
   title: "خدمات الترجمة المعتمدة | لينقو موزاييك بورتسودان" if lang == "ar" else "Certified translation services | LingoMosaic Port Sudan",
-  desc: "ترجمة قانونية ورسمية وأكاديمية وطبية وتقنية ومالية وتسويقية وأدبية، وترجمة فورية للاجتماعات والمؤتمرات. كلها بمراجعة لغوي ثانٍ وختم وتوقيع." if lang == "ar" else "Legal, official, academic, medical, technical, financial, marketing and literary translation, plus interpreters for meetings and conferences. All reviewed by a second linguist, stamped and signed."
+  desc: "ترجمة قانونية ورسمية وأكاديمية وطبية وتقنية ومالية وتسويقية وأدبية، وترجمة فورية للاجتماعات والمؤتمرات. كلها بمراجعة لغوي ثانٍ وختم وتوقيع." if lang == "ar" else "Legal, official, academic, medical, technical, financial, marketing and literary translation, plus interpreters. Reviewed by a second linguist, stamped and signed."
 } -%}
 {%- set crumbs = [{ name: ttl, url: page.url }] -%}
 {% block main %}

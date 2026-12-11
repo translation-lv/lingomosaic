@@ -2,6 +2,7 @@
 pagination:
   data: documentPages
   size: 1
+  addAllPagesToCollections: true
   alias: dp
 permalink: "/{{ dp.lang }}/documents/{{ dp.item.slug }}/"
 eleventyComputed:
@@ -16,7 +17,7 @@ eleventyComputed:
 {%- set svc = services | bySlug(d.service) -%}
 {%- set meta = {
   title: title + (" | ترجمة معتمدة في بورتسودان" if lang == "ar" else " | Certified, Port Sudan"),
-  desc: (d.summary | t(lang)) + (" ما الذي ترسله، وكيف نعتمد الترجمة، ومدة التسليم. عرض سعر مجاني عبر واتساب." if lang == "ar" else " What to send, how we certify it and how long it takes. Free quote on WhatsApp.")
+  desc: (d.summary | t(lang)) + (" ما الذي ترسله، وكيف نعتمد الترجمة، ومدة التسليم. عرض سعر مجاني عبر واتساب." if lang == "ar" else " What to send, how we certify it and timing.")
 } -%}
 {%- set waMsg = ("wa.document" | tr(lang)) + (d.short | t(lang)) -%}
 {%- set crumbs = [{ name: "nav.documents" | tr(lang), url: "/documents/" | lurl(lang) }, { name: d.short | t(lang), url: page.url }] -%}

@@ -45,7 +45,7 @@
   <h3><a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}">{{ s.title | t(lang) }}</a></h3>
   <p>{{ s.summary | t(lang) }}</p>
   <div class="acts">
-    <a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}" tabindex="-1" aria-hidden="true">{{ "cta.learnMore" | tr(lang) }}{{ arrow() }}</a>
+    <a href="{{ ('/services/' + s.slug + '/') | lurl(lang) }}" tabindex="-1" aria-hidden="true">{{ "cta.learnMore" | tr(lang) }}<span class="vh">: {{ s.title | t(lang) }}</span>{{ arrow() }}</a>
     <a class="sec" href="{{ (("wa.service" | tr(lang)) + (s.title | t(lang))) | wa }}" target="_blank" rel="noopener">{{ "cta.askService" | tr(lang) }}</a>
   </div>
 </article>
